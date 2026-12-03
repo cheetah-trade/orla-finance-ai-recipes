@@ -9,13 +9,14 @@ modes:
   live: SKILL.md
 data_access:
   file: reads the team list, the approval rules and your wishes that you attach, writes nothing
-  live: none for the rules, because the Orla connection does not read a space's team, roles or approval rules; the skill runs on what you copy from Team & access and can show the payments waiting for a signature
+  live: reads the team with each person's role, rights, two-factor and last sign-in, and the approval rules with the people they name, for an owner or an admin of the space; no email addresses; changes nothing
 checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-26
     - Claude Haiku, without code execution, 2026-11-26
-  live: []
-last_checked: 2026-11-26
+  live:
+    - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-27
+last_checked: 2026-11-27
 next_check: 2027-02-26
 video: none yet
 related: [spend-policy, deal-terms-contract, bill-vs-contract]
@@ -34,8 +35,9 @@ to the largest; and find where they differ from how you want approvals to work.
 - **On files, in any AI model:** copy the team and the approval rules from the Team & access page in
   Orla (or from your bank or other system) into two tables, write down how you want approvals to
   work, then paste the prompt from [`prompt.md`](prompt.md), set today's date and attach the three.
-- **As a skill:** install [`SKILL.md`](SKILL.md) and ask "check who can approve our payments". It
-  runs the same prompt on what you copied.
+- **On live books, with Orla connected:** install [`SKILL.md`](SKILL.md) and ask "check who can
+  approve our payments". If you are an owner or an admin of the space, it reads the team and the
+  approval rules from Orla itself and runs the same prompt; anybody else is asked for the tables.
 
 ## 3. Who it is for and what you get
 
@@ -80,9 +82,14 @@ every person and your own wishes side by side, which no single screen does.
 Runs on the sample, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-26-file-claude-sonnet-code.md): one of its suggested
-  changes offers to switch a rule off, which in Orla blocks the payments that rule covers
+  changes offers to switch a rule off, which in Orla blocks the payments that rule covers and no
+  switched-on rule catches
 - [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md): it calls the first wish
   not met because of Dev's limit, which is stricter than the wish, not against it
+
+Calls to the Orla connection on a seeded test space: the team and
+the rules read for the owner and refused to a member; the tools were called by a test harness, with
+no AI model and no person signing in; the tables were assembled by hand from the connection's replies.
 
 What a correct run must find on the sample: [`sample/answer-key.md`](sample/answer-key.md).
 
@@ -91,7 +98,8 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - **Copy the rules exactly.** "Over 1,000" and "from 1,000" are different bands; one wrong edge moves
   a payment into a gap.
 - **Switched-off rules still count.** In Orla a switched-off rule that would cover a payment blocks
-  it. Do not leave a rule off to "disable" it: delete it.
+  it when no switched-on rule matches it; a switched-on rule that matches decides first. Do not leave
+  a rule off to "disable" it: delete it.
 - **Priority decides.** A rule checked first can replace a stricter one. Read the band table for each
   proposer, not the rules one by one.
 - **Nobody signs their own payment.** A rule that names two signers cannot pass a payment either of
@@ -106,11 +114,11 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | | |
 |---|---|
 | Works without Orla | Yes, on the tables you copy |
-| Works with Orla | No live mode for the rules: the connection does not read the team, roles or approval rules. The skill runs on what you copy and may show the payments waiting for a signature |
+| Works with Orla | Yes, for an owner or an admin of the space: the skill reads the team and the approval rules from Orla. Anybody else runs it on what they copy |
 | What it does with your data | Reads and explains. Changes no role, switch or rule, invites and removes nobody |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models; roles of systems other than Orla. The skill's one live call, the payments waiting for a signature, has not been run, by a test harness or by a real AI client |
-| Last checked | 26 November 2026 |
+| Checked on | Claude Sonnet and Claude Haiku (files); the Orla connection's tools called by a test harness (live) |
+| Not checked on | ChatGPT, Gemini and other models; roles of systems other than Orla. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Last checked | 27 November 2026 |
 
 ## 9. Next to this one
 

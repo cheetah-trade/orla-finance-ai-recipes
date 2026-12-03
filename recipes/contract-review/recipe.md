@@ -109,7 +109,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | | |
 |---|---|
 | Works without Orla | Yes, on your contracts and register |
-| Works with Orla | Partly: it compares your client contracts in Orla with the paper. Contracts with suppliers kept on the Bills page are not read by the connection |
+| Works with Orla | Partly: it compares your client contracts and your contracts with suppliers in Orla with the paper. The text of a contract comes from your files |
 | What it does with your data | Reads and counts. Sends no notice, cancels nothing, changes no contract |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
 | Not checked on | ChatGPT, Gemini and other models; real contracts (the sample is invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |

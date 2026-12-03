@@ -11,11 +11,11 @@ data_access:
   live: reads the month's status, transactions, bills and reports, prepares drafts for a person, writes nothing, and has no write step at all
 checked_on:
   file:
-    - Claude Sonnet, with code execution, 2026-11-25
-    - Claude Haiku, without code execution, 2026-11-25
+    - Claude Sonnet, with code execution, 2026-11-28
+    - Claude Haiku, without code execution, 2026-11-28
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
+last_checked: 2026-11-28
 next_check: 2027-02-25
 video: none yet
 related: [sort-uncategorized, statement-import, investor-update]
@@ -79,8 +79,8 @@ statement comparison.
 
 Runs on the sample files, unedited:
 
-- [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- [Claude Sonnet, with code](runs/2026-11-28-file-claude-sonnet-code.md)
+- [Claude Haiku, without code](runs/2026-11-28-file-claude-haiku-nocode.md)
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
@@ -120,7 +120,7 @@ The figures a correct run must reach on the sample are in
 | What it does with your data | Reads. Prepares drafts for a person. Never posts, closes or moves money and has no write step |
 | Checked on | Claude Sonnet and Claude Haiku (file) |
 | Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
-| Last checked | 25 November 2026 |
+| Last checked | 28 November 2026 |
 
 ## 9. Next to this one
 

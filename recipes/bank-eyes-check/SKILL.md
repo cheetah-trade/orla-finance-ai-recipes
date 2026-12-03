@@ -29,9 +29,12 @@ which one.
    `date_to` set to the period, paging with `offset` until every row is read. Count the rows: the
    control block must show the same count read and classified.
 3. `orla_get_top_payees` for each month of the period: who received most, to see concentration and
-   new names.
+   new names. Its sums are in the space's base currency (`base_currency` in the answer), not the
+   accounts' own: take every amount you quote from the transactions of step 2.
 4. `orla_list_invoices` (all statuses) for the period: the invoice behind each payment in. Match by
-   reference and amount; where several invoices could fit, show them and ask.
+   reference and amount; where several invoices could fit, show them and ask. For sign 10 (new
+   clients at one address), `orla_read_invoice` on each new client's invoice: `client_block`
+   carries the address the list leaves out.
 5. `orla_list_attachments` for each payment out that the checks flag: whether a document is attached.
 6. `orla_missing_receipts` for each month: payments out that Orla counts as missing a document. It
    does not count payments in; check those against the invoices from step 4 yourself.
@@ -44,8 +47,9 @@ bank.
 ## What the connection does not show
 
 - The profile the company declared to its bank: ask the person.
-- The bank country of a payer or payee, and changes of a supplier's bank details over time: ask the
-  person or check the payment details at the bank.
+- The bank country of a payer or payee, and changes of a supplier's bank details over time: Orla
+  does not keep the bank country on a transaction. Ask the person or check the payment details at
+  the bank.
 - Contracts and documents stored in Orla that are not attached to a transaction.
 - Payments in that have no document: `orla_missing_receipts` counts payments out only.
 

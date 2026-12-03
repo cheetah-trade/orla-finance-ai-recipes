@@ -66,8 +66,15 @@ they would touch, red flags. Then stop and ask which rows the person says yes to
 
 1. `orla_recategorize` with the same `transaction_ids`, the same `category_id` and the `preview_id`
    from the preview that the person saw, plus a new `idempotency_key` for this change. Never add a
-   row between the preview and the write. If it refuses because the books moved or the preview is
-   older than 15 minutes, say what it says, run the preview again and ask again.
+   row between the preview and the write. If it refuses with `agent.preview_stale` or
+   `agent.preview_expired` (the books or the arguments moved, or the preview is older than 15
+   minutes), say what it says, run the preview again and ask again.
+   If it refuses with `agent.batch_already_applied`, every row of the batch that can move already
+   sits in that category: an earlier call or the person did it. That is done, not a failure. Do not
+   send the batch again and do not preview it again. Tell the person what is already in place (the
+   `rows_in_target` count from the refusal and the category; rows the preview listed under
+   `not_changing` were never going to move), then read a fresh `orla_list_transactions` with
+   `uncategorized: true` and `limit: 1` and report the remaining `total`.
 2. A single row: `orla_amend_transaction` with `category_id` and a new `idempotency_key`, only after
    a yes for that row. It has no preview, so show the row and the category in chat first. Never use
    it to change an amount, a date or an account: it cannot.
