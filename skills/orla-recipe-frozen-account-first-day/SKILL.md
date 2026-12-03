@@ -27,10 +27,12 @@ All calls take the `space_id` from `orla_whoami`.
 2. `orla_get_accounts_summary` and `orla_list_accounts`: every account and balance. Ask the person
    which accounts the restriction covers; mark each one restricted, available or "not stated". Never
    assume an account at the same bank is free.
-3. `orla_get_upcoming_payments` with `days: 14` (both directions): payments due out and money due in,
-   and the account each is set up on.
-4. `orla_get_payment_queue`: payments waiting for approval or sending in Orla that would go from a
-   restricted account. Show them; do not cancel or change them.
+3. `orla_get_upcoming_payments` with `days: 14` (both directions): payments due out and money due in.
+   A recurring plan and a queued payment name the `account` they are set up on; a bill, an invoice,
+   a loan or a contract row names none: say "account not stated" and ask.
+4. `orla_get_payment_queue`: payments waiting for approval or sending in Orla, each with the
+   `account` it leaves from. Show the ones that would go from a restricted account; do not cancel or
+   change them.
 5. `orla_get_upcoming_obligations` with `days: 14`: bills and tax dates Orla knows about that are not
    yet payments.
 6. Build sections 3 to 10 of `prompt.md` from what came back. Count only available accounts as money
@@ -46,7 +48,10 @@ the accounts the person marks as available, in the account's own currency.
 
 ## What the connection does not show
 
-- Whether an account is restricted, and what the bank's message says: ask the person.
+- Whether an account is restricted, and what the bank's message says: ask the person. Orla has no
+  mark for it, so every total and forecast still counts the account.
+- How the bank takes each payment (card, standing order, direct debit): Orla knows the account, not
+  the method. Ask the person which ones are cards and direct debits.
 - Direct debits other companies will try to collect, unless they are entered in Orla as payments due.
 - Salaries run outside Orla, and the bank's own contact history.
 

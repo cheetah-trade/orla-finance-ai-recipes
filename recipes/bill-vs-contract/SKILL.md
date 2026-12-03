@@ -11,8 +11,8 @@ paid and never replies to a supplier.
 ## Pick the mode
 
 1. Call `orla_whoami`. If the Orla tools are there and a space is in reach, use **live books** for
-   the bills, and ask the person for the contract terms from the signed contract: the connection
-   does not read contracts with suppliers.
+   the bills, and ask the person for the contract terms from the signed contract: Orla holds a
+   supplier contract's amount, term and renewal, not its prices, payment term or clauses.
 2. If there are no Orla tools, use **files**: ask for the bills, the contract terms and any email
    about bank details, and follow `prompt.md` in this folder word for word. Ask for today's date if
    the person did not give it.
@@ -23,7 +23,12 @@ All calls take the `space_id` from `orla_whoami`. If more than one business spac
 which one.
 
 1. Ask which supplier, or which bills, and for the contract terms of each supplier: prices, payment
-   term, price review clause, contract currency, bank details on file.
+   term, price review clause, contract currency, bank details on file. Then
+   `orla_list_supplier_contracts` with `q` set to the supplier's name: if Orla holds the contract,
+   take its `amount`, `currency` and `term_months` as what Orla expects per term, and say when it
+   differs from the terms the person gave. An `answer` of `not_renewing` or `ended` with a bill dated
+   after `renews_on` is a finding: a bill for a term nobody renewed. No contract in Orla is not a
+   finding; say it once.
 2. `orla_list_bills` for the open bills of that supplier (or `orla_get_bills_due` for the coming
    week). Then `orla_read_bill` for each bill: number, dates, currency, `line_items`, tax, total,
    `left_to_pay`, and `requisites` when the connection shows full details.
@@ -44,7 +49,8 @@ Stop there. That is the end of the recipe.
 
 ## What the connection does not show
 
-- Contracts with suppliers, even those kept on the Bills page in Orla: the person attaches the terms.
+- A supplier contract's prices, payment term and clauses: the person attaches the terms. Orla holds
+  its amount, currency, term and renewal (`orla_list_supplier_contracts`).
 - Full bank details, unless the connection was set up with full details on.
 - Releasing a held payment or confirming new bank details: only a person who may sign, in Orla.
 

@@ -18,7 +18,7 @@ HOW TO READ THE FILE
 - Still owed = amount minus amount paid.
 - An invoice is overdue only if its status is sent or partial, something is still owed, and the due
   date is before today. Paid, draft, void and cancelled rows are never overdue. Rows not due yet go in
-  their own short list.
+  their own short list, with their total per currency.
 - Days late = today minus the due date, in calendar days.
 - A credit note or a negative row is not an overdue invoice. List it under the client it belongs to,
   say that it is not applied yet, show the client's total both with and without it, and ask me whether
@@ -74,7 +74,7 @@ FORMAT OF YOUR ANSWER
 1. Control block.
 2. Overdue by client: a table with invoice, still owed, due date, days late, last reminder, next step.
 3. Aging per currency: 1-30, 31-60, 61-90, over 90 days.
-4. Not due yet.
+4. Not due yet, with the total per currency.
 5. Drafts.
 6. Questions for me and anything you could not work out from the file.
 ```

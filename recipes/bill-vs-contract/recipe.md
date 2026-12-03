@@ -9,7 +9,7 @@ modes:
   live: SKILL.md
 data_access:
   file: reads the bills, the contract terms and any email you attach, writes nothing
-  live: reads the supplier bills in Orla with Orla's warnings about new bank details and look-alike bills, and the bills due; you attach the contract terms; pays nothing, changes no bank details
+  live: reads the supplier bills in Orla with Orla's warnings about new bank details and look-alike bills, the bills due and the amount and renewal Orla holds for the supplier's contract; you attach the contract terms; pays nothing, changes no bank details
 checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-26

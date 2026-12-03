@@ -57,10 +57,13 @@ not rebuild it from rows.
    went into the next open one): a bill whose `accrued_on` is in the month but `booking.month` is later
    is a cutoff finding. When `booking.month` is empty, its `reason` says why (`plan`: the books are on
    a higher plan; `not_in_books` or `not_booked`: the books hold no posting for it; `taken_off`): say
-   COULD NOT CHECK for that bill. `service_period` is always empty with `reason: "not_read"`: Orla does
-   not read the period off the paper. `orla_read_bill` for one bill's lines: look there for what
-   period the bill covers. If the lines do not say, the cutoff and deferral checks for it are COULD NOT
-   CHECK: ask the person for the service period, do not guess it.
+   COULD NOT CHECK for that bill. `service_period` is the period the bill covers as its paper prints
+   it (`from`, `to`): a bill whose period ends before the month is a cutoff finding, one whose period
+   runs past the month (a year paid ahead) is a deferral candidate. When it is empty with
+   `reason: "not_read"`, the paper printed no period or the bill was read before Orla took it off
+   the paper: `orla_read_bill` for that bill's lines and look there for what period it covers. If the
+   lines do not say either, the cutoff and deferral checks for it are COULD NOT CHECK: ask the person
+   for the service period, do not guess it.
 5. `orla_missing_receipts` for the month, largest first: expenses without a paper. `by_month` gives
    Orla's own count. If the person says the missing paper sits in their mail, `orla_get_forwarding_address`
    gives the space's own address to forward it to; forwarding is their step (or the ready scenario "Go
