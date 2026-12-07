@@ -5,6 +5,10 @@ Counted with code and rechecked by hand for the as-of date **25 November 2026**.
 invented. The sample is one file because the job needs only the firm's own answers. A run is judged
 against this key.
 
+Rechecked on 7 December 2026, after the wording of Q3 and Q4 changed on 6 December 2026 (Q3 now says
+"41 client companies", Q4 "companies based in the EU"). No number in the questionnaire changed, and
+every figure and trap below still holds.
+
 ## Control figures
 
 - Questions: 20 (Q1 to Q20). Answered: 18. Blank: 2 (Q16, Q17).

@@ -9,7 +9,7 @@ modes:
   live: none
 data_access:
   file: reads the questionnaire and the spending export you attach, writes a draft for the owner, sends nothing
-  live: none, because the policy is drafted from the owner's own answers, and the Orla connection does not read cards, limits or the team
+  live: none, because the policy is drafted from the owner's own answers, not from the books
 checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-26
@@ -102,7 +102,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | | |
 |---|---|
 | Works without Orla | Yes, on files |
-| Works with Orla | No live mode. The policy comes from the owner's answers, and the Orla connection does not read cards, limits or the team |
+| Works with Orla | No live mode. The policy comes from the owner's answers, not from the books |
 | What it does with your data | Reads the questionnaire and the export. Writes a draft for the owner. Changes no card limit, sends nothing |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
 | Not checked on | ChatGPT, Gemini and other models. There is no live mode to check |

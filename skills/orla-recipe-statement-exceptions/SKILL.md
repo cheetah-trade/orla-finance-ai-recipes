@@ -1,6 +1,6 @@
 ---
 name: orla-recipe-statement-exceptions
-description: "Reconcile a client's bank statement to the client's books and sort the exceptions: opening, money in, money out and closing on each side, the lines in the statement and not in the books and the other way round, a class for each (timing, bank-side item, partial, refund or reversal, duplicate, amount mismatch, missing statement page, unexplained), a suggestion for the accountant, and the unexplained difference on its own line. For an accountant whose client's books somebody else kept. Works two ways: on the client's live books through the Orla MCP connection (reads the books and compares a statement handed in, never books, imports or changes anything), or on a statement CSV and a books export from any accounting system. Use when the user asks to reconcile a client's bank account, check a client's statement against their books, find why a client's bank does not agree with the books, or list bank reconciliation exceptions."
+description: "Reconcile a client's bank statement to the client's books and sort the exceptions: opening, money in, money out and closing on each side, the lines in the statement and not in the books and the other way round, a class for each (timing, bank-side item, partial, refund or reversal, duplicate, amount mismatch, missing statement page, unexplained), a suggestion for the accountant, and the unexplained difference on its own line. For an accountant whose client's books somebody else kept. Works two ways: on the client's live books through the Orla MCP connection (reads the books and compares a statement; files the statement in Orla only on the person's yes, never books a line), or on a statement CSV and a books export from any accounting system. Use when the user asks to reconcile a client's bank account, check a client's statement against their books, find why a client's bank does not agree with the books, or list bank reconciliation exceptions."
 ---
 
 # Reconcile a client's bank statement to their books and sort the exceptions
@@ -60,7 +60,7 @@ rows. In step 3 the CSV statement goes to you, the model, as a file: give the pe
    - **A PDF statement:** hand it in with step 4; Orla reads it.
    - **A photo:** hand it in like a PDF. If the answer is a refusal or `not_a_statement`, read it
      yourself as for a CSV and say so.
-4. **Hand the PDF in. This is a write and needs the person's yes**. First look at
+4. **Hand the statement in. This is a write and needs the person's yes, for a CSV too**. First look at
    `statement_reading` of this space in `orla_whoami`: `pdf_or_image` false means Orla will not read a
    PDF here, and `pdf_or_image_why_not` says why (`permissions.denied`: the client has not given you
    the right to use the AI in their space, as on an Accountant seat; say so and use the files mode,

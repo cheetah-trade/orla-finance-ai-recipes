@@ -3,7 +3,7 @@
 Counted by hand for the as-of date **25 November 2026**. A run of the recipe on the sample is
 judged against these figures. Every client, address and invoice in the sample is invented.
 
-## Overdue invoices (status `sent` or `partial`, due date before the as-of date)
+## Overdue invoices (something still owed, due date before the as-of date, not draft, void, cancelled, paid or written off)
 
 | Invoice | Client | Still owed | Days late | Bucket |
 |---|---|---|---|---|

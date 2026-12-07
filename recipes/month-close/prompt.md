@@ -17,7 +17,8 @@ HOW TO READ THE FILES
 - Bank transactions, columns I expect: id, date, account, payee, description, amount (negative is
   money out), currency, category, reconciled (yes or no), note.
 - Bills, columns I expect: bill number, vendor, bill date, service start, service end, amount,
-  currency, date entered, month it was posted to (empty if not posted), status (paid or open), note.
+  currency, date entered, month it was posted to (empty if not posted), status (for example paid or
+  open), note.
 - Ledger summary, columns I expect: account, type, currency, activity for each of the last months,
   closing balance at the end of last month, opening balance this month, closing balance this month,
   bank statement balance at month end (bank accounts only).
@@ -72,8 +73,11 @@ THE CHECKS (run all of them, in this order)
     whose other side is not in the files: could not check.
 12. Payment processors: payouts that arrive net of fees. If a note shows gross and fees, say that
     the fee is not booked separately. Use only figures that are in the file.
-13. Unpaid bills: bills with status open, with bill date and amount per currency. These are for the
-    record, not an error.
+13. Unpaid bills: every bill whose status is not draft, void, cancelled, paid in full or written off,
+    with bill date and amount per currency. "Partly paid" counts as unpaid: if the file does not show
+    what was paid, say that the amount is the full bill. If a status is empty or you do not know it,
+    count the bill as unpaid and tell me which status it was. If there is no status column, the result
+    is COULD NOT CHECK. These are for the record, not an error.
 14. Variance review: for every profit and loss account compare the month with last month. Flag an
     account when the change is at least 20 percent and at least 250.00 in the base currency (use these
     limits unless I give others, and say you used them). For every flagged account, say which rows or
