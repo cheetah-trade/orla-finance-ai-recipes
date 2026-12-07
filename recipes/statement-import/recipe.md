@@ -15,6 +15,7 @@ checked_on:
     - Claude Haiku, without code execution, 2026-11-25
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
+    - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space up to the upload step, 2026-12-07
 last_checked: 2026-11-25
 next_check: 2027-02-25
 video: none yet
@@ -81,6 +82,8 @@ Runs on the sample files, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited; the run stopped before the upload, so the proof and the matching (steps 4 to 8) were not run live.
+
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
 
@@ -115,9 +118,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads and previews. Hands in the file and imports only on your yes for that exact step and preview. Never moves money |
-| Checked on | Claude Sonnet and Claude Haiku (file) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
-| Last checked | 25 November 2026 |
+| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space, up to the upload) |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode after the upload: the balance proof and the matching |
+| Last checked | 7 December 2026 |
 
 ## 9. Next to this one
 

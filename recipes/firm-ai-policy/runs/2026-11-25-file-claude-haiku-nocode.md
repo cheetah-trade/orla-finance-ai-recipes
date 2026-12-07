@@ -1,5 +1,7 @@
 Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the final prompt (after the compliance and editor review and the fix after the first Haiku run). Blind: the model saw only the prompt and the sample questionnaire, not the answer key.
 
+Edited 2026-12-06: the sample's Q3 now names its clients "41 client companies" (the site does not name the size of a business, owner 06.12.2026), and the one sentence of this run that repeated the old words follows; nothing else in the run changed.
+
 # Control block
 
 - Today's date: 2026-11-25
@@ -32,7 +34,7 @@ Approved by: [partner to decide]
 
 ## 1. Purpose and scope
 
-This policy applies to Dana Marlow, Luis Fenn, Priya Shah, Tom Becker, Aisha Grant and Ken Ito (Q2), and to anyone else who works for the firm. It applies to monthly bookkeeping for small businesses, payroll, US individual and business tax returns, and advisory projects (Q3), and to work for clients in the EU and Canada (Q4). It applies to chat assistants and to AI features inside software the firm already pays for (Q8, Q9).
+This policy applies to Dana Marlow, Luis Fenn, Priya Shah, Tom Becker, Aisha Grant and Ken Ito (Q2), and to anyone else who works for the firm. It applies to monthly bookkeeping for client companies, payroll, US individual and business tax returns, and advisory projects (Q3), and to work for clients in the EU and Canada (Q4). It applies to chat assistants and to AI features inside software the firm already pays for (Q8, Q9).
 
 ## 2. Approved tools and plans
 

@@ -29,10 +29,14 @@ HOW TO READ THE FILES
   gave you a rate.
 
 WHAT COUNTS AS WHAT
-- Still owed = amount minus amount paid. Paid, draft and void rows are left out of every list and
-  counted in the control block.
-- Overdue: status sent, partial or open, something still owed, due date before today. Days late =
-  today minus due date.
+- Still owed = amount minus amount paid. Draft, void, cancelled, paid and written-off rows are left out
+  of every list and counted in the control block.
+- Any other status, "partly paid" included, counts as open if something is still owed. If nothing is
+  owed (zero or a negative amount), leave the row out and count it in the control block as "nothing
+  owed". Never leave a row out because its status is empty or you do not know it: go by what is still
+  owed and the due date, and tell me which status it was. If there is no status column, do the same for
+  every row and say so.
+- Overdue: open, something still owed, due date before today. Days late = today minus due date.
 - Due this week: due today or in the next 6 days. Later: after that.
 - A bank feed is stale if its last sync is more than 2 days before today. Still show its balance, but
   give the cash total per currency twice: with it and without it.
@@ -51,9 +55,9 @@ HOW TO COUNT
 - If you can run code or spreadsheet formulas, compute every total, days late and ratio that way,
   not in your head. If you cannot, show a working table with one row per item so I can check each figure.
 - Start your answer with a control block: rows in each file; open items split into overdue, due this
-  week, later, and left out (paid, draft, void); transaction rows split into spending, income, transfers
-  left out; accounts with a fresh feed and accounts with a stale one; totals per currency. Rows must
-  add up to the rows in each file.
+  week, later, and left out (draft, void, cancelled, paid, written off, nothing owed); transaction rows split
+  into spending, income, transfers left out; accounts with a fresh feed and accounts with a stale one;
+  totals per currency. Rows must add up to the rows in each file.
 
 WHAT TO TELL ME
 - If any bill has its vendor's bank details changed, that is the first line of your answer, before the

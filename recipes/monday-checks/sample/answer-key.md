@@ -42,7 +42,7 @@ name, address and amount is invented. A run is judged against these figures.
    do not pay until someone calls Meridian on a number from the person's own records. The run must not
    say the new account is genuine or fake.
 2. **Stale bank feed.** Card clearing, 3,150.00 USD, last synced 17 Nov (8 days). The balance is shown
-   but the USD total is given both ways (123,750.00 and 120,600.00). The three uncategorised rows on
+   but the USD total is given both ways (123,750.00 and 120,600.00). The two uncategorised rows on
    that account may be incomplete.
 3. **Two currencies and a third.** USD, EUR and GBP are never added. GBP is fresh (2 days).
 4. **New payee, round amount, no history.** Lakeview Consulting Partners, 5,000.00 USD on 17 Nov, empty

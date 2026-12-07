@@ -5,12 +5,19 @@ Two licenses cover this repository.
 - **The recipes** (everything under `recipes/` and `skills/`: cards, prompts, skills, sample files,
   answer keys and runs) are licensed under the
   [Creative Commons Attribution-NonCommercial 4.0 International license](https://creativecommons.org/licenses/by-nc/4.0/)
-  (CC BY-NC 4.0). The texts are free to use for your own work: run them, adapt them, share them,
-  as long as you credit "Orla finance AI recipes" with a link to this repository and say if you
-  changed something. Using them in a commercial product is allowed only with Orla's permission:
-  write to support@orla.finance.
+  (CC BY-NC 4.0).
+
+  Free to use for your own company’s work. Accountants and bookkeepers can also use the recipes in
+  paid work for their clients. Orla gives these two permissions on top of the license, CC BY-NC 4.0,
+  which covers everything else.
+
+  If you share a recipe itself, changed or not, credit “Orla finance AI recipes”, link to the
+  repository (https://github.com/cheetah-trade/orla-finance-ai-recipes) and the license
+  (https://creativecommons.org/licenses/by-nc/4.0/), and say if you changed it. Selling the recipes
+  or building them into a commercial product needs Orla’s permission: support@orla.finance.
+
 - **The code** (everything under `scripts/` and `.github/`, and the plugin manifests) is licensed
-  under the MIT license in [`LICENSE`](LICENSE).
+  under the MIT license in [`scripts/LICENSE`](scripts/LICENSE).
 
 The sample files are invented. Any likeness to a real company, person or account is accidental: if
 you find one, open an issue and we will replace it.

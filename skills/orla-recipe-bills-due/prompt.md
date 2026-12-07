@@ -27,7 +27,13 @@ HOW TO READ THE FILES
   convert unless I gave you a rate.
 
 DUE DATES AND WHAT IS OPEN
-- Still owed = amount minus amount paid. Paid and void rows are left out and counted in the control block.
+- Still owed = amount minus amount paid. Draft, void, cancelled, paid and written-off rows are left out
+  and counted in the control block.
+- Any other status, "partly paid" included, counts as open if something is still owed. If nothing is
+  owed (zero or a negative amount), leave the row out and count it in the control block as "nothing
+  owed". Never leave a row out because its status is empty or you do not know it: go by what is still
+  owed and the due date, and tell me which status it was. If there is no status column, do the same for
+  every row and say so.
 - Due date: use the due date column. If it is empty, work it out from the bill date and the payment
   terms: "net N" means bill date plus N calendar days, "due on receipt" means the bill date. Mark every
   due date you worked out as "worked out from terms" and show the sum. If the terms are missing or you
@@ -47,10 +53,10 @@ HOW TO COUNT
 - If you can run code or spreadsheet formulas, compute due dates, days late, totals and the cash test
   that way, not in your head. If you cannot, show a working table with one row per bill so I can check
   each figure.
-- Start your answer with a control block: rows in the file, rows left out (paid, void), rows open,
-  split into overdue, due this week and later; rows held for bank details; probable duplicates; total
-  due now (overdue plus this week) per currency; cash above the minimum per currency (cash on hand
-  minus the minimum). Rows must add up to the rows in the file.
+- Start your answer with a control block: rows in the file, rows left out (draft, void, cancelled, paid,
+  written off, nothing owed), rows open, split into overdue, due this week and later; rows held for bank
+  details; probable duplicates; total due now (overdue plus this week) per currency; cash above the minimum per
+  currency (cash on hand minus the minimum). Rows must add up to the rows in the file.
 
 THE PLAN
 - Cash available to pay = cash on hand minus the minimum to keep, per currency, as of the date in the cash file.

@@ -52,8 +52,10 @@ HOW TO READ THE FILES
   a value is empty, write "no data". If the file does not say how an account's balance is signed,
   ask me; do not assume.
 - Dates: if a date could be read two ways (03/04/2026), do not pick one. List the row and ask me.
-- Only rows dated inside the month count as the month's rows. Rows dated before or after it are
-  listed as left out, with their dates; you may still use them as evidence (check 1).
+- Only rows dated inside the month count as the month's rows. A row's date is its date column (the
+  day of the transaction), never its last modified, entered or reconciled date: a last modified date
+  is evidence only (check 1). Rows dated before or after the month are listed as left out, with their
+  dates; you may still use them as evidence (check 1).
 - Never merge, split, drop or reorder rows. Every row in the file is accounted for in the control
   block.
 - Never add amounts in different currencies. Give every total per currency, and never convert.
@@ -103,12 +105,14 @@ THE CHECKS (run all of them, in this order, per account where it applies)
    files: AMBER.
 7. Payment processor payouts: a deposit from a payment processor whose description or note shows a
    gross amount and fees, booked as revenue at the net amount. Show gross, fees and net only as the
-   file states them. A payout with no gross or fee figures in the file: AMBER, ask for the payout
-   report.
+   file states them. Revenue booked at the net amount is RED, class "revenue booked net of fees",
+   with the row id and the payee, even when the file states the gross and the fees. A payout with
+   no gross or fee figures in the file: AMBER, ask for the payout report.
 8. Parking categories: rows in Uncategorized, Ask My Accountant, Suspense or a category like them.
    Any such row makes this check RED, class "parking category", because the category is not final;
    ask the client what the payment was for.
-   Count and totals per currency, money in and money out separately.
+   Count and totals per currency over all accounts together, not per account: money in and money
+   out separately, then the net of the two.
 9. Possibly personal spending in a business account: a row whose payee, day or note suggests it may
    not be a business cost. State only the facts (payee, date and weekday, amount, note). Never call
    it personal: it is a question.

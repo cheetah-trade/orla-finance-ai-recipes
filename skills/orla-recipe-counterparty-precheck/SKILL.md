@@ -27,10 +27,14 @@ which one.
    check it in file mode.
 2. `orla_read_contact` for each one: legal name, country, registration number, VAT or tax number,
    roles. Compare them with what the person's invoice or contract says, by the name rules in
-   `prompt.md` (legal form set aside, diacritics and transliteration shown, never decided). The
-   connection does not give the full account number, the history of bank-detail changes or the
-   website, and emails may come back masked: the bank-details and email-domain checks rest on what
-   the person brings in step 5.
+   `prompt.md` (legal form set aside, diacritics and transliteration shown, never decided). If the
+   connection shows payment details, compare `email_domain` with the sender's domain,
+   each bank rail's `bank_country` with the claimed bank country, and `requisites_changed_on` with
+   the timing of the change request (the UTC day details were last added, replaced or removed).
+   Treat an unknown value as unchecked. If the connection hides details these fields are absent.
+   The full bank account number, history of values and website are unavailable. Use evidence from
+   step 5 for those checks. Ask the person to confirm changed details by calling a number they
+   already trust.
 3. `orla_counterparty_check` for each contact. Read its answer as it is:
    - `checked: false`: Orla has no screening on file for this contact. Say so, and never call the
      contact clear. The person can run a check from the contact's page in Orla (`open_in_orla`); you
@@ -62,7 +66,7 @@ Stop there. That is the end of the recipe.
 
 - The names behind possible matches: the person sees them on the contact's page in Orla.
 - Starting a screening, which may cost the space a check: only the person, in Orla.
-- Bank details of the contact and their history: the person checks them in Orla before paying.
+- Full bank account numbers and earlier values: the person checks the original documents before paying.
 - Orla's own fraud monitoring of payouts: in Orla, not through this connection.
 
 ## Never

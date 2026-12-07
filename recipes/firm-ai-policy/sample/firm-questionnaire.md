@@ -25,11 +25,11 @@ Answer:
 | Ken Ito | Office manager | Office, phones, IT |
 
 ### Q3. What work do you do for clients?
-Answer: Monthly bookkeeping for 41 small businesses. Payroll for 12 of them. US tax returns: about
+Answer: Monthly bookkeeping for 41 client companies. Payroll for 12 of them. US tax returns: about
 230 individual returns and 35 business returns a season. A few advisory projects a year.
 
 ### Q4. Where are your clients?
-Answer: Most are in the US. 6 bookkeeping clients are small companies based in the EU (Germany,
+Answer: Most are in the US. 6 bookkeeping clients are companies based in the EU (Germany,
 Ireland, the Netherlands); we keep their books in EUR. 3 individual tax clients live in Canada.
 
 ### Q5. Who is responsible for IT and security?

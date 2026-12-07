@@ -11,12 +11,13 @@ data_access:
   live: reads the month's status, transactions, bills and reports, prepares drafts for a person, writes nothing, and has no write step at all
 checked_on:
   file:
-    - Claude Sonnet, with code execution, 2026-11-25
-    - Claude Haiku, without code execution, 2026-11-25
+    - Claude Sonnet, with code execution, 2026-12-07
+    - Claude Haiku, without code execution, 2026-12-07
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
-next_check: 2027-02-25
+    - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
+last_checked: 2026-12-07
+next_check: 2027-03-07
 video: none yet
 related: [sort-uncategorized, statement-import, investor-update]
 ---
@@ -79,10 +80,12 @@ statement comparison.
 
 Runs on the sample files, unedited:
 
-- [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md)
+- [Claude Haiku, without code](runs/2026-12-07-file-claude-haiku-nocode.md)
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
+
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -118,9 +121,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Prepares drafts for a person. Never posts, closes or moves money and has no write step |
-| Checked on | Claude Sonnet and Claude Haiku (file) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
-| Last checked | 25 November 2026 |
+| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
+| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. |
+| Last checked | 7 December 2026 |
 
 ## 9. Next to this one
 

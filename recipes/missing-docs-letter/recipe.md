@@ -146,7 +146,7 @@ The full answer for the sample is in
 | Works with Orla | Yes, on one client's live books; earlier requests and unmatched files are pasted by you |
 | What it does with your data | Reads. Drafts a letter and an internal table for a person. Never sends, never attaches files, never asks the client for secrets, and has no write step |
 | Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026 |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
 | Last checked | 25 November 2026 |
 
 ## 9. Next to this one

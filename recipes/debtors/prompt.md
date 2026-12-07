@@ -16,9 +16,14 @@ HOW TO READ THE FILE
   tell me which one you used for what before you go on. If a value is empty, write "no data". Never
   guess a date, an amount, an email or a name.
 - Still owed = amount minus amount paid.
-- An invoice is overdue only if its status is sent or partial, something is still owed, and the due
-  date is before today. Paid, draft, void and cancelled rows are never overdue. Rows not due yet go in
-  their own short list.
+- An invoice is overdue if something is still owed and the due date is before today, unless its status
+  says draft, void, cancelled, paid in full or written off. Rows with those statuses are never overdue.
+  "Partly paid" is not paid: the rest is still owed.
+- Accounting systems name statuses differently (sent, open, awaiting payment, overdue). Never leave a
+  row out because its status is empty or you do not know it: go by what is still owed and the due date,
+  and tell me which status it was. If there is no status column, do the same for every row and say so.
+- Rows with something still owed that are not due yet go in their own short list, with their total per
+  currency. Leave out the statuses that are never overdue.
 - Days late = today minus the due date, in calendar days.
 - A credit note or a negative row is not an overdue invoice. List it under the client it belongs to,
   say that it is not applied yet, show the client's total both with and without it, and ask me whether
@@ -32,8 +37,8 @@ HOW TO COUNT
   way, not in your head. If you cannot, show a working table with one row per invoice so I can check
   each figure.
 - Start your answer with a control block: rows in the file, rows counted as overdue, rows not due
-  yet, rows left out and why (paid, draft, credit), and the overdue total per currency. The rows must
-  add up to the rows in the file.
+  yet, rows left out and why (draft, void, cancelled, paid, written off, credit, nothing owed, no due
+  date), and the overdue total per currency. The rows must add up to the rows in the file.
 
 NEXT STEP FOR EACH CLIENT (read the notes column first, it overrides the ladder)
 - Note says the invoice is disputed: no reminder. Next step is to settle the dispute. Tell me what
@@ -74,7 +79,7 @@ FORMAT OF YOUR ANSWER
 1. Control block.
 2. Overdue by client: a table with invoice, still owed, due date, days late, last reminder, next step.
 3. Aging per currency: 1-30, 31-60, 61-90, over 90 days.
-4. Not due yet.
+4. Not due yet, with the total per currency.
 5. Drafts.
 6. Questions for me and anything you could not work out from the file.
 ```

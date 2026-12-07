@@ -66,16 +66,18 @@
       },
       "data_access": {
         "file": "reads the team list, the approval rules and your wishes that you attach, writes nothing",
-        "live": "none for the rules, because the Orla connection does not read a space's team, roles or approval rules; the skill runs on what you copy from Team & access and can show the payments waiting for a signature"
+        "live": "reads the team with each person's role, rights, two-factor and last sign-in, and the approval rules with the people they name, for an owner or an admin of the space; no email addresses; changes nothing"
       },
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-26",
           "Claude Haiku, without code execution, 2026-11-26"
         ],
-        "live": []
+        "live": [
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-27"
+        ]
       },
-      "last_checked": "2026-11-26",
+      "last_checked": "2026-11-27",
       "next_check": "2027-02-26",
       "video": "none yet",
       "related": [
@@ -219,7 +221,7 @@
       },
       "data_access": {
         "file": "reads the bills, the contract terms and any email you attach, writes nothing",
-        "live": "reads the supplier bills in Orla with Orla's warnings about new bank details and look-alike bills, and the bills due; you attach the contract terms; pays nothing, changes no bank details"
+        "live": "reads the supplier bills in Orla with Orla's warnings about new bank details and look-alike bills, the bills due and the amount and renewal Orla holds for the supplier's contract; you attach the contract terms; pays nothing, changes no bank details"
       },
       "checked_on": {
         "file": [
@@ -270,15 +272,16 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Sonnet, with code execution, 2026-12-07",
+          "Claude Haiku, without code execution, 2026-12-07"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "monday-checks",
@@ -296,8 +299,10 @@
         ],
         "answer_key": "recipes/bills-due/sample/answer-key.md",
         "runs": [
-          "recipes/bills-due/runs/2026-11-25-file-claude-haiku-nocode.md",
-          "recipes/bills-due/runs/2026-11-25-file-claude-sonnet-code.md"
+          "recipes/bills-due/runs/2026-11-25-file-claude-haiku-nocode-before-fix.md",
+          "recipes/bills-due/runs/2026-11-25-file-claude-sonnet-code-before-fix.md",
+          "recipes/bills-due/runs/2026-12-07-file-claude-haiku-nocode.md",
+          "recipes/bills-due/runs/2026-12-07-file-claude-sonnet-code.md"
         ]
       }
     },
@@ -320,7 +325,8 @@
           "Claude Haiku, without code execution, 2026-11-25"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
       "last_checked": "2026-11-25",
@@ -509,15 +515,16 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Sonnet, with code execution, 2026-12-07",
+          "Claude Haiku, without code execution, 2026-12-07"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "bills-due",
@@ -534,8 +541,12 @@
         ],
         "answer_key": "recipes/debtors/sample/answer-key.md",
         "runs": [
-          "recipes/debtors/runs/2026-11-25-file-claude-haiku-nocode.md",
-          "recipes/debtors/runs/2026-11-25-file-claude-sonnet-code.md"
+          "recipes/debtors/runs/2026-11-25-file-claude-haiku-nocode-before-fix.md",
+          "recipes/debtors/runs/2026-11-25-file-claude-sonnet-code-before-fix.md",
+          "recipes/debtors/runs/2026-11-27-file-claude-haiku-nocode-before-fix.md",
+          "recipes/debtors/runs/2026-11-27-file-claude-sonnet-code-before-fix.md",
+          "recipes/debtors/runs/2026-12-07-file-claude-haiku-nocode.md",
+          "recipes/debtors/runs/2026-12-07-file-claude-sonnet-code.md"
         ]
       }
     },
@@ -654,7 +665,8 @@
           "Claude Haiku, without code execution, 2026-11-25"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
       "last_checked": "2026-11-25",
@@ -744,15 +756,16 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Sonnet, with code execution, 2026-12-07",
+          "Claude Haiku, without code execution, 2026-12-07"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "debtors",
@@ -771,8 +784,10 @@
         ],
         "answer_key": "recipes/monday-checks/sample/answer-key.md",
         "runs": [
-          "recipes/monday-checks/runs/2026-11-25-file-claude-haiku-nocode.md",
-          "recipes/monday-checks/runs/2026-11-25-file-claude-sonnet-code.md"
+          "recipes/monday-checks/runs/2026-11-25-file-claude-haiku-nocode-before-fix.md",
+          "recipes/monday-checks/runs/2026-11-25-file-claude-sonnet-code-before-fix.md",
+          "recipes/monday-checks/runs/2026-12-07-file-claude-haiku-nocode.md",
+          "recipes/monday-checks/runs/2026-12-07-file-claude-sonnet-code.md"
         ]
       }
     },
@@ -791,15 +806,16 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Sonnet, with code execution, 2026-12-07",
+          "Claude Haiku, without code execution, 2026-12-07"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "sort-uncategorized",
@@ -818,8 +834,12 @@
         ],
         "answer_key": "recipes/month-close/sample/answer-key.md",
         "runs": [
-          "recipes/month-close/runs/2026-11-25-file-claude-haiku-nocode.md",
-          "recipes/month-close/runs/2026-11-25-file-claude-sonnet-code.md"
+          "recipes/month-close/runs/2026-11-25-file-claude-haiku-nocode-before-fix.md",
+          "recipes/month-close/runs/2026-11-25-file-claude-sonnet-code-before-fix.md",
+          "recipes/month-close/runs/2026-11-28-file-claude-haiku-nocode-before-fix.md",
+          "recipes/month-close/runs/2026-11-28-file-claude-sonnet-code-before-fix.md",
+          "recipes/month-close/runs/2026-12-07-file-claude-haiku-nocode.md",
+          "recipes/month-close/runs/2026-12-07-file-claude-sonnet-code.md"
         ]
       }
     },
@@ -842,7 +862,8 @@
           "Claude Haiku, without code execution, 2026-11-25"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
       "last_checked": "2026-11-25",
@@ -881,7 +902,7 @@
       },
       "data_access": {
         "file": "reads the questionnaire and the spending export you attach, writes a draft for the owner, sends nothing",
-        "live": "none, because the policy is drafted from the owner's own answers, and the Orla connection does not read cards, limits or the team"
+        "live": "none, because the policy is drafted from the owner's own answers, not from the books"
       },
       "checked_on": {
         "file": [
@@ -979,7 +1000,8 @@
           "Claude Haiku, without code execution, 2026-11-25"
         ],
         "live": [
-          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space up to the upload step, 2026-12-07"
         ]
       },
       "last_checked": "2026-11-25",
@@ -1021,14 +1043,14 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Sonnet, with code execution, 2026-11-28",
+          "Claude Haiku, without code execution, 2026-11-28"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
+      "last_checked": "2026-11-28",
       "next_check": "2027-02-25",
       "video": "none yet",
       "related": [
@@ -1049,7 +1071,9 @@
         "runs": [
           "recipes/take-over-month/runs/2026-11-25-file-claude-haiku-nocode-before-fix.md",
           "recipes/take-over-month/runs/2026-11-25-file-claude-haiku-nocode.md",
-          "recipes/take-over-month/runs/2026-11-25-file-claude-sonnet-code.md"
+          "recipes/take-over-month/runs/2026-11-25-file-claude-sonnet-code.md",
+          "recipes/take-over-month/runs/2026-11-28-file-claude-haiku-nocode.md",
+          "recipes/take-over-month/runs/2026-11-28-file-claude-sonnet-code.md"
         ]
       }
     },

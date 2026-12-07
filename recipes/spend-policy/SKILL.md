@@ -1,6 +1,6 @@
 ---
 name: orla-recipe-spend-policy
-description: "Draft a company spending policy from the owner's questionnaire: limits per purchase and per month for each role, who approves whom, what needs asking first, receipts, travel, clients and gifts, what is never allowed, and the decisions only the owner can make (contradictions, unclear answers, missing rules). Then test the limits on an export of past card spending and expense claims: rows outside the draft, split purchases, months over the limit, claims after someone left. Works on files only: the Orla MCP connection does not read cards, limits or the team, so no Orla tool is called. Use when the user asks for an expense policy, a spending policy, card limits by role, or rules for company cards and expense claims. It gives no tax or employment advice and fills in no official rate."
+description: "Draft a company spending policy from the owner's questionnaire: limits per purchase and per month for each role, who approves whom, what needs asking first, receipts, travel, clients and gifts, what is never allowed, and the decisions only the owner can make (contradictions, unclear answers, missing rules). Then test the limits on an export of past card spending and expense claims: rows outside the draft, split purchases, months over the limit, claims after someone left. Works on files only: the policy comes from the owner's own answers, so no Orla tool is called, even with the Orla MCP connection. Use when the user asks for an expense policy, a spending policy, card limits by role, or rules for company cards and expense claims. It gives no tax or employment advice and fills in no official rate."
 ---
 
 # Draft a company spending policy with limits by role
@@ -11,10 +11,9 @@ approves nothing, sends nothing and gives no tax or employment advice.
 
 ## One mode: files
 
-This recipe has no live mode. The policy comes from the owner's own answers, and the Orla MCP
-connection does not read a space's cards, their limits or its team. Do not call any Orla tool for
-this recipe, even when the Orla tools are connected. With no Orla tools connected, it runs the same
-way.
+This recipe has no live mode. The policy comes from the owner's own answers, not from the books. Do not call any
+Orla tool for this recipe, even when the Orla tools are connected. With no Orla tools connected, it
+runs the same way.
 
 1. Ask for today's date if the person did not give it.
 2. Ask for the filled-in questionnaire (the questions are in `sample/company-questionnaire.md` in

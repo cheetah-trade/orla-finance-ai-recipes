@@ -74,7 +74,7 @@ for (const f of walk(ROOT)) {
   const st = lstatSync(p);
   if (st.isSymbolicLink()) problems.push(`${f}: symlink`);
   else if (!ALLOWED_EXT.has(extname(f))) problems.push(`${f}: file type ${extname(f) || "(none)"} is not accepted`);
-  else if (extname(f) === "" && !["LICENSE", ".gitignore"].includes(f)) problems.push(`${f}: file without an extension`);
+  else if (extname(f) === "" && !["scripts/LICENSE", ".gitignore"].includes(f)) problems.push(`${f}: file without an extension`);
   else if ((st.mode & 0o111) !== 0 && !f.startsWith("scripts/")) problems.push(`${f}: executable outside scripts/`);
   else if (st.size > 512 * 1024) problems.push(`${f}: larger than 512 KB`);
 }

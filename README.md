@@ -101,7 +101,15 @@ samples, and samples that still match their answer keys.
 
 ## License
 
-Recipes (cards, prompts, skills, samples, keys, runs) under CC BY-NC 4.0, code under MIT. The
-texts are free to use for your own work; using them in a commercial product is allowed only with
-Orla's permission: write to support@orla.finance. See [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md)
-and [`LICENSE`](LICENSE).
+Recipes (cards, prompts, skills, samples, keys, runs) under CC BY-NC 4.0, code under MIT.
+
+Free to use for your own company’s work. Accountants and bookkeepers can also use the recipes in
+paid work for their clients. Orla gives these two permissions on top of the license, CC BY-NC 4.0,
+which covers everything else.
+
+If you share a recipe itself, changed or not, credit “Orla finance AI recipes”, link to the
+repository (https://github.com/cheetah-trade/orla-finance-ai-recipes) and the license
+(https://creativecommons.org/licenses/by-nc/4.0/), and say if you changed it. Selling the recipes or
+building them into a commercial product needs Orla’s permission: support@orla.finance.
+
+See [`LICENSE-CONTENT.md`](LICENSE-CONTENT.md) and [`scripts/LICENSE`](scripts/LICENSE).
