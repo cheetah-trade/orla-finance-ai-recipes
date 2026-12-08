@@ -126,7 +126,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Yes, on live books, with the bank's message and the list of restricted accounts from you |
 | What it does with your data | Reads. Prepares a plan and a draft letter for a person. Sends nothing, never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on a real bank's message. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on a real bank's message. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps that read the payments due and the payment queue were changed on 1 December 2026, when Orla began to name the account a payment is set up on; the run is from before that and says the opposite, and the steps have not been run since |
 | Not legal advice | It separates available money from locked money and drafts questions for the bank. It does not say what your rights are, why the account was frozen or when it will be released |
 | Last checked | 25 November 2026 |
 

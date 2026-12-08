@@ -31,7 +31,8 @@ limits on what people actually spent, so they fit before anyone has to live by t
 
 ## 2. Run it
 
-- **On files, in any AI model:** fill in the questionnaire (copy the one in `sample/`),
+- **On files, in any AI model:** fill in the questionnaire (take the questions from
+  [`sample/company-questionnaire.md`](sample/company-questionnaire.md) and delete its answers first),
   export a few months of card spending and expense claims, then paste the prompt from
   [`prompt.md`](prompt.md), set today's date and attach both.
 
@@ -55,7 +56,9 @@ It drafts; the owner decides. It gives no tax or employment advice and fills in 
 - An export of spending for the last few months: date, person, role, merchant, category, amount,
   receipt yes or no, a note (nights, guests, items).
 
-A full sample on invented data: `sample/`.
+A full sample on invented data: `sample/`. Its questionnaire is filled in for an invented
+company, and its last section holds a line addressed to an AI, put there as a test. If you use it as
+your form, keep the questions and delete every answer and that line.
 
 The export needs names, roles, amounts, merchants and dates. Remove card numbers, bank details and
 home addresses; keep a note only where it gives nights, guests or items.
@@ -74,12 +77,13 @@ home addresses; keep a note only where it gives nights, guests or items.
 
 ## 6. What comes out
 
-Runs on the sample, unedited:
+Runs on the sample, unedited except for the first line of each file, which we added to say how the
+run was made:
 
 - [Claude Sonnet, with code](runs/2026-11-26-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md): it finds both months
-  over the team lead limit, but counts seven team lead months with spending where its own table
-  shows eight
+- [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md). One model error,
+  left as it came out: it finds both months over the team lead limit, but counts seven
+  team lead months with spending where its own table shows eight
 
 What a correct run must find on the sample: [`sample/answer-key.md`](sample/answer-key.md).
 
@@ -105,7 +109,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | No live mode. The policy comes from the owner's answers, not from the books |
 | What it does with your data | Reads the questionnaire and the export. Writes a draft for the owner. Changes no card limit, sends nothing |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models. There is no live mode to check |
+| Not checked on | ChatGPT, Gemini and other models. There is no live mode to check. The skill's step that gives you the questions when you have no questionnaire was corrected on 8 December 2026 (the questions only, without the sample's answers) and has not been run since |
 | Last checked | 26 November 2026 |
 
 ## 9. Next to this one

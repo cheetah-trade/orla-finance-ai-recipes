@@ -1,8 +1,9 @@
 # Answer key for the month-close sample
 
 Counted by hand and rechecked with code for the as-of date **25 November 2026**, closing **October 2026**.
-Files: `october_transactions.csv`, `bills.csv`, `ledger_summary.csv`. Every company, address and amount
-is invented. The sample has three files because the job needs bank rows, bills and the ledger's own
+Files: `october_transactions.csv`, `bills.csv`, `ledger_summary.csv`. Every row and amount
+is invented, and so are the companies, except Stripe, PayPal and Office Depot: real names that stand
+only as payees on invented rows. The sample has three files because the job needs bank rows, bills and the ledger's own
 figures. A run is judged against these figures.
 
 ## Control figures
@@ -36,6 +37,9 @@ figures. A run is judged against these figures.
 | 13 | Unpaid bills | FLAG (advisory) | B-213 (310.00, bill date 18 Sep), B-228, B-229, B-230 |
 | 14 | Variance vs September | 4 flagged | see below |
 | 15 | Receipts, budgets, payments waiting for a signature, earlier months still open | COULD NOT CHECK | not in the files |
+
+Checks 6 and 9 may come out as FAIL or FLAG: the prompt does not say which word to use there. A run is
+judged on the rows and amounts behind them.
 
 ## Drafts for a person (nothing posted)
 

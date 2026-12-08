@@ -94,10 +94,10 @@ Runs on the sample, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md): it cannot compute IBAN
-  check digits, so it marks every IBAN not verified, and it stops C1, C2 and C6 where the key says
-  clarify
+  check digits, so it marks every IBAN not verified, and it stops C1 and C2 where the key says
+  clarify (the run's first line also names C6, but there the key accepts either)
 
-Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
+Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. The run is from before 26 November and 5 December 2026: where it says the connection gives no email domain, and the same word for a reviewed and an unreviewed match, it is out of date.
 
 What a correct run must find on the sample: [`sample/answer-key.md`](sample/answer-key.md).
 
@@ -110,7 +110,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - **A sanctions match.** Read the reasons the answer gives (date of birth, country, aliases). If you
   cannot rule a match out with facts, do not pay, and ask your bank or a compliance adviser.
 - **IBAN check digits.** A model without code cannot compute them; the recipe then marks every IBAN
-  as not verified. In the runs on the sample it therefore did not find the IBAN with a typo: check
+  as not verified. The sample run without code therefore did not find the IBAN with a typo: check
   each IBAN in your bank's payment screen yourself. A passing IBAN only means the number is well formed, not that it belongs to that
   company.
 - **New bank details by email** are the most common way money goes to the wrong place. Call a number
@@ -128,7 +128,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Yes, on your contacts, with Orla's screening result for each |
 | What it does with your data | Reads. Prepares questions for a person. Pays nothing, contacts nobody, starts no paid check |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models; real register and list outputs (the sample's lookups are invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models; real register and list outputs (the sample's lookups are invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps that tell an unreviewed sanctions match from a confirmed one (step 3, changed on 26 November 2026) and that compare the email domain, the bank country and the day the bank details last changed (step 2, changed on 5 December 2026) are newer than that run and have not been run since |
 | Not a screening | It is a preliminary check of what you brought. It does not replace a sanctions screening your business may be required to run |
 | Last checked | 25 November 2026 |
 

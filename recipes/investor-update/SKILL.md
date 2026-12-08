@@ -20,7 +20,9 @@ Do not mix the modes in one answer.
 ## Live books
 
 All calls take the `space_id` from `orla_whoami`. If more than one business space is in reach, ask which.
-If `masked` is true, client names come back masked: say so. If `accounts_restricted` is true, the whole
+If `masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one. If `accounts_restricted` is true, the whole
 space reports are refused: tell the person which part they do not see and do not rebuild it.
 
 1. Ask which month the update is for (default: the last full month) and ask for the founder's notes:

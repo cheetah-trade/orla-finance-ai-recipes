@@ -30,8 +30,9 @@ Do not mix the modes in one answer, except in the one case named in step 3 below
 One client per run. `orla_whoami` lists the spaces this connection reaches, with `perms`,
 `accounts_restricted` and `masked`. If more than one client space is in reach, ask which client; never
 read two clients in one answer and never mention one client's data while working on another. If
-`masked` is true, payees come back partly hidden: say that matching by payee is weaker, and that
-amounts and dates still match. All calls take that space's `space_id`. On a connection with the
+`masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one. All calls take that space's `space_id`. On a connection with the
 client's Accountant role the reading calls answer as they do for the owner; only handing a statement
 in for Orla to read can be refused (step 4).
 
@@ -43,8 +44,9 @@ rows. In step 3 the CSV statement goes to you, the model, as a file: give the pe
 1. `orla_list_accounts` with `space_id`: find the bank account the statement belongs to (currency,
    name, last four digits). If none fits, stop and ask. Keep its `account_id`.
 2. Ask the person for the statement and for the figures printed on it: opening balance, closing
-   balance, period, and the number of pages. The connection does not return the printed closing balance or
-   page balances, so the checks of the statement on its own (pages present, each page adding up) come
+   balance, period, and the number of pages. The connection does not return the page count or
+   page balances, and it returns the printed opening and closing balance only of a PDF or a photo, when
+   Orla's reader can see them (`balance_proof` in step 6), so the checks of the statement on its own (pages present, each page adding up) come
    from what the person reads off the paper. Say so in the answer.
 3. Which side Orla reads depends on the file:
    - **A CSV statement: read it yourself.** Orla reads a CSV only as the bank exported it, header row
@@ -73,8 +75,8 @@ rows. In step 3 the CSV statement goes to you, the model, as a file: give the pe
    statement). If the call is refused with `permissions.denied`, the client has not given you
    statement reading: say so and use the files mode. Ask for the yes in one sentence that names all three facts,
    for example: "File this PDF in <client>'s Documents, where the client's team will see it and this
-   skill cannot remove it, and spend one statement reading from the client's AI allowance?" Then, on
-   the yes, call `orla_upload_document` with `space_id`, `filename`, `content_type`,
+   skill cannot remove it, and spend one statement reading from the client's AI allowance?" (For a CSV leave the allowance out: it
+   spends none.) Then, on the yes, call `orla_upload_document` with `space_id`, `filename`, `content_type`,
    `content_base64` (up to 1 MB), `read_statement: true`, a new `idempotency_key` and a
    `rationale` ("statement handed in to reconcile, not to import"). A larger file: leave
    `content_base64` out, and the answer gives a one-time `upload_url` (five minutes) for an HTTP
@@ -91,7 +93,8 @@ rows. In step 3 the CSV statement goes to you, the model, as a file: give the pe
 6. Optional, a read that writes nothing: `orla_preview_statement_import` with `space_id`, `document_id`
    and `account_id` shows what Orla read off the statement: `rows_read`, every row with `date`, `amount`,
    `payee` and `note` (in `rows` and `not_booking`), `opening_balance` (empty when the account already
-   has one), `balance_break` (true when the statement's balances do not add up, which is often a missing
+   has one), `balance_proof` (the printed `opening` and `printed_closing`, the `computed_closing` and the
+   `difference`, empty where the reader saw no balance), `balance_break` (true when the statement's balances do not add up, which is often a missing
    page: put it first) and `holder_differs`. While `status` is `reading`, wait a few seconds and call
    again. Never set `accept_balance_break` or `accept_holder`, and never call `orla_import_statement`:
    this recipe imports nothing.
@@ -124,8 +127,8 @@ statement is filed in the client's Documents." (the second sentence only if step
 
 ## What the connection does not give
 
-- The figures printed on the statement (closing balance, page count, page balances): the person reads
-  them off the paper.
+- The page count and page balances printed on the statement, and its opening and closing balance when
+  Orla's reader saw none: the person reads them off the paper.
 - The balances of a CSV: Orla reads a CSV's rows as the bank exported them, not the figures typed
   above them, so in this recipe a CSV statement is read by you from the file. Reading a photo was not
   tested: a refusal or `not_a_statement` means you read it yourself.

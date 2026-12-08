@@ -85,7 +85,7 @@ Runs on the sample files, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited apart from punctuation. One model error, left as it came out: it reads Orla's three-month one-off figure as November's, and from it gives a November burn without one-off rows that the report does not hold.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited apart from punctuation. One model error, left as it came out: it reads Orla's three-month one-off figure as November's, and from it gives a November burn without one-off rows that the report does not hold. It also says client names are masked: the skill told it so then, and that was wrong. Ordinary names are not hidden.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -125,7 +125,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Drafts a letter for a person to edit. Never sends it and never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a founder's notes: the live run on claude.ai had none, so the list of claims the books do not back has been checked on files only. The skill's text about Orla's average burn and the one-off rows was corrected on 8 December 2026 and has not been run since |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a founder's notes: the live run on claude.ai had none, so the list of claims the books do not back has been checked on files only. The skill's text about Orla's average burn and the one-off rows was corrected on 8 December 2026 and has not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

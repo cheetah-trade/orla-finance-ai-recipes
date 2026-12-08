@@ -53,10 +53,11 @@ name no plan and no price, and give the fallback.
    It recalculates this forecast only and changes nothing in the books.
    - First `scenario: {}` (empty): it lists up to fifty dated rows in `rows` (`row_count` is how many
      there are in all), each with an `id`, a `client_key` where a client pays, a `basis` of known or
-     assumption, a date and an amount.
+     assumption, a date (`on`) and an amount.
    - `minimum_balance`: a number in the base currency. The answer then carries `weeks_below`: each week
-     in which either series went under it on any day, not only on the sampled points. It names the
-     weeks, not how far under: take that from `points`.
+     in which either series went under it on any day, not only on the sampled points. `week` is the
+     Monday of a calendar week, while your table starts on `as_of`: match them by date, not by number. It
+     names the weeks, not how far under: take that from `points`.
    - `delay_client` with `delay_days` (1 to 180), together: copy the `client_key` of a row; every payment
      of that client moves that many days later.
    - `exclude_row`: copy the `id` of one row to leave it out.
@@ -67,15 +68,18 @@ name no plan and no price, and give the fallback.
      accounts: for that, say so, and do the arithmetic yourself on `points` and `orla_list_accounts`,
      labelled as yours.
    - Scenarios are part of the full forecast. A plan with the brief forecast refuses a scenario
-     with `BUSINESS_REPORTS_LOCKED`: say it plainly, name no plan and no price, and test the minimum
-     against `points` yourself, labelled as yours.
+     with `BUSINESS_REPORTS_LOCKED`: say it plainly, name no plan and no price, and go to the fallback
+     below. The brief forecast has no `points`, so there are no weeks to test the minimum against.
 3. `orla_get_business_kpis`: no arguments. Read `liquid_balance`, `average_monthly_burn`,
    `runway_months` (null means the space is not burning), `one_off_net_left_out_of_burn` (negative
    means spend marked one-off was left out; say it beside any burn figure you quote),
    `monthly_recurring_revenue` (active schedules only), `open_receivables`, `open_payables` and
-   `accounts_hidden_from_asker`. `average_monthly_burn` is an average over a window, not last month. Say "net
-   burn" for what the report calls burn only if it is net of income; if you cannot tell, say that you
-   cannot, and do not write "gross" for it.
+   `accounts_hidden_from_asker`. `average_monthly_burn` is net burn (spending minus income received),
+   averaged over the last three full calendar months, not last month: call it net, never gross.
+   `burn_is` in the answer says so, and says why `runway_months` can disagree with the run-out dates of
+   step 1: the forecast spends every day at `daily_spend`, a gross pace of recent spending, and counts
+   income only where it has a date, so it can run out sooner. Neither is wrong: when you give both, name
+   both and this difference.
 4. `orla_cash_flow` with `months: 3`: income, expense and net per month, in base currency, on every plan.
    Use it for "what did we burn last month" and as the fallback below.
 5. `orla_list_accounts`: balances per account in each account's own currency. Never add currencies. Use it
@@ -96,7 +100,8 @@ name no plan and no price, and give the fallback.
 8. Build the answer in the order of `prompt.md`: control (what you read, base currency, as-of date), the
    weekly table with the two series (and the scenario's, if you ran one), the range of the run-out
    dates, the low week and the weeks under the minimum, net burn and runway
-   (from `runway_months` and `average_monthly_burn`, naming them net or saying you cannot tell),
+   (from `runway_months` and `average_monthly_burn`, named as net, with the difference from the
+   run-out dates),
    what the table rests on (known or assumed: queued payments and dated bills are known; `as_usual`
    timing and `daily_spend` are assumed), what is left out, and the questions.
 

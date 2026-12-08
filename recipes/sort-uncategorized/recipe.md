@@ -118,7 +118,7 @@ except the length of the review queue in the Sonnet run:
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Proposes categories and rules for a person. Changes rows or creates a rule only on your yes for that exact item. Never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode, the steps after your yes: no model has yet changed a row or created a rule with this recipe, and the skill's text for changing a single row and for asking about tax and loan rows one by one was corrected on 8 December 2026 and has not been run since |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode, the steps after your yes: no model has yet changed a row or created a rule with this recipe, and the skill's text for changing a single row and for asking about tax and loan rows one by one was corrected on 8 December 2026 and has not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

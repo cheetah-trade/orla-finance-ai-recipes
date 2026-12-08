@@ -329,8 +329,8 @@
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "bills-due",
@@ -364,7 +364,7 @@
       },
       "data_access": {
         "file": "reads the contracts, amendments and register you attach, writes nothing",
-        "live": "reads your client contracts in Orla to compare what Orla holds with the paper; the wording comes from the files you attach; sends no notice, changes no contract"
+        "live": "reads your client contracts and your contracts with suppliers in Orla to compare what Orla holds with the paper; the wording comes from the files you attach; sends no notice, changes no contract"
       },
       "checked_on": {
         "file": [
@@ -1004,8 +1004,8 @@
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space up to the upload step, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "month-close",

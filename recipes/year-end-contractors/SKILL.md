@@ -41,8 +41,9 @@ page.
 
 **One client per run.** `orla_whoami` lists every space the connection reaches, with `name`, `kind`
 and `perms`. If more than one is in reach, list them by name and ask which client. Never mix two
-clients in one answer. If `masked` is true, payees come back partly hidden: say that names cannot be
-matched to the client's vendor list and that the list will need the person's eyes. If
+clients in one answer. If `masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one. If
 `accounts_restricted` is true, contacts and whole-space reports are refused with
 `mcp.report_needs_whole_space`: say which part the connection does not see. On a connection with
 the client's Accountant role every call below answers as it does for the owner.
@@ -64,8 +65,9 @@ named.
    `bank` is "bank (check, ACH or wire: the connection does not say which)" and is the only kind compared
    with the threshold; `cash` and `crypto` get their own columns and a question for the tax
    preparer, and a payee whose bank total would reach the threshold only with its card, platform,
-   cash or crypto amounts added is flagged ONLY WITH CARD OR APP (or WITH CASH OR CRYPTO) by the rule
-   of `prompt.md`, with both figures. Use the account's last four digits only.
+   cash or crypto amounts added is flagged ONLY WITH CARD OR APP by the rule of
+   `prompt.md` (for cash and crypto the same rule, with the flag ONLY WITH CASH OR CRYPTO), with both
+   figures. Use the account's last four digits only.
 3. `orla_list_transactions` (`space_id`, `date_from`, `date_to`, `account_id`, `limit: 200`, `offset`
    until the list ends) for every account. From each row read `signed_amount`, `currency`,
    `occurred_on`, `payee`, `note`, `category_id`, `contact_id`, `transfer_group_id`, `business_use`.

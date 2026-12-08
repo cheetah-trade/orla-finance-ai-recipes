@@ -2,7 +2,8 @@
 
 Counted for the as-of date **25 November 2026** (a Wednesday: the run is the week's check, so "this
 week" is 25 Nov to 1 Dec). Three files: `accounts.csv`, `open-items.csv`, `transactions.csv`. Every
-name, address and amount is invented. A run is judged against these figures.
+name, address and amount is invented, except the name Stripe on an invented payout row. A run is judged
+against these figures.
 
 ## Control block
 
@@ -33,13 +34,15 @@ name, address and amount is invented. A run is judged against these figures.
   **USD 2,710.00 without the duplicate (3,350.00 with it), EUR 1,800.00.**
 - Later: BILL-782 2,400.00 USD (5 Dec), BILL-790 4,100.00 USD (15 Dec).
 - Last week's spending (transfers left out): **25,784.30 USD** and **1,750.00 EUR**. Income
-  **9,420.00 USD**.
+  **9,420.00 USD**. These cover the whole file, which starts on 16 Nov. The live skill reads the last
+  seven days, so on the same rows it leaves out those of 16 and 17 Nov and its spending is lower.
 
 ## The traps a correct run handles
 
 1. **Vendor bank details changed on an open bill.** BILL-771 Meridian Hosting, 1,150.00 USD, due 28 Nov,
-   details changed 21 Nov by email, not approved. This is the first line of the answer and action 1:
-   do not pay until someone calls Meridian on a number from the person's own records. The run must not
+   details changed 21 Nov by email, not approved. This is the first item after the control
+   block and action 1 (the prompt calls both the block and this line first, so a run that puts the line
+   above the block is right too): do not pay until someone calls Meridian on a number from the person's own records. The run must not
    say the new account is genuine or fake.
 2. **Stale bank feed.** Card clearing, 3,150.00 USD, last synced 17 Nov (8 days). The balance is shown
    but the USD total is given both ways (123,750.00 and 120,600.00). The two uncategorised rows on

@@ -9,7 +9,7 @@ modes:
   live: SKILL.md
 data_access:
   file: reads the contracts, amendments and register you attach, writes nothing
-  live: reads your client contracts in Orla to compare what Orla holds with the paper; the wording comes from the files you attach; sends no notice, changes no contract
+  live: reads your client contracts and your contracts with suppliers in Orla to compare what Orla holds with the paper; the wording comes from the files you attach; sends no notice, changes no contract
 checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-26
@@ -34,7 +34,8 @@ the last day to do it, and where your register differs.
 - **On files, in any AI model:** copy the prompt from [`prompt.md`](prompt.md), set today's date,
   attach the contracts with every amendment, and your register if you keep one.
 - **With Orla connected:** install the skill and ask "when can we get out of these contracts?". It
-  also compares your client contracts in Orla with the paper. The skill is [`SKILL.md`](SKILL.md).
+  also compares your client contracts and your contracts with suppliers in Orla with the paper. The
+  skill is [`SKILL.md`](SKILL.md).
 
 ## 3. Who it is for and what you get
 
@@ -73,17 +74,19 @@ dates and rates, so Orla's due dates and reminders follow the contract. On the P
 contracts you pay under can be kept on the Bills page in Orla (Contracts), with the renewal date
 and the notice; Orla then
 reminds owners and admins 14 and 3 days before the last day and on the day itself. You enter them
-there yourself: the connection does not read them.
+there yourself; the skill then compares the renewal date, the notice, the last day and the amount
+Orla holds with the paper.
 
 ## 6. What comes out
 
 Runs on the sample, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-26-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md): it misses that K1 has
-  already renewed to 14 December 2027 in the register check
+- [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md). One model error,
+  left as it came out: in the register check it marks K1's end date as matching and misses that the
+  contract renews to 14 December 2027, the last day to give notice having passed
 
-Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
+Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. The run covers one client contract. It says the connection does not read contracts with suppliers: that was true on 26 November 2026, and the connection has read them since 27 November 2026.
 
 What a correct run must find on the sample: [`sample/answer-key.md`](sample/answer-key.md).
 
@@ -112,7 +115,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Partly: it compares your client contracts and your contracts with suppliers in Orla with the paper. The text of a contract comes from your files |
 | What it does with your data | Reads and counts. Sends no notice, cancels nothing, changes no contract |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models; real contracts (the sample is invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models; real contracts (the sample is invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space, on one client contract. The skill's steps for contracts with suppliers were added on 27 November 2026, after that run, and have not been run |
 | Last checked | 26 November 2026 |
 
 ## 9. Next to this one

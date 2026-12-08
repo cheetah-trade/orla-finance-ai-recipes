@@ -68,21 +68,21 @@ numbers, street addresses, tax ids.
 8. Make the payments yourself in your bank or your payment tool.
 
 With Orla connected, steps 1 and 4 disappear: the skill reads open bills, balances and Orla's own
-weekly payment view from your books, and shows payments already waiting for a signature. Orla still
-cannot see a changed bank detail, a late fee, an early-pay discount, a critical supplier flag or a
-minimum balance, so steps 2 and 3 stay yours. Its payment-week view counts no money that has not
+weekly payment view from your books, and shows payments already waiting for a signature. Orla warns
+about changed bank details only on a bill that is already in a payment. It cannot see a late fee, an
+early-pay discount, a critical supplier flag or a minimum balance, so steps 2 and 3 stay yours. Its payment-week view counts no money that has not
 arrived and no tax deadline, and a connection narrowed to some accounts cannot run the bills report.
 
 ## 6. What comes out
 
 Runs on the sample files, unedited:
 
-- [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-12-07-file-claude-haiku-nocode.md). It lists the bills to pay now without adding them up: they come to 20,950.00 USD.
+- [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md). Its "total due now" in USD already leaves out the held bill and the second duplicate row, and says so; the prompt's own total has them in.
+- [Claude Haiku, without code](runs/2026-12-07-file-claude-haiku-nocode.md). It lists the bills to pay now without adding them up: they come to 20,950.00 USD. It also splits the bills over several tables and gives no single working table with one row per bill, which the prompt asks for when there is no code.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (read and preview only). The first answer stopped to ask for the minimum balance and the paying account, and a second message gave them. Both answers are Claude's, unedited.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -118,7 +118,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Prepares a proposal for a person. Never moves money and has no write step |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode, Orla's own warnings on a bill (changed bank details, a probable duplicate): the skill's step that reads them was added on 26 November 2026, after the test harness run, and the test space of the run on claude.ai had no such bill, so no run has met one. Check both by hand. The skill's text about the groups of due dates and about bills with no paying account was corrected on 8 December 2026 and has not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

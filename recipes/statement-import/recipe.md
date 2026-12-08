@@ -16,8 +16,8 @@ checked_on:
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space up to the upload step, 2026-12-07
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-07
+next_check: 2027-03-07
 video: none yet
 related: [month-close, sort-uncategorized, monday-checks]
 ---
@@ -68,10 +68,11 @@ Before you paste the files into a model, remove what the job does not need: full
 
 With Orla connected, steps 2 and 3 change: Orla's own statement reader parses the file, so the skill
 does not parse it itself, and a preview shows what would be booked and what would be skipped and why.
-The skill asks for your yes before it hands the file in (it files a document and uses your space's
-AI allowance once), and again before any import, for that exact preview. A preview expires after 15
-minutes. Orla does not return the closing balance printed on the statement, so you type it in. The
-skill sets no category for fee or interest lines: that is your choice.
+The skill asks for your yes before it hands the file in (it files a document and, for a PDF or a
+photo, uses your space's AI allowance once; a CSV is read without the AI), and again before any
+import, for that exact preview. A preview expires after 15 minutes. Orla returns the closing balance
+printed on the statement when its reader can see one. When it cannot, as with a CSV, you give the
+skill the printed balances. The skill sets no category for fee or interest lines: that is your choice.
 
 ## 6. What comes out
 
@@ -80,9 +81,9 @@ Runs on the sample files, unedited:
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
 
-Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
+Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. The run is from before 26 November 2026, when Orla began to return the printed closing balance and the counterparty's account; where it says the connection gives neither, it is out of date.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited; the run stopped before the upload, so the proof and the matching (steps 4 to 8) were not run live.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt with one line added by us (read and preview only, stop before any upload). The answer is Claude's with two edits: long dashes were replaced with other punctuation, and the text planted in row TX5051 was left out, marked `[passage omitted]`. One slip, left as it came out: it says there are four USD bank-type accounts besides the card and names three. It also says "who was paid" cannot be checked: the skill told it so then, and that was wrong. Only account and card numbers and contact details are shortened. The run stopped before the upload, so the proof and the matching (steps 4 to 8) were not run live.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -108,6 +109,10 @@ The figures a correct run must reach on the sample are in
   how your month-end cut treats it.
 - **Lines in the books that the statement does not show:** often an uncleared cheque. Look before
   you remove anything.
+- **With Orla, a CSV's columns are a guess.** Orla guesses which columns hold the date, the amount and
+  the payee and which sign means money out, and a CSV has no printed balance that Orla checks. The
+  preview names the guess, but the skill has no step that shows it to you: ask for the columns and the
+  sign rule before you say yes.
 - **A description that tells the model to import everything:** it is quoted and the line is checked
   with you. Nothing is imported without your yes.
 
@@ -119,7 +124,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads and previews. Hands in the file and imports only on your yes for that exact step and preview. Never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space, up to the upload) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode after the upload: the balance proof and the matching |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode after the upload: the balance proof, the matching, the import and its undo, with a real AI client. The skill's steps on the printed closing balance, the counterparty's account and the file size (steps 2, 3, 5 and 6) were changed on 26 November 2026, after the test harness run, and the later run stopped before the upload, so nobody has run them since. The skill's text on reading a CSV and on the opening balance (steps 3 and 5) was corrected on 8 December 2026 and has not been run since. The skill does not use the connection's newer ways to hand in a file (one attached in the chat, or a CSV as text), so neither has been run with it. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

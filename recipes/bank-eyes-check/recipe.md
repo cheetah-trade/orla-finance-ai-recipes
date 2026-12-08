@@ -91,11 +91,16 @@ Runs on the sample, unedited:
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md). One model error, kept as it
   came out: it writes "Mr Okafor" once, where the files give only "D OKAFOR"; a title with no source
   breaks the prompt's "No source, no statement".
-- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). Two model
+  errors, kept as they came out: under sign 2 it gives the Kestrel payments as lines 20 to 29, which
+  takes in another company's payment on line 26 (the sum is right, and sign 1 gives the right lines); and
+  it quotes the profile's "We do not expect" sentence without the words "cash deposits".
 
 Calls to the Orla connection on a seeded test space: the tools were called by
 a test harness, with no AI model and no person signing in; the answer was assembled by hand from the
-connection's replies.
+connection's replies. The run is from before Orla's connection could list money in that has no document
+(26 November 2026) and before the skill read client addresses from the invoices (1 December 2026); where
+it says these are not visible, it is out of date.
 
 What a correct run must find on the sample: [`sample/answer-key.md`](sample/answer-key.md).
 
@@ -126,7 +131,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Yes, on live books, with what you told the bank about your business, from you |
 | What it does with your data | Reads. Prepares a list for a person. Sends nothing, changes nothing, never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real statements. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real statements. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps on top payees and on reading each new client's invoice for its address (steps 3 and 4) were changed on 1 December 2026, after that run, and have not been run since. Its text on money in that has no document (step 6) was corrected on 8 December 2026 and has not been run since |
 | Not legal advice | It shows what a bank may ask about and which document answers it. It does not say what the law requires or what the bank will do |
 | Last checked | 25 November 2026 |
 

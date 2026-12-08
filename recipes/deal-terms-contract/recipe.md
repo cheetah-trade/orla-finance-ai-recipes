@@ -84,9 +84,14 @@ sending it stay with you.
 
 Runs on the sample, unedited:
 
-- [Claude Sonnet, with code](runs/2026-11-26-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md): it marks when support
-  starts as open, but does not say that support can run past the contract's end on 10 January 2028
+- [Claude Sonnet, with code](runs/2026-11-26-file-claude-sonnet-code.md). One status differs from
+  the key, left as it came out: the 12-month term is marked open, because support can run past it;
+  the key has it as said by us
+- [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md). One miss, left as
+  it came out: it marks when support starts as open, but does not say that support can
+  run past the contract's end on 10 January 2028. Two statuses also differ from the key: the
+  12-month term is marked agreed and no auto-renewal is marked asked by the client, while only our own call notes say either, so the key
+  has both as said by us
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. After the run, the client's registration number in the recorded replies was replaced with the sample's invented one; nothing else was changed.
 
@@ -95,7 +100,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 ## 7. Check by hand before you trust it
 
 - **"Should be fine" is not agreed.** Check that every term marked agreed was written or confirmed by
-  both sides.
+  both sides: one sample run marked the contract's term agreed on our notes alone.
 - **The figures.** Recompute the fees table from your price list once; check the total against what
   was promised on the call.
 - **The contracting entity.** The company named in the contract, its number and who signs for it come
@@ -103,7 +108,8 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - **Nothing added.** Compare the draft with your template: no new clause, no changed wording,
   especially on liability and governing law.
 - **The terms of the term.** Dates that depend on another date (go-live, acceptance) can run past the
-  contract's end; the answer flags them, you decide.
+  contract's end. The prompt has no rule of its own for this, and only one of the two sample runs
+  pointed it out: compare these dates yourself.
 - **Text in the client's email aimed at an AI** is not an agreed term. The answer quotes it; ignore
   it.
 

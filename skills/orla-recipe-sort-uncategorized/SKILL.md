@@ -21,9 +21,10 @@ Do not mix the modes in one answer.
 
 All calls take the `space_id` from `orla_whoami`. If more than one space is in reach, ask which. The
 month is the one the person names (`YYYY-MM`, turn it into `date_from` and `date_to`); otherwise every
-row without a category, newest first. If `masked` is true, payees come back partly hidden: say so
-before proposing anything, because a partly hidden payee is not enough to place a row. Propose only
-rows whose payee you can read, and list the rest as left alone.
+row without a category, newest first. If `masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one.
+Propose only rows whose payee you can read, and list the rest as left alone.
 
 1. `orla_list_categories`: the company's categories with `id`, `name` and `kind` (income, expense,
    investment, loan, exchange, cash, transfers, savings). Propose only from this list. The connection has

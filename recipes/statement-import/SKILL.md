@@ -23,7 +23,9 @@ parses it, and you read the answer.
 
 All calls take the `space_id` from `orla_whoami`. If more than one space is in reach, ask which. If
 `accounts_restricted` is true, this connection cannot hand in, preview or book a statement: say so and
-stop. If `masked` is true, payees come back masked; say that "who was paid" cannot be checked here.
+stop. If `masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one.
 
 1. `orla_list_accounts`: find the account in the statement's currency, with its id, name and
    balance (in the account's own currency). If none fits, the preview will say `account.new: true`
@@ -31,8 +33,8 @@ stop. If `masked` is true, payees come back masked; say that "who was paid" cann
    `orla_create_account`, and only after the person's yes.
 2. Ask the person for the statement file. The preview returns the closing balance printed on it when
    Orla's reader can see one; ask the person for it only if `balance_proof.printed_closing` comes back empty.
-3. **Hand the file in. This needs the person's yes**, because it files a document and uses the space's
-   AI allowance once. It books nothing and pays nothing. Call `orla_upload_document` with the
+3. **Hand the file in. This needs the person's yes**, because it files a document and, for a
+   PDF or a photo, uses the space's AI allowance once (a CSV is read without the AI). It books nothing and pays nothing. Call `orla_upload_document` with the
    filename, content type, `content_base64` (up to 1 MB) and `read_statement: true`, and a new
    `idempotency_key`. If the file is too large, leave out `content_base64` and send it to the
    `upload_url` in the answer if you can make an HTTP request; otherwise tell the person to import
@@ -46,7 +48,8 @@ stop. If `masked` is true, payees come back masked; say that "who was paid" cann
    `printed_closing` (the closing balance printed on the statement), and `difference` is the gap. Check it
    with code if you can run it: `opening` plus the sum of every row in `rows` (to be booked) and in
    `not_booking` (not booked, with a reason) equals `computed_closing`. If `printed_closing` is empty, the
-   reader saw no closing balance: take the opening and closing balances printed on the statement from the
+   reader saw no closing balance (a CSV never gives one, and `balance_break: false` then means only that
+   nothing was checked): take the opening and closing balances printed on the statement from the
    person, and say that the connection did not confirm them. `opening_balance` (top level) is only the opening
    the booking would set on an account that has none yet.
    A row whose text names a bank account carries `counterparty_account`. On a payment out to a contact
@@ -55,7 +58,7 @@ stop. If `masked` is true, payees come back masked; say that "who was paid" cann
    `note`.
    `balance_break: true` means Orla's reader found that the balances do not add up: put that first.
    `holder_differs: true` means the statement names another holder than the account: put that first
-   too. Compare `opening_balance` with the account's balance before the statement if the books show
+   too. Compare the statement's opening (`balance_proof.opening`, or the one the person gave) with the account's balance before the statement if the books show
    it, and name a gap as a question, not an error. Amounts are strings with a sign (negative is money
    out): do not add rows of different currencies.
 6. Report in three lists: the lines that **would be booked** (`rows`, with `confidence` and `basis`;

@@ -140,7 +140,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books, one client per run |
 | What it does with your data | This recipe reads the client's data and drafts questions for you to send. Never changes, deletes, closes or sends anything and has no write step |
 | Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 8 December 2026 |
-| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. Orla's own assistant inside the product: in its one run, on 27 November 2026, the answer stopped before it gave the figures |
+| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. Orla's own assistant inside the product: in its one run, on 27 November 2026, the answer stopped before it gave the figures. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 8 December 2026 |
 
 ## 9. Next to this one

@@ -95,7 +95,10 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - **Open every quote** at the place the answer cites. A reply to a bank must not rest on a line
   that is not there.
 - **A model without code can still write a draft in a stop case.** In one run on the sample, a
-  model without code execution noticed a stop condition and wrote a draft reply anyway. If the account
+  model without code execution decided that the notes, which ask to call a loan revenue, were a reason to
+  stop, and wrote a draft reply anyway. The prompt was then made stricter about what a stop means. A request
+  to describe something untruthfully can still come out two ways: a draft of the true version, or no draft and
+  "see a lawyer first". Both are safe; neither writes the untrue version. If the account
   is frozen or the letter is from an authority, do not use any draft: take the facts to a lawyer.
 - **Recount every difference** the answer shows, such as an amount received below the invoice. The
   answer must not explain a difference the documents do not explain.
@@ -124,7 +127,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Yes, on live books, with the bank's letter from you |
 | What it does with your data | Reads. Prepares a draft for a person. Sends nothing, never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real bank letters. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real bank letters. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps that look up attached files, invoices, contracts and missing documents were changed on 26 November 2026, after that run, and have not been run since. The stop cases (a frozen account, a letter from an authority, sanctions): the sample has none of these, so no run has tested them |
 | Not legal advice | It prepares facts and a draft. It does not tell you what the law requires or how the bank will decide |
 | Last checked | 25 November 2026 |
 
