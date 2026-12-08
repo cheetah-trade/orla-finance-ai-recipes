@@ -5,6 +5,10 @@ one file with your opening cash, open invoices, open bills, recurring costs and 
 or spreadsheet). The sample file next to this prompt shows the columns; if you keep these in
 separate sheets, paste them one under another with a "kind" column as in the sample.
 
+With Orla connected, use the skill in this folder instead: Orla builds the weekly walk from your books
+and can test a minimum balance, a client paying late or one row left out without changing the books. This
+prompt is for a file.
+
 ```text
 Today is: 2026-11-25   <- replace with today's date, YYYY-MM-DD
 

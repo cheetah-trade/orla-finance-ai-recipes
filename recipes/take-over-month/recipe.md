@@ -11,12 +11,12 @@ data_access:
   live: reads one client's month, accounts, transactions and reconciliation answers, drafts questions for you to send, writes nothing and has no write step at all
 checked_on:
   file:
-    - Claude Sonnet, with code execution, 2026-11-28
-    - Claude Haiku, without code execution, 2026-11-28
+    - Claude Sonnet, with code execution, 2026-12-08
+    - Claude Haiku, without code execution, 2026-12-08
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-28
-next_check: 2027-02-25
+last_checked: 2026-12-08
+next_check: 2027-03-08
 video: none yet
 related: [statement-exceptions, missing-docs-letter, year-end-contractors]
 ---
@@ -95,8 +95,8 @@ it says so. It sends nothing to the client and changes nothing.
 
 Runs on the sample files, unedited:
 
-- [Claude Sonnet, with code](runs/2026-11-28-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-28-file-claude-haiku-nocode.md)
+- [Claude Sonnet, with code](runs/2026-12-08-file-claude-sonnet-code.md). One model error, left as it came out: its notes for the accountant give the card's October charges as 559.99; they come to 560.00.
+- [Claude Haiku, without code](runs/2026-12-08-file-claude-haiku-nocode.md). Two departures from the key, left as they came out: it marks the card's roll-forward AMBER and asks how the card's rows are signed, though the figures tie (the key has GREEN); and it asks the client for the Paylane payout report, though the file already states the gross and the fees.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
@@ -139,9 +139,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books, one client per run |
 | What it does with your data | This recipe reads the client's data and drafts questions for you to send. Never changes, deletes, closes or sends anything and has no write step |
-| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026 |
-| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
-| Last checked | 28 November 2026 |
+| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 8 December 2026 |
+| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. Orla's own assistant inside the product: in its one run, on 27 November 2026, the answer stopped before it gave the figures |
+| Last checked | 8 December 2026 |
 
 ## 9. Next to this one
 

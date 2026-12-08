@@ -21,6 +21,8 @@ history but the description and direction clearly fit one category, or a high ro
 - No category proposed: 3 rows (USD -745.00).
 - Own transfers left alone: 2 rows (USD -2,000.00, EUR +1,840.00).
 - 9 + 6 + 5 + 3 + 2 = 25. Review queue (everything that is not high and not a transfer): 14 rows.
+- The prompt asks for "every row that is not high" in the queue, so a run that also lists the two transfer
+  legs there has 16 rows. That is not an error as long as both legs are left alone.
 - Rules to suggest: 7, touching exactly the 9 high rows. Nothing is applied.
 
 ## Row by row

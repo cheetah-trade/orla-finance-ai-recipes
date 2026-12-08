@@ -69,10 +69,12 @@ street addresses, names of private persons.
 
 With Orla connected, steps 1 to 3 and 6 disappear: the skill reads Orla's own weekly walk in two
 versions (clients pay as they usually do, clients pay on the due date), the range between the two
-run-out dates, and the net burn and runway from the books. Orla cannot take a scenario from you (a
-client pays late, a deal is left out, a minimum balance), so the downside case and the minimum test
-are the model's own arithmetic on the weekly points, labelled as its own. Unsigned deals are not in
-the books at all.
+run-out dates, and the net burn and runway from the books. Orla also recalculates the walk under a
+scenario without changing the books: a minimum balance (it names every week that dips under it), one
+client paying a number of days later, one dated row left out, or these together. The scenario counts
+in your base currency, against the whole space or one account: a minimum on your USD accounts only,
+or a downside case across every client, is still the model's own arithmetic on the weekly points,
+labelled as its own. Unsigned deals are not in the books at all.
 
 ## 6. What comes out
 

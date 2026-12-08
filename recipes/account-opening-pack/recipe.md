@@ -95,7 +95,7 @@ and, for a periodic review, your money in and out by month from your books.
 Runs on the sample, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). One model error, left as it came out: its control block counts 17 rows in the documents index; the file has 12 with the header.
 - Both runs before a fix that makes a lawyer the first item of the to-do list after a refusal, kept as they were:
   [Sonnet](runs/2026-11-25-file-claude-sonnet-code-before-fix.md),
   [Haiku](runs/2026-11-25-file-claude-haiku-nocode-before-fix.md)
@@ -133,7 +133,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Yes, on the same files; adds the state of an account opened through Orla and your monthly turnover |
 | What it does with your data | Reads. Prepares a checklist and a description for a person. Sends nothing, submits nothing |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real company documents or a real bank's list. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real company documents or a real bank's list. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's rule about the currency of the 12 months of money in and out was added on 1 December 2026, after that run |
 | Not legal advice | It checks your pack against the bank's own list. It does not say what the law or a register requires, and does not predict the bank's decision |
 | Last checked | 25 November 2026 |
 

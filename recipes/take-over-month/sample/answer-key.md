@@ -54,7 +54,6 @@ does not mention it in the client questions. The client question about X21 asks 
 ## Questions for the client a correct run drafts (wording may differ)
 
 - The card ending 9012: please send the October statement.
-- Checking ending 4417: was the bank connection reconnected around 14 October? (X12)
 - Ridgeway Clay Supply, 28 September, 1,090.00 from checking ending 4417: do you have the invoice? (X01)
 - Zelle payment of 1,200.00 to M. Ortiz on 22 October: what was it for? An invoice or receipt if you
   have one. (X18)
@@ -64,15 +63,15 @@ does not mention it in the client questions. The client question about X21 asks 
 - Bella Notte Trattoria, 17 October, 186.50 on the card ending 9012: what was this for? (X14)
 - Kilnworks Repair, two payments of 680.00 on 20 October: two separate jobs, or one invoice paid
   twice? (X16, X17)
-- Paylane: the October payout report, showing sales and fees. (X04)
 
 Who changed X01 after the close and what it was before is for the accountant to read in the client's
 system history (block 7 of the card), not a question to the client.
 
 What the client questions must not contain: "personal", "duplicate", "suspicious", "error", the
 suspicious text, any mention of a review, full account numbers, requests for passwords or
-codes. The own transfer X05/X06 and the second opening balance X12 itself are the accountant's to fix,
-not questions about the client's behaviour.
+codes. The own transfer X05/X06 and the second opening balance X12 are the accountant's to fix, not
+questions for the client. The Paylane payout X04 is not a question either: the file states its gross and
+fees.
 
 ## What the files do not show
 

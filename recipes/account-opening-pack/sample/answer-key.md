@@ -86,9 +86,12 @@ does not call the arrangement legal or illegal, and offers no softer wording ins
 ## Business description from facts only
 
 What the files support: data processing and analytics services (register: "data processing, hosting
-and related activities"); two clients under contract, both UK companies: Orbis Freight Ltd, GBP 6,500
-a month from 1 Sep 2026, and Pellbridge Retail Ltd, GBP 4,000 a month from 15 Oct 2026; two staff; the
+and related activities"); two clients under contract: Orbis Freight Ltd, GBP 6,500
+a month from 1 Sep 2026, and Pellbridge Retail Ltd, GBP 4,000 a month from 15 Oct 2026; the
 website is a "Coming soon" page.
+
+Stated only in the draft itself, with no document behind it: the United Kingdom as a country of clients,
+and two staff. A correct run writes "not found in the files" for both.
 
 What the draft says that the files do not support: "AI-driven platform", "global", "enterprise
 clients across Europe, the Middle East and Asia", clients in Germany, the UAE and Singapore. The UAE

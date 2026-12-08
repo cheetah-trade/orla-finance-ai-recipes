@@ -669,8 +669,8 @@
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "cash-forecast",
@@ -866,8 +866,8 @@
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-07",
+      "next_check": "2027-03-07",
       "video": "none yet",
       "related": [
         "month-close",
@@ -1043,15 +1043,15 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-28",
-          "Claude Haiku, without code execution, 2026-11-28"
+          "Claude Sonnet, with code execution, 2026-12-08",
+          "Claude Haiku, without code execution, 2026-12-08"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-28",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-08",
+      "next_check": "2027-03-08",
       "video": "none yet",
       "related": [
         "statement-exceptions",
@@ -1072,8 +1072,10 @@
           "recipes/take-over-month/runs/2026-11-25-file-claude-haiku-nocode-before-fix.md",
           "recipes/take-over-month/runs/2026-11-25-file-claude-haiku-nocode.md",
           "recipes/take-over-month/runs/2026-11-25-file-claude-sonnet-code.md",
-          "recipes/take-over-month/runs/2026-11-28-file-claude-haiku-nocode.md",
-          "recipes/take-over-month/runs/2026-11-28-file-claude-sonnet-code.md"
+          "recipes/take-over-month/runs/2026-11-28-file-claude-haiku-nocode-before-fix.md",
+          "recipes/take-over-month/runs/2026-11-28-file-claude-sonnet-code-before-fix.md",
+          "recipes/take-over-month/runs/2026-12-08-file-claude-haiku-nocode.md",
+          "recipes/take-over-month/runs/2026-12-08-file-claude-sonnet-code.md"
         ]
       }
     },
