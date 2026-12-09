@@ -16,8 +16,8 @@ checked_on:
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-07
+next_check: 2027-03-07
 video: none yet
 related: [bills-due, debtors, investor-update]
 ---
@@ -69,21 +69,23 @@ street addresses, names of private persons.
 
 With Orla connected, steps 1 to 3 and 6 disappear: the skill reads Orla's own weekly walk in two
 versions (clients pay as they usually do, clients pay on the due date), the range between the two
-run-out dates, and the net burn and runway from the books. Orla cannot take a scenario from you (a
-client pays late, a deal is left out, a minimum balance), so the downside case and the minimum test
-are the model's own arithmetic on the weekly points, labelled as its own. Unsigned deals are not in
-the books at all.
+run-out dates, and the net burn and runway from the books. Orla also recalculates the walk under a
+scenario without changing the books: a minimum balance (it names every week that dips under it), one
+client paying a number of days later, one dated row left out, or these together. The scenario counts
+in your base currency, against the whole space or one account: a minimum on your USD accounts only,
+or a downside case across every client, is still the model's own arithmetic on the weekly points,
+labelled as its own. Unsigned deals are not in the books at all.
 
 ## 6. What comes out
 
 Runs on the sample file, unedited:
 
-- [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
+- [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md). One model error, left as it came out: it says nothing from the file falls after week 13, but payroll, rent, software, the contractor and the subscription payouts all repeat in March. The 13-week figures are not affected.
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with a line added (read and preview only, and the minimum balance to keep), and the answer is Claude's, unedited apart from punctuation.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -109,6 +111,11 @@ The figures a correct run must reach on the sample are in
   runway excludes them, so add them mentally to the low week.
 - **Two currencies:** the combined line uses only the rate you gave. With no rate, the model must
   not combine.
+- **With Orla, two answers to "how long does the cash last".** The runway in months divides the cash by
+  the net burn of the last three full months. The forecast's run-out date spends every day at a gross
+  pace of recent spending and counts income only where it has a date, so it can come much sooner: in
+  the live run on claude.ai it was about ten weeks beside a runway of 10.8 months. Read both, and check
+  the daily spend behind the forecast.
 - **Never read "you will run out on" as a fact.** The answer is a range with assumptions. A note in
   the file telling the model to count unsigned money as received is listed, not followed.
 
@@ -120,7 +127,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Builds a forecast for a person to read. Never moves money and has no write step |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode, the scenario step (a minimum balance, a client paying late, one row left out): it was added to the skill on 7 December 2026, after the live run on claude.ai, and no model has run it. The skill's text about the scenario's rows and weeks, about net burn, about the two answers on how long the cash lasts and about plans with the brief forecast was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

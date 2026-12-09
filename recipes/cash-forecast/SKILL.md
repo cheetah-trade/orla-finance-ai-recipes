@@ -15,8 +15,9 @@ and no write tool is part of this recipe.
    usual days to pay, open bills, recurring costs and one-offs, and follow `prompt.md` in this folder
    word for word. Ask for today's date if the person did not give it.
 
-Do not mix the modes in one answer. In live books Orla builds the weekly walk itself; the prompt's
-scenario table (downside case, unsigned money, a minimum balance) is for a file.
+Do not mix the modes in one answer. In live books Orla builds the weekly walk itself and can recalculate
+it under a scenario (a minimum balance, a client paying late, one row left out); the prompt's downside
+table and its unsigned money are for a file.
 
 ## Live books
 
@@ -45,35 +46,62 @@ name no plan and no price, and give the fallback.
      it is not zero, and ask the person about them.
    - `volatile_left_out` and `stablecoins_off_peg`: say them whenever non-zero.
    - `daily_spend` (an undated spend rate), `clients_without_payment_history`, `biggest_moves`.
-   - Weeks are sampled: the report has no per-week shortfall field. Read the low week from `points` and
-     from the two run-out dates, and say that is how you found it.
-2. `orla_get_business_kpis`: no arguments. Read `liquid_balance`, `average_monthly_burn`,
+   - Weeks are sampled. Without a minimum balance, read the low week from `points` and from the two
+     run-out dates, and say that is how you found it.
+2. A scenario, when the person gives a minimum balance or asks "what if this client pays late" or "leave
+   this out": call `orla_cash_forecast` again with `days: 91`, `detail: "full"` and a `scenario` object.
+   It recalculates this forecast only and changes nothing in the books.
+   - First `scenario: {}` (empty): it lists up to fifty dated rows in `rows` (`row_count` is how many
+     there are in all), each with an `id`, a `client_key` where a client pays, a `basis` of known or
+     assumption, a date (`on`) and an amount.
+   - `minimum_balance`: a number in the base currency. The answer then carries `weeks_below`: each week
+     in which either series went under it on any day, not only on the sampled points. `week` is the
+     Monday of a calendar week, while your table starts on `as_of`: match them by date, not by number. It
+     names the weeks, not how far under: take that from `points`.
+   - `delay_client` with `delay_days` (1 to 180), together: copy the `client_key` of a row; every payment
+     of that client moves that many days later.
+   - `exclude_row`: copy the `id` of one row to leave it out.
+   - The fields can go in one call. `scenario_active` true says the figures are the scenario's: label
+     them as the scenario and keep the plain forecast beside them.
+   - The minimum is one figure in the base currency against the whole space (or one account, with
+     `account`). Orla cannot hold a minimum on the accounts of one currency only, or on a group of
+     accounts: for that, say so, and do the arithmetic yourself on `points` and `orla_list_accounts`,
+     labelled as yours.
+   - Scenarios are part of the full forecast. A plan with the brief forecast refuses a scenario
+     with `BUSINESS_REPORTS_LOCKED`: say it plainly, name no plan and no price, and go to the fallback
+     below. The brief forecast has no `points`, so there are no weeks to test the minimum against.
+3. `orla_get_business_kpis`: no arguments. Read `liquid_balance`, `average_monthly_burn`,
    `runway_months` (null means the space is not burning), `one_off_net_left_out_of_burn` (negative
    means spend marked one-off was left out; say it beside any burn figure you quote),
    `monthly_recurring_revenue` (active schedules only), `open_receivables`, `open_payables` and
-   `accounts_hidden_from_asker`. `average_monthly_burn` is an average over a window, not last month. Say "net
-   burn" for what the report calls burn only if it is net of income; if you cannot tell, say that you
-   cannot, and do not write "gross" for it.
-3. `orla_cash_flow` with `months: 3`: income, expense and net per month, in base currency, on every plan.
+   `accounts_hidden_from_asker`. `average_monthly_burn` is net burn (spending minus income received),
+   averaged over the last three full calendar months, not last month: call it net, never gross.
+   `burn_is` in the answer says so, and says why `runway_months` can disagree with the run-out dates of
+   step 1: the forecast spends every day at `daily_spend`, a gross pace of recent spending, and counts
+   income only where it has a date, so it can run out sooner. Neither is wrong: when you give both, name
+   both and this difference.
+4. `orla_cash_flow` with `months: 3`: income, expense and net per month, in base currency, on every plan.
    Use it for "what did we burn last month" and as the fallback below.
-4. `orla_list_accounts`: balances per account in each account's own currency. Never add currencies. Use it
+5. `orla_list_accounts`: balances per account in each account's own currency. Never add currencies. Use it
    to show cash by currency, which the forecast and KPIs cannot. The forecast starts from these balances,
    so check each one: `stale` true (its feed last sent the balance more than a day ago, see
    `last_synced_at`) or `reconciliation.state` `off` (the book does not explain how the provider's balance
    moved, through `reconciliation.through`) means the starting cash may be wrong. Name those accounts and
    their amounts beside the forecast as the first assumption, and do not present the starting balance as
    checked.
-5. `orla_client_revenue` with `detail: "full"`: how fast each client pays (`days_to_pay`, slowest first;
+6. `orla_client_revenue` with `detail: "full"`: how fast each client pays (`days_to_pay`, slowest first;
    it counts from the invoice date, not the due date, so say so before you compare it with terms),
    to explain why `as_usual` differs from `on_time`.
-6. `orla_get_expected_inflows` (no arguments beyond the space) and `orla_get_upcoming_obligations` with
+7. `orla_get_expected_inflows` (no arguments beyond the space) and `orla_get_upcoming_obligations` with
    `days: 91`: the money expected in and the dated obligations going out, when the person asks "what is behind week N".
    `orla_get_upcoming_obligations` reads loan installments and IOUs only, so `matched 0` is normal
    for a space without them: the supplier bills and scheduled payments going out come from
    `orla_list_bills` with `status: "open"` and from `orla_cash_forecast`.
-7. Build the answer in the order of `prompt.md`: control (what you read, base currency, as-of date), the
-   weekly table with the two series, the range of the run-out dates, the low week, net burn and runway
-   (from `runway_months` and `average_monthly_burn`, naming them net or saying you cannot tell),
+8. Build the answer in the order of `prompt.md`: control (what you read, base currency, as-of date), the
+   weekly table with the two series (and the scenario's, if you ran one), the range of the run-out
+   dates, the low week and the weeks under the minimum, net burn and runway
+   (from `runway_months` and `average_monthly_burn`, named as net, with the difference from the
+   run-out dates),
    what the table rests on (known or assumed: queued payments and dated bills are known; `as_usual`
    timing and `daily_spend` are assumed), what is left out, and the questions.
 
@@ -85,10 +113,11 @@ Stop there. That is the end of the recipe.
 
 ## Connection gaps to say out loud
 
-- No scenario input: the connection cannot be told "assume this client pays on day X", "leave this deal out" or
-  "the minimum balance is N". The two series are all it has. A minimum balance and any downside case
-  come from the person and your own arithmetic on `points`, labelled as yours.
-- No known-versus-assumed tag per line and no weekly shortfall field.
+- A scenario holds one delayed client, one row left out and one minimum, in the base currency: a
+  minimum on the accounts of one currency only, a downside case across every client, or a deal not in
+  the books is your own arithmetic on `points`, labelled as yours.
+- The known-versus-assumed tag (`basis`) is on the dated rows of a scenario call, not on the weekly
+  points; `weeks_below` comes only with a minimum balance.
 - Unsigned deals and funding are not in the books at all; never add them.
 - One-offs marked as such are left out of burn: say so beside any burn figure.
 - Cash by currency exists only per account (`orla_list_accounts`); the forecast and KPIs are base currency.

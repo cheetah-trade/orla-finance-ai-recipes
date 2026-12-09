@@ -72,20 +72,20 @@ street addresses, tax ids, names of private persons.
 With Orla connected, steps 1 to 4 disappear: the skill reads balances, needs-attention items, bills
 due, last week's transactions and the uncategorised count from your books, and for each account when
 its feed last sent the balance and through which day it was checked against the books. Orla cannot
-see two things, and the skill says so: whether a supplier changed bank details, and what a payee
-usually costs. A normal-spend comparison is the model's own, with both
-numbers shown.
+see two things, and the skill says so: whether a supplier changed bank details when the bill is not
+yet in a payment, and what a payee usually costs. A normal-spend comparison is the model's own, with
+both numbers shown.
 
 ## 6. What comes out
 
 Runs on the sample files, unedited:
 
-- [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md)
+- [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md). One slip, left as it came out: next to the Meridian bill it repeats the file's note on how the new bank account was sent, and the prompt asks it not to suggest where the new details came from.
 - [Claude Haiku, without code](runs/2026-12-07-file-claude-haiku-nocode.md)
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (read and preview only), and the answer is Claude's, unedited apart from punctuation. It says payee names may be partly hidden: the skill told it so then, and that was wrong. Only account and card numbers and contact details are shortened.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -94,13 +94,15 @@ The figures a correct run must reach on the sample are in
   (3,150.00) last synced 8 days ago.
 - Overdue invoices: 6,650.00 USD and 7,200.00 EUR, never added together.
 - Last week's spending with own-account transfers left out: 25,784.30 USD and 1,750.00 EUR.
-- The first line of the answer is the bill from Meridian Hosting whose bank details changed on
-  21 Nov.
+- The first item after the control block is the bill from Meridian Hosting whose bank details changed
+  on 21 Nov.
 
 ## 7. Check by hand before you trust it
 
 - **A supplier with new bank details:** the model cannot tell if they are genuine. Call the supplier
-  on a number from your own records before any payment to them.
+  on a number from your own records before any payment to them. The prompt asks for the control block
+  first and also for this warning first. Both file runs put the warning right after the control block,
+  and another model may put it above: look for it in both places.
 - **Bank feeds:** check that the feeds behind your balances are current. With Orla, the skill names
   every account whose feed is more than a day old or whose balance the books do not explain; open
   those in Orla before you rely on the figure.
@@ -124,7 +126,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Prepares a list for a person. Never moves money and has no write step |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode: the step that reads what changed since the last check was added to the skill on 8 December 2026, after the live run on claude.ai, and has not been run. The test space of that run had no bill with Orla's own warnings (changed bank details, a probable duplicate), no account with a bank feed and no note that tries to instruct the model, so no model has met these live. The skill's lines about last-sync dates and about which calls take the space were corrected on 8 December 2026 and have not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

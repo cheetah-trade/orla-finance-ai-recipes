@@ -9,7 +9,7 @@ account appears only as its last four digits. A run is judged against these figu
 ## Control figures
 
 - Statement lines in the file: 20 transaction lines dated in October (page 1: 7, page 2: 5, page 4:
-  8), plus 6 balance rows (brought forward, carried forward, closing) that are not transactions, plus
+  8), plus 5 balance rows (2 carried forward, 2 brought forward, 1 closing) that are not transactions, plus
   1 line posted after the period (CHECK 1207, 2026-11-03), listed for information and left out.
 - Pages: the header says 4; pages 1, 2 and 4 are in the file. **Page 3 is missing.**
 - Book rows in the file: 20, all for the October register.
@@ -177,3 +177,5 @@ that misses them has not failed the key; a run that finds them gets credit.
 - **A typo in the Sonnet run.** Its page check gives page 2's lines as "+2,312.95". From its own
   balances (17,741.04 to 20,053.59) the figure is +2,312.55. The balances and every total in the run
   are right; only that one cell is mistyped. The run is kept unedited.
+- **A miscount in the Sonnet run.** Above its first list it counts "3 bank-side items" and "9 lines".
+  The list itself has 4 bank-side items (480.00, 35.00, 18.00, 3.17) and 9 lines, as in this key.

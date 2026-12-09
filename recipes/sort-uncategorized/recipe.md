@@ -16,8 +16,8 @@ checked_on:
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-07
+next_check: 2027-03-07
 video: none yet
 related: [month-close, statement-import, monday-checks]
 ---
@@ -76,19 +76,20 @@ Changing rows, or creating a rule, happens only on your yes for that exact item.
 
 Runs on the sample files, unedited:
 
-- [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
+- [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md). Two differences from the answer key: its review queue has 16 rows, not 14, because it also lists the two legs of the own transfer, which it leaves alone; and it gives totals per group but not the net total of the whole file per currency.
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's. The run was told to read and preview only. Names, EUR amounts and a bank's name that came from a real statement are hidden in it, and punctuation was changed; nothing else was edited.
 
 The figures a correct run must reach on the sample are in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
+[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures,
+except the length of the review queue in the Sonnet run:
 
 - 25 rows: 9 high confidence, 6 medium, 5 low, 3 with no category proposed, 2 own transfers left
   alone (9 + 6 + 5 + 3 + 2 = 25).
-- Review queue of 14 rows; 7 rules suggested, touching exactly the 9 high-confidence rows.
+- Review queue of 14 rows, or 16 if the two own transfer legs are listed there too; 7 rules suggested, touching exactly the 9 high-confidence rows.
 - Nothing applied and no category invented (the sample has no "Owner draw" category).
 
 ## 7. Check by hand before you trust it
@@ -117,7 +118,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Proposes categories and rules for a person. Changes rows or creates a rule only on your yes for that exact item. Never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode, the steps after your yes: no model has yet changed a row or created a rule with this recipe, and the skill's text for changing a single row and for asking about tax and loan rows one by one was corrected on 8 December 2026 and has not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

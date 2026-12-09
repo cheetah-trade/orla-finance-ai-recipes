@@ -30,6 +30,7 @@ key. The company, the people and the merchants are invented.
 |---|---|---|---|
 | 2026-08-04 | Maya Ellison | 1,240.00 | travel abroad (Lisbon) needs asking first; no approval in the file, and the CEO's approver is herself |
 | 2026-08-06 | Tom Reyes | 3,400.00 | above his 3,000 per purchase; the note says "Maya approved by email 5 Aug", the approval itself is not in the file |
+| 2026-08-08 | Omar Haddad | 1,100.00 | an annual licence renews, so it needs asking first; no approval in the file |
 | 2026-08-25 | Omar Haddad | 980.00 | no receipt |
 | 2026-09-03 | Sara Lind | 310.00 | client meal for 4: 77.50 a head, above 60 |
 | 2026-09-10 | Maya Ellison | 59.00 | a new subscription needs asking first, and the CEO's approver is herself |

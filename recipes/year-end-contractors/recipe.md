@@ -108,9 +108,9 @@ the client's vendor list or becomes a question. It reviews one client per run.
 Runs on the sample files, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). Two model errors, left as they came out: its client question 11 writes "Graystone AV Equipment Inc", where the prompt says to leave Inc out of client questions, and its preparer question on the same payee (Q8) offers options only for the purchase, not for reporting the payee.
 
-Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
+Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. It breaks the skill's rules in four places, left as they are. It takes Rowan Fitzgerald's 3,200.00 out of the bank column because the note names a payment app and shows that payee BELOW on 500.00; by the skill those rows stay in the bank column with a flag, so the payee reaches the threshold on 3,700.00 and the compared total is 57,470.00, not 54,270.00. It mentions that a contact holds a tax id. Its client question on Graystone keeps "Inc" and suggests an answer. Its preparer questions lack the four parts the prompt asks for.
 
 The figures in full are in [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched
 these control figures:
@@ -131,7 +131,9 @@ these control figures:
   If the model names any other figure or works out a calendar due date, discard that part.
 - **Card and payment app columns:** the compared total must exclude them. Recount one payee paid
   both ways. A payee who reaches the threshold only with them is shown with both figures and goes to
-  the preparer.
+  the preparer. With Orla connected, a payment app payment that left the bank account is a bank row: it
+  stays in the compared total and is flagged, so the same payee can be below the threshold on files and
+  reach it on live books (Rowan Fitzgerald in the sample).
 - **W-9 says:** the entity type must be copied from your vendor list. "Inc" or "LLC" in a name is not
   a W-9; a payee with no W-9 must show "not on file".
 - **Two spellings:** the model shows them side by side and does not merge them. Only the client can
@@ -154,7 +156,7 @@ these control figures:
 | What it does with your data | This recipe reads the client's data and drafts questions for you to send. Gives no tax conclusion, never prepares, files or sends a form, never changes anything and has no write step |
 | Where it applies | United States only |
 | Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026 |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's note on a contact's last payment (step 5) was changed on 26 November 2026, after that run, and has not been run since; its wording on the flag for cash and crypto (step 2) was corrected on 8 December 2026 and has not been run either. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Sources | IRS instructions page, https://www.irs.gov/instructions/i1099mec, Revised 12/2026, read on 25 November 2026. The sample's threshold, comparison ("or more") and due date wording ("on or before January 31") come from that reading. When we read it, the page said the threshold applies to tax years beginning after 2025 and is adjusted for inflation from 2027 (our summary, not a quote): read the page again before every season |
 | Last checked | 25 November 2026 |
 

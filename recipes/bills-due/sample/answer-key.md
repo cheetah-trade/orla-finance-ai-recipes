@@ -18,6 +18,7 @@ Counted by hand for the as-of date **25 November 2026**. Files: `bills.csv` (18 
 - Held for bank details: 1 (BILL-771). Probable duplicates: 1 pair (HP-2291, HP 2291).
 - Total due now (overdue + this week) USD **26,065.00** (585.00 + 25,480.00); EUR **1,800.00**.
   Take away the duplicate 640.00 and the held 1,150.00: **24,275.00 USD** goes into the cash test.
+  A run may show 24,275.00 as its "total due now" if it says it left those two rows out.
 - Cash above the minimum: USD 31,000.00 - 10,000.00 = **21,000.00**; EUR 4,000.00 - 1,000.00 = **3,000.00**.
   Paying all of 24,275.00 would leave 6,725.00 USD, which is 3,275.00 under the minimum.
 

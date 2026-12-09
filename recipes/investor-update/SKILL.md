@@ -20,7 +20,9 @@ Do not mix the modes in one answer.
 ## Live books
 
 All calls take the `space_id` from `orla_whoami`. If more than one business space is in reach, ask which.
-If `masked` is true, client names come back masked: say so. If `accounts_restricted` is true, the whole
+If `masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one. If `accounts_restricted` is true, the whole
 space reports are refused: tell the person which part they do not see and do not rebuild it.
 
 1. Ask which month the update is for (default: the last full month) and ask for the founder's notes:
@@ -36,8 +38,14 @@ space reports are refused: tell the person which part they do not see and do not
    `unavailable` (a personal space), or BUSINESS_REPORTS_LOCKED (the report is not on this plan), say it
    plainly and use the fallback in step 4.
 3. Name the figures honestly. "Revenue" in this report is money in from the books (cash), not accrual
-   revenue: write "money in". Net burn is money out minus money in, and the report's burn leaves one-off
-   rows out: show `one_off_net_left_out_of_burn` beside the burn and say which one you headline. MRR comes
+   revenue: write "money in". The month's net burn is `money_out` minus `money_in`.
+   `average_monthly_burn` is another figure: the average of the last three full months before today, with
+   one-off rows left out, whichever month the update is for. Always call it an average, never the month's
+   burn, and show `one_off_net_left_out_of_burn` (the same three months) beside it. `runway_months` is
+   `liquid_balance`, which is today's, over that average. The report gives no burn of
+   the month without one-off rows: write "no data" in that line of the table, and never read the three-month
+   one-off figure as the month's. Do not work out a runway from the month's burn: the cash is today's. Say
+   which burn you headline. MRR comes
    from active schedules only: do not add one-off fees to it. There is no headcount, ARR, churn, margin or
    funding in the connection: do not write them.
 4. Fallbacks and trend: `orla_cash_flow` with `months` for several months of income, expense and net;
@@ -53,7 +61,8 @@ space reports are refused: tell the person which part they do not see and do not
    moved) or `hidden` (the person is not shown it). Closed is not reconciled: unless the month is closed
    AND reconciled, say next to every cash figure that the month is not closed or not reconciled, in those
    words. For the open checks themselves, `orla_get_month_status` with `period` set to `month`.
-7. Write the letter as in `prompt.md`: summary, table with the previous month beside each figure, highlights,
+7. Write the letter as in `prompt.md`: summary, table with the previous month beside each figure
+   ("no data" where the report has no `_before` field), highlights,
    lowlights (required: use the person's and add what the figures show against), asks as given. Label the
    figures as `basis.figures` says: "unaudited management figures". Put every claim of the founder's notes that the books do not
    back in a separate list (backed, partly, not backed, contradicted) with what the figures say instead.

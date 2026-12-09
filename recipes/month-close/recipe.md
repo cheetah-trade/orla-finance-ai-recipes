@@ -85,7 +85,7 @@ Runs on the sample files, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (November 2026, read and preview only), and the answer is Claude's, unedited apart from punctuation and the ids in its links, which are cut short.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -98,6 +98,9 @@ The figures a correct run must reach on the sample are in
 
 ## 7. Check by hand before you trust it
 
+- **FAIL or FLAG:** the prompt says what a FAIL is only for some checks, so two runs can give the same
+  finding different words (the suspense balance was FAIL in one run and FLAG in the other). Go by the
+  rows and amounts, and read the FLAG lines too.
 - **The unexplained difference:** the model must report the 125.00 on the card account, not smooth it
   over. Find it in the statement yourself.
 - **Opening balance against last month's closing:** a 300.00 gap on one balance account is a FAIL
@@ -122,7 +125,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Prepares drafts for a person. Never posts, closes or moves money and has no write step |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. |
+| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode on the sample with a model: the run on claude.ai read November in another test space, where no bill of that month had a service period and no regular supplier was missing a bill. So cutoff and deferral from a service period, and the question about a regular supplier with no bill, have not been run live with a model. The skill's text about splitting a prepaid bill over its months and about links was corrected on 8 December 2026 and has not been run since. Orla's own assistant inside the product: in its one run, on 27 November 2026, the answer stopped before it gave the figures, and it has not been run again since the prompt was changed. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

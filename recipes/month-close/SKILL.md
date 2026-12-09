@@ -21,8 +21,9 @@ Do not mix the modes in one answer.
 
 All calls take the `space_id` from `orla_whoami`. If more than one business space is in reach, ask
 which one. The month is the one the person names (`YYYY-MM`); otherwise the last full calendar month,
-and say which. If `masked` is true, payees come back partly hidden: say that "who was paid" cannot be
-answered, and that how much moved still can. If `accounts_restricted` is true, whole-space reports
+and say which. If `masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one. If `accounts_restricted` is true, whole-space reports
 are refused with `mcp.report_needs_whole_space`: tell the person which part they do not see and do
 not rebuild it from rows.
 
@@ -85,12 +86,16 @@ currency's sum, and report `unpriced_currencies` whenever it is not empty. Amoun
 
 Draft accruals and deferrals only from figures the tools return, in words (what is debited, what is
 credited, amount, month), with a label "draft for a person" and an "estimate from last month's bill"
-label wherever you used a previous amount. There is no tool to post them. Show accruals and
+label wherever you used a previous amount. For a deferral, as in `prompt.md`: split the amount of a bill
+booked in the month evenly over its service months (from `from` to `to`), not by days, and show the
+part that belongs to the month and the part that is prepaid; if the service starts after the month,
+the whole amount is prepaid. There is no tool to post them. Show accruals and
 deferrals as separate lists.
 
 Report, in this order: the control line (month, rows, uncategorised count), the checklist (check,
-PASS, FAIL, FLAG or COULD NOT CHECK, `open_in_orla` link per item, copied whole), drafts, variance
-review, questions, what could not be checked. Orla's month status does not hold the bank balances
+PASS, FAIL, FLAG or COULD NOT CHECK, and the `open_in_orla` link of the answer the check came from,
+copied whole: the link belongs to the answer, the lines of the month's status have none of their own,
+so never make one up for a line), drafts, variance review, questions, what could not be checked. Orla's month status does not hold the bank balances
 against an outside statement unless an account is compared with a statement or bank feed: where it
 is not, write COULD NOT CHECK.
 

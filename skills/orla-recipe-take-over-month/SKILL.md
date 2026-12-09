@@ -31,8 +31,9 @@ client. On a connection with the client's Accountant role every call below answe
 the owner.
 
 All calls below take that `space_id`. The month is the one the person names (`YYYY-MM`); the month
-before it is "last month". If `masked` is true, payees come back partly hidden: say that the client
-questions cannot name the payee, and that amounts and dates still can. If `accounts_restricted` is
+before it is "last month". If `masked` is true, account numbers, card numbers and contact details come back as dots and their last four
+characters, inside payees and notes too. Ordinary names stay readable. A payee that is only a number or an
+email address does not: say so when you meet one. If `accounts_restricted` is
 true, whole-space reports are refused with `mcp.report_needs_whole_space`: say which part the
 connection does not see and do not rebuild it from rows.
 

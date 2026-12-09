@@ -73,8 +73,9 @@ With Orla connected, the skill reads the bills from your books together with Orl
 a payment to bank details this supplier was never paid on, and, where the duplicate check is
 switched on for the space, a bill that looks like one already in your books. The bank details
 printed on a bill come through only on a connection approved to see full details; otherwise
-compare them with the contract in Orla yourself. You still attach the contract terms: the connection does not read your contracts with
-suppliers.
+compare them with the contract in Orla yourself. You still attach the contract terms: for a contract
+with a supplier Orla holds the amount, the currency, the term and the renewal, not the prices, the
+payment term or the clauses.
 
 ## 6. What comes out
 
@@ -112,7 +113,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Yes, on the supplier bills in your books, with Orla's warnings about new bank details and look-alike bills; the contract terms come from you |
 | What it does with your data | Reads. Prepares questions for a person. Pays nothing, changes no bank details, contacts nobody |
 | Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT, Gemini and other models. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's step that reads the supplier's contract in Orla (amount, currency, term, renewal) and looks for a bill dated after a contract that was not renewed was added on 27 November 2026, after that run, and has not been run |
 | Last checked | 26 November 2026 |
 
 ## 9. Next to this one

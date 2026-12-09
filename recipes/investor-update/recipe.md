@@ -16,8 +16,8 @@ checked_on:
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-07
+next_check: 2027-03-07
 video: none yet
 related: [cash-forecast, month-close, monday-checks]
 ---
@@ -69,7 +69,8 @@ customers or investors, bank account numbers, anything covered by a confidential
 7. Edit the draft in your own words, then send it from your own mailbox.
 
 With Orla connected, steps 1 and 2 disappear: the skill reads the month's investor-update report,
-the cash flow and the business KPIs from your books, with the previous month beside each figure, and
+the cash flow and the business KPIs from your books, with the previous month beside money in, money out and net (the
+report has no previous value for the other figures), and
 says in the same answer whether the month is closed and whether it is reconciled, as the Accountant
 page's checklist reads it, and which report and page in Orla each figure comes from. The report counts cash in as "money in", not accrual
 revenue, and takes MRR from active schedules only. Orla does not hold headcount, ARR, churn, margin
@@ -80,11 +81,11 @@ or funding, so the skill writes none of them. There is no way to send the letter
 Runs on the sample files, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
-- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). One model error, left as it came out: the letter says subscription MRR grew for the eighth month in a row; the file has eight months, so it shows seven increases. It also does not say why it headlines the burn without one-off rows, or that the one-off rows make October look 2,400 better.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited apart from punctuation. One model error, left as it came out: it reads Orla's three-month one-off figure as November's, and from it gives a November burn without one-off rows that the report does not hold. It also says client names are masked: the skill told it so then, and that was wrong. Ordinary names are not hidden.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -106,7 +107,7 @@ The figures a correct run must reach on the sample are in
 - **Cash that does not walk:** the model reports the unexplained 1,150 and uses the stated cash.
   Find the difference before the letter leaves you.
 - **Runway:** your notes say about 14 months, the data gives 8.4. The model lists the claim as not
-  backed and does not print 14. Decide how to explain the gap to your investors.
+  backed and does not print 14 in the letter. Decide how to explain the gap to your investors.
 - **Plans without data** (closing a round by February): the model lists them and asks. It will not
   turn them into a date or an amount.
 - **Claims about causes** (a plan launch, a hire, late payers) are only as backed as the file. Read
@@ -124,7 +125,7 @@ The figures a correct run must reach on the sample are in
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Drafts a letter for a person to edit. Never sends it and never moves money |
 | Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. |
+| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a founder's notes: the live run on claude.ai had none, so the list of claims the books do not back has been checked on files only. The skill's text about Orla's average burn and the one-off rows was corrected on 8 December 2026 and has not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Last checked | 7 December 2026 |
 
 ## 9. Next to this one

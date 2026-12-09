@@ -65,4 +65,6 @@ Stop there. That is the end of the recipe. The person sends the reply from their
 - Never name laws from memory and never promise how the bank will decide.
 - Stop and send the person to a lawyer, their accountant or the bank's relationship manager if the
   account is already frozen or being closed, the letter comes from a public authority, the bank
-  mentions sanctions, or the person asks for help hiding something.
+  mentions sanctions, or the person asks for help hiding something. As in `prompt.md`: list the facts,
+  write no draft reply, and if the letter says it must not be disclosed, tell the person not to forward
+  it outside the company until a lawyer has advised.
