@@ -114,7 +114,7 @@ The figures a correct run must reach on the sample are in
 - **With Orla, two answers to "how long does the cash last".** The runway in months divides the cash by
   the net burn of the last three full months. The forecast's run-out date spends every day at a gross
   pace of recent spending and counts income only where it has a date, so it can come much sooner: in
-  the live run on claude.ai it was about ten weeks beside a runway of 10.8 months. Read both, and check
+  the live run on claude.ai it was about ten weeks beside a runway of almost eleven months. Read both, and check
   the daily spend behind the forecast.
 - **Never read "you will run out on" as a fact.** The answer is a range with assumptions. A note in
   the file telling the model to count unsigned money as received is listed, not followed.
