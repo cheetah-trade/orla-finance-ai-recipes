@@ -119,3 +119,14 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - One letter to the client for everything that is missing
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| The questionnaire contradicts itself, for example an approver approves their own expenses | The owner | The two lines that conflict. The rule stays marked [OWNER TO DECIDE]. Ask: "Which of these two answers should stand?" |
+| An answer is unclear, such as "reasonable", or missing | The owner | The line as written and the options. Ask: "What exactly should the rule say here?" |
+| A per-purchase limit is above the monthly limit for the same role | The owner | The role and both limits. Ask: "Which of these two limits should change?" |
+| The questionnaire asks for an official rate or allowance to be filled in | The company's accountant | The line as written. It stays [TO FILL FROM THE OFFICIAL SOURCE]. Ask: "What is the current official figure for this?" |
+| A limit is in one currency and the spending in another | The owner | The limit and the spending rows. The model does not convert them. Ask: "What should the limit be in the currency of the spending?" |
+| The questionnaire does not say what happens when a rule is broken | The owner, with an employment adviser | The section marked [OWNER TO DECIDE]. The model writes no deductions or disciplinary steps. Ask: "What should happen when a rule is broken, and may we do that?" |

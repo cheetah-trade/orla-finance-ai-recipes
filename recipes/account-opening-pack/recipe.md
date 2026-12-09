@@ -144,3 +144,13 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Check a new client or supplier before the first payment
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| Somebody asks to show a director, owner or the business differently from the documents, or to leave someone out | A lawyer | The register extract, the owner table and the request as written. Ask: "What must be settled before we submit this application?" |
+| A person reaches the bank's ownership threshold only through other companies, and the bank's counting rule is unknown | The bank's onboarding contact | The bank's own wording about owners. Ask: "How do you count indirect holdings and control for your ownership threshold?" |
+| An owner is a fund, trust or company, and its own owners are not in the files | Whoever manages that fund, trust or company | The register row with that owner's share. Ask: "Who owns you, and what share does each owner hold?" |
+| Expected money in or out has no document behind it, or is far above what the documents show | The person who signs the application | The application figures, what the documents support and the gap. Ask: "What money in and out do you expect, and what is that based on?" |
+| A name or address differs from the register and the bank asks why | The person who signs the application | Both forms side by side, and the form the register uses. Ask: "What is the reason for the difference?" |

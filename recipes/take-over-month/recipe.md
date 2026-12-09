@@ -150,3 +150,13 @@ The figures a correct run must reach on the sample are in
 - Year-end contractor list and questions for the tax preparer (US only)
 
 [Run it on your client's live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| This month's opening balance in the books differs from last month's closing balance | The accountant who can read the entry history | Both figures, the difference and the rows that may explain it. Ask: "What did these rows say before the close, and what now?" |
+| An account has no statement for the month | The client | The account by its last four digits. Ask: "Could you send this account's statement for the month?" |
+| Rows sit in a temporary category such as Uncategorized or Ask My Accountant | The client | Each payment's date, payee, amount and the account's last four digits. Ask: "What was this payment for?" |
+| Two payments have the same payee, amount and account within three days | The client | Both payments: date, payee, amount and the account's last four digits. Ask: "What were these two payments for?" |
+| A row's payee, day or note suggests it may not be a business cost | The client | Only the date, payee, amount and the account's last four digits. Ask: "What was this payment for?" |

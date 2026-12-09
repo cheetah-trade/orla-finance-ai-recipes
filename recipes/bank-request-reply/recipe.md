@@ -72,7 +72,7 @@ may go to an AI tool at all is your decision and your company's rules.
 6. Collect everything marked "to obtain", or decide to tell the bank it will follow.
 7. Edit the draft reply, attach the files, and send it yourself through the bank's own channel.
 8. If the account is frozen, or the letter comes from a court, the police or a tax authority, send
-   nothing yet: see the last point of section 7.
+   nothing yet: see the last point of "Check by hand".
 
 With Orla connected, steps 2 and most of 3 disappear: the skill finds the transactions, invoices,
 contracts and attached documents in your books. You still give it the bank's letter, and you still
@@ -138,3 +138,14 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Check a new client or supplier before the first payment
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| Somebody asks for help hiding something from the bank | A lawyer | The request as written and the facts in the files. No reply is written. Ask: "What must be settled before we answer the bank?" |
+| The payer is not the party named in the contract and invoice | The client's accounts contact | The contract, the invoice and the statement row. Ask: "What is your relationship to the company that paid?" |
+| The amount received differs from the invoice and the files do not say why | The payer, or your bank | The invoice, the statement row and the bank's figure. Ask: "Why does the received amount differ from the invoiced amount?" |
+| The bank's letter, the documents and the register spell one person's name differently | The person named | All spellings side by side with their files. Ask: "How is your name written in your passport?" |
+| Only your notes say where a person's own money came from | That person | The agreement and the statement row. Ask: "Which documents do you already have that show where this money came from?" |
+| The account is frozen or being closed, the letter comes from a public body, or it mentions sanctions (not checked: the sample has no such case) | A lawyer | The letter and the facts in the files. No reply is written. Ask: "What must we do before anyone answers this letter?" |

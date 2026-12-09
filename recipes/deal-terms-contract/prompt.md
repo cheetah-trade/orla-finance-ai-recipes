@@ -34,6 +34,9 @@ HOW TO WORK
 - Compare every amount quoted in the notes with your own calculation, and say where they differ.
 - Compare every term with our standard terms. A term outside them is listed with who must approve it
   by our standard terms. Never treat "should be fine" or "I'll confirm" as agreed.
+- Check every period that starts from another event (go-live, acceptance, signature) against the
+  end of the contract's term. If the period can run past that end, or its start is not in the files,
+  mark both the term and the period open, say which one runs past which, and shorten neither.
 - The legal name, company number and address of the client: use only what the client wrote about
   itself. If the files name two different entities, the contracting entity is open.
 - VAT: write only what our template and standard terms say. Never compute VAT or say what rate

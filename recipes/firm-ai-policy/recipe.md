@@ -143,3 +143,12 @@ Both file runs matched these control figures:
 - Reconcile a client's statement with their books and sort the exceptions
 
 [See what Orla does](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A tool runs on a free or personal plan and client data goes into it | The partners who approve the policy | The answers about that tool. The model does not say from memory what the plan does with data. Ask: "What do we decide about using this tool with client data?" |
+| The policy touches client consent, engagement letters, clients abroad or tax returns | Your professional body or a lawyer | Section 6 of the draft and the related answers. Ask: "What applies to us on client consent, engagement letters, clients abroad and tax returns?" |
+| A tool has no plan stated | Whoever uses it | The tool and the blank answer. Ask: "Which plan is this tool on?" |
+| Two answers contradict each other, or a rule contradicts what people do | The managing partner | Both answers with their question numbers. The model does not choose. Ask: "Which of these two answers is right?" |

@@ -1,0 +1,10 @@
+payout_id,effective_at,payout_expected_arrival_date,currency,gross,fee,net,payout_status,payout_reversed_at,payout_type
+po_FW1104,2026-11-04,2026-11-05,usd,-1636.04,0.00,-1636.04,paid,,bank_account
+po_FW1109,2026-11-09,2026-11-10,usd,-1261.70,0.00,-1261.70,failed,2026-11-12,bank_account
+po_FW1113,2026-11-13,2026-11-16,usd,-1261.70,0.00,-1261.70,paid,,bank_account
+po_FW1116,2026-11-16,2026-11-17,usd,-1087.86,0.00,-1087.86,paid,,bank_account
+po_FW1117,2026-11-17,2026-11-18,usd,-1242.58,0.00,-1242.58,paid,,bank_account
+po_FW1120,2026-11-20,2026-11-23,usd,-504.62,0.00,-504.62,paid,,bank_account
+po_FW1121,2026-11-21,2026-11-23,usd,-737.66,0.00,-737.66,paid,,bank_account
+po_FW1124,2026-11-24,2026-11-25,usd,-1103.12,0.00,-1103.12,paid,,bank_account
+po_FW1130,2026-11-30,2026-12-01,usd,-659.98,0.00,-659.98,in_transit,,bank_account

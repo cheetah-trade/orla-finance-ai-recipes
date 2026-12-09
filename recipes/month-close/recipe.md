@@ -85,7 +85,7 @@ Runs on the sample files, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (November 2026, read and preview only), and the answer is Claude's, unedited apart from punctuation and the ids in its links, which are cut short.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (November 2026, read and preview only), and the answer is Claude's. The balance of an account that holds a real statement, and the totals that include it, are hidden in it, the ids in its links are cut short and punctuation was changed; nothing else was edited.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -135,3 +135,13 @@ The figures a correct run must reach on the sample are in
 - A monthly investor update from the month's numbers
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A bank account's ledger balance differs from the statement and the unreconciled rows do not explain all of it | Whoever holds the bank statement | Both balances, the difference and the part left over. Ask: "What explains the part left over?" |
+| A balance account opens the month at a different figure than it closed last month | Whoever keeps the books | The account, both figures and the difference. The model does not guess why. Ask: "What explains this difference?" |
+| Two rows share account, date, payee and amount | Whoever approved the payments | Both rows. Nothing is removed or merged. Ask: "Is this one payment or two?" |
+| A profit and loss account moved past the limits and nothing in the files explains it | Whoever approved the spend | The account, both months and the change. Ask: "Why did this account change from last month?" |
+| A supplier that billed in each of the last two months has no bill this month | Whoever deals with that supplier | The two earlier bills. Any accrual is labelled an estimate. Ask: "Is this month's bill late, cancelled or already paid?" |

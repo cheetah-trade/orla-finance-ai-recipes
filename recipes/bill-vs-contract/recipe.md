@@ -123,3 +123,12 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Read a contract for payment terms, automatic renewal and the last day to cancel
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A bill or email gives bank details that differ from the ones on file | The supplier, by phone, using a number you already had | The bill number and amount. Do not reply to the email, and do not pay until they confirm. Ask: "Did you change your bank details, and what are they now?" |
+| Two bills look like the same bill | Whoever approves supplier bills | Both bills side by side. Do not pay until this is settled. Ask: "Is this one bill sent twice, or two separate bills?" |
+| A price is above the contract price, or a line is not priced in the contract | The supplier's accounts contact | The line, the contract price and the clause. Ask: "Which clause of the contract allows this price or charge?" |
+| The total does not match the lines, or the currency differs from the contract | The supplier's accounts contact | The recomputed lines and the contract currency. Ask: "What are the correct total and currency of this bill?" |

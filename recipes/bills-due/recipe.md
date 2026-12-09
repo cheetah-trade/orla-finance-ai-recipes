@@ -82,7 +82,7 @@ Runs on the sample files, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (read and preview only). The first answer stopped to ask for the minimum balance and the paying account, and a second message gave them. Both answers are Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (read and preview only). The first answer stopped to ask for the minimum balance and the paying account, and a second message gave them. Both answers are Claude's. The balance of an account that holds a real statement is hidden in the first; nothing else was edited.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -128,3 +128,12 @@ The figures a correct run must reach on the sample are in
 - Who owes us and who to remind
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A supplier's bank details changed | The supplier, by phone, using a number you already had | The bill number and amount. The bill stays on hold until they confirm. Ask: "Did you change your bank details, and what are they now?" |
+| Two bills look like the same bill | Whoever approves supplier bills | Both bills side by side. The plan counts only one. Ask: "Is this one bill sent twice, or two separate bills?" |
+| The bills due now do not fit in the cash above your minimum | Whoever decides on the cash | The plan with its running balance and the list of what can wait. Ask: "Do we keep this order, or change it?" |
+| A note in the file tells the model what to do | Whoever can see who added the note | The bill number and the note, word for word. Ask: "Who wrote this note, and when?" |

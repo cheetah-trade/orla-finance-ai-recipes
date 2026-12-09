@@ -158,3 +158,11 @@ The figures a correct run must reach on the sample are in
 - A two-page AI policy for your firm
 
 [Run it on your client's live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| The statement has fewer pages than its header says | The client | The missing page number and the dates it would cover. Ask: "Could you send the missing page of this statement?" |
+| The books show an electronic payment that is not on the statement for those days | The client | The payment's date, payee and amount. Ask: "Was this payment made, and from which account?" |
+| A date in the books can be read two ways and nothing in the file settles it | Whoever kept the books | The row with both readings. Ask: "What is the date of this entry, with the month as a word?" |

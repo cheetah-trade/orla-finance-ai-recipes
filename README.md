@@ -73,6 +73,7 @@ Each card's "Labels" block says which models a recipe was checked on, and which 
 | [One letter to the client for everything that is missing](recipes/missing-docs-letter/recipe.md) | Accountant | 15 minutes |
 | [What needs my attention on Monday, in ten minutes](recipes/monday-checks/recipe.md) | Business | 10 minutes |
 | [Close the month without missing a step](recipes/month-close/recipe.md) | Business | 20 minutes |
+| [Match Stripe and PayPal payouts to your bank](recipes/payout-reconciliation/recipe.md) | Business | 15 minutes |
 | [Sort the transactions that have no category](recipes/sort-uncategorized/recipe.md) | Business | 10 minutes |
 | [Draft a company spending policy with limits by role](recipes/spend-policy/recipe.md) | Business, back-office | 15 minutes, plus about 20 minutes to fill in the questionnaire |
 | [Reconcile a client's bank statement to their books and sort the exceptions](recipes/statement-exceptions/recipe.md) | Accountant | 15 minutes |

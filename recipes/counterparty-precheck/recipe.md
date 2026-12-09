@@ -139,3 +139,15 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Bills due this week and what can wait
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A sanctions-list match cannot be ruled out from the files | Your compliance officer, your bank or a lawyer | The list entry, what supports and weakens the match, and the lists searched. Ask: "Is this the same person or company, and which document shows it?" |
+| New bank details for a known supplier are not confirmed | The supplier, by phone, using a number you already had | The invoice number and amount. Do not pay until they confirm. Ask: "Did you change your bank details, and what are they now?" |
+| The register shows the company as dissolved or struck off | Whoever signed the contract on your side | The register line and the contract date. Ask: "Which legal entity are we contracting with?" |
+| The register contradicts the contract, for example the signatory is not an officer | Whoever deals with this company | The register's officers and the contract's signatory. Ask: "Who may sign for this company, and where is that shown?" |
+| The name on an invoice is slightly different from the contract, or an IBAN fails its check | The supplier, by phone, using a number you already had | The invoice number and date. Ask: "What is your registered name, and what are your bank details?" |
+| A payment has already gone to bank details that now look wrong (not checked: the sample has no such case) | Your bank's fraud team | The payment, its date and what changed. Call at once. Ask: "Can this payment be stopped or recalled?" |
+| Somebody suspects fraud or money laundering, or asks how to get round a check (not checked: the sample has no such case) | A lawyer or compliance officer | The facts in the files. The model writes no message to the counterparty. Ask: "What must we do before any further step?" |
