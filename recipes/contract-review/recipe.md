@@ -125,3 +125,11 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Bills due this week and what can wait
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| The contract does not state a notice period | A lawyer, or the other party | The renewal and notice clauses as written. Ask: "How much notice ends this contract, and from which day does it count?" |
+| A price change on renewal depends on something not in the files | The other party | The price clause as written. Ask: "What will the price be after renewal, and what is it based on?" |
+| Somebody asks whether a clause is enforceable, a notice was valid, or what happens after a missed deadline (not checked: the sample has no such case) | A lawyer | The clause, the computed dates, the facts and the question as it was asked. Ask: "[the question, word for word]" |

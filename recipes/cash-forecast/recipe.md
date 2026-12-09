@@ -85,7 +85,7 @@ Runs on the sample file, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with a line added (read and preview only, and the minimum balance to keep), and the answer is Claude's, unedited apart from punctuation.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with a line added (read and preview only, and the minimum balance to keep), and the answer is Claude's. The balance of an account that holds a real statement, and the totals, the runway and the exact run-out day that depend on it, are hidden in it, and punctuation was changed; nothing else was edited.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -137,3 +137,11 @@ The figures a correct run must reach on the sample are in
 - A monthly investor update from the month's numbers
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| An unpaid invoice is already past the date this client usually pays | Whoever collects from that client | The invoice, its amount and how late it is. Ask: "Do you still expect this payment, and when?" |
+| Expected money is unsigned or a draft, or a note tells the model to count it as cash | Whoever owns the deal or funding | The row, listed under "Not in the numbers". Ask: "Is this signed, and has any money arrived?" |
+| A week closes under the minimum balance you set | Whoever decides on the cash | The week, its balance and how far under it is. Ask: "What do you want to do about this week?" |

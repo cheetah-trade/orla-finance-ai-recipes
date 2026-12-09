@@ -7,6 +7,7 @@
 - Client: Harrow & Finch, finance team of about 40. Contact: Priya Natarajan, Finance Director.
 - Scope: a discovery workshop of 3 days, then a reporting dashboard build of 18 days (we said 18 to
   20), then support of 10 hours a month for 12 months after go-live.
+- Our senior analysts do the build, so the build days go at the Senior analyst day rate.
 - They want to start on Monday 11 January 2027. Term 12 months from the start.
 - Priya asked for 15% off the build. I said "15 should be fine, I'll confirm".
 - They pay suppliers at 60 days as standard and asked for 60.

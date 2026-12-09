@@ -128,3 +128,12 @@ except the length of the review queue in the Sonnet run:
 - The Monday finance check in ten minutes
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A payee name is a few characters off a known payee, at the usual amount | Whoever pays or approves suppliers | The row beside the known payee's rows. The model gives no category. Ask: "Who is this payee, and what was the payment for?" |
+| A row is a tax payment | The accountant | The row, marked low confidence. Ask: "Which tax is this, and for which period?" |
+| A row is a loan payment | Whoever holds the loan statement | The row. The principal and interest split is not in the file. Ask: "How much of this is principal and how much interest?" |
+| No category fits: the description is vague, the payee is unknown, or the spending may be personal | Whoever made the payment | The payment's date, payee and amount. The model gives no category. Ask: "What was this payment for?" |

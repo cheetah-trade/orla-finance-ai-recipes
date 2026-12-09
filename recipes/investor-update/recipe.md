@@ -85,7 +85,7 @@ Runs on the sample files, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited apart from punctuation. One model error, left as it came out: it reads Orla's three-month one-off figure as November's, and from it gives a November burn without one-off rows that the report does not hold. It also says client names are masked: the skill told it so then, and that was wrong. Ordinary names are not hidden.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's. The balance of an account that holds a real statement, and the totals and runway that include it, are hidden in it, and punctuation was changed; nothing else was edited. One model error, left as it came out: it reads Orla's three-month one-off figure as November's, and from it gives a November burn without one-off rows that the report does not hold. It also says client names are masked: the skill told it so then, and that was wrong. Ordinary names are not hidden.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -135,3 +135,11 @@ The figures a correct run must reach on the sample are in
 - The Monday finance check in ten minutes
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| Last month's cash plus money in minus money out does not match the stated cash at month end | Whoever keeps the books | The calculation, both cash figures and the difference. Ask: "What explains this difference?" |
+| A claim in the notes is contradicted by the figures | Whoever wrote the notes | The claim as written and what the figures give. Ask: "Which figures support this claim?" |
+| The notes state a plan, date or target with no data behind it | Whoever wrote the notes | The line as written. It stays out of the letter for now. Ask: "Leave this out, or add it as your intention with no promise?" |

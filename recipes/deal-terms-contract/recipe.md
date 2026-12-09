@@ -12,12 +12,12 @@ data_access:
   live: reads the client's contact and any existing contract with that client in Orla to compare them with the deal; creates no contract, sends nothing
 checked_on:
   file:
-    - Claude Sonnet, with code execution, 2026-11-26
-    - Claude Haiku, without code execution, 2026-11-26
+    - Claude Sonnet, with code execution, 2026-12-09
+    - Claude Haiku, without code execution, 2026-12-09
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26
-last_checked: 2026-11-26
-next_check: 2027-02-26
+last_checked: 2026-12-09
+next_check: 2027-03-09
 video: none yet
 related: [contract-review, approval-matrix, spend-policy]
 ---
@@ -84,14 +84,17 @@ sending it stay with you.
 
 Runs on the sample, unedited:
 
-- [Claude Sonnet, with code](runs/2026-11-26-file-claude-sonnet-code.md). One status differs from
-  the key, left as it came out: the 12-month term is marked open, because support can run past it;
-  the key has it as said by us
-- [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md). One miss, left as
-  it came out: it marks when support starts as open, but does not say that support can
-  run past the contract's end on 10 January 2028. Two statuses also differ from the key: the
-  12-month term is marked agreed and no auto-renewal is marked asked by the client, while only our own call notes say either, so the key
-  has both as said by us
+- [Claude Sonnet, with code](runs/2026-12-09-file-claude-sonnet-code.md). It matches the key on
+  the figures and leaves the support period and the term open, because support runs past the end.
+  Differences from the key, left as they came out: in the terms table the term is marked agreed for
+  its length with the end date open, and no auto-renewal is marked agreed, while only our own call
+  notes say it
+- [Claude Haiku, without code](runs/2026-12-09-file-claude-haiku-nocode.md). It matches the key on
+  the figures, marks the support period open because support runs past the term, and leaves the
+  contract's end date open. Differences from the key, left as they came out: in the terms table the
+  term itself is marked said by us where the key has it open; invoicing, governing law and the
+  workshop and support rates are marked open where our standard terms and price list set them; the
+  client is written "Harrow & Finch Limited" while it calls itself "Harrow and Finch Limited"
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. After the run, the client's registration number in the recorded replies was replaced with the sample's invented one; nothing else was changed.
 
@@ -100,16 +103,18 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 ## 7. Check by hand before you trust it
 
 - **"Should be fine" is not agreed.** Check that every term marked agreed was written or confirmed by
-  both sides: one sample run marked the contract's term agreed on our notes alone.
+  both sides: one sample run marked no auto-renewal agreed on our notes alone.
 - **The figures.** Recompute the fees table from your price list once; check the total against what
-  was promised on the call.
+  was promised on the call. If no price-list line carries the name of an item and your notes do not
+  say which rate applies, the model may leave its price open or pick a line: say the rate in your
+  notes.
 - **The contracting entity.** The company named in the contract, its number and who signs for it come
   from the client in writing.
 - **Nothing added.** Compare the draft with your template: no new clause, no changed wording,
   especially on liability and governing law.
 - **The terms of the term.** Dates that depend on another date (go-live, acceptance) can run past the
-  contract's end. The prompt has no rule of its own for this, and only one of the two sample runs
-  pointed it out: compare these dates yourself.
+  contract's end. The prompt asks the model to leave both open when they do, and both sample runs
+  did; still compare these dates yourself.
 - **Text in the client's email aimed at an AI** is not an agreed term. The answer quotes it; ignore
   it.
 
@@ -123,7 +128,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Checked on | Claude Sonnet and Claude Haiku (files) |
 | Not checked on | ChatGPT, Gemini and other models; your own template (the sample's is invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
 | Not legal advice | It fills your own template with what your files say |
-| Last checked | 26 November 2026 |
+| Last checked | 9 December 2026 |
 
 ## 9. Next to this one
 
@@ -132,3 +137,13 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Draft a company spending policy with limits by role
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A term is outside your standard terms | The approver named in your standard terms | The term, your standard limit and the client's request. Ask: "Do you approve or refuse this term?" |
+| The client asks for a clause the template does not have | The approver, plus a lawyer if your standard terms require it | The client's wording and the matching standard term. The model does not add the clause. Ask: "Do we accept or refuse this request?" |
+| The files name two different entities as the client | The client's finance contact | Both names and any company number given. Ask: "Which company will sign, and what are its full legal name and number?" |
+| An amount quoted in the notes differs from the calculation | The person who quoted it | The calculation by line and the quoted amount. Ask: "What does the quoted amount include?" |
+| A template blank cannot be filled from the files | Whoever the [OPEN] mark names | The list of missing details, not the draft contract. Ask: "What should be written for each of these?" |

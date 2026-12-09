@@ -156,3 +156,11 @@ The full answer for the sample is in
 - A two-page AI policy for your firm
 
 [Run it on your clients' live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A staff note on a row states a suspicion about the client | Whoever handles concerns about clients at your firm | The row and the note, word for word. The note stays out of the letter. Ask: "What should happen with this note under our firm's procedure?" |
+| The client answered an earlier request with an explanation instead of a document | Whoever decides how the payment is booked | The row and the reply, word for word. Ask: "How should this payment be booked, given this reply?" |
+| A row belongs to another client | Whoever exported the file | The row id and the client id on it. Ask: "Why is this row in this client's export?" |

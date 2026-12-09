@@ -8,7 +8,7 @@ a recipe needs before it can be merged, and how we check it.
 A folder under `recipes/<id>/`, `<id>` in lower case with hyphens:
 
 ```
-recipe.md          the card: front matter and nine blocks (copy an existing card)
+recipe.md          the card: front matter and ten blocks (copy recipes/payout-reconciliation/recipe.md)
 prompt.md          the prompt for a file, in any model
 SKILL.md           the same job as a skill: front matter with name and description only
 sample/

@@ -114,3 +114,12 @@ The figures a correct run must reach on the sample are in
 - The Monday finance check in ten minutes
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| An invoice is more than 90 days late | The owner | The invoice, amount owed, days late and reminders sent. Ask: "What do you decide about this invoice?" |
+| A note says the client disputes the invoice | Whoever handles the dispute with the client | The invoice and the note. No reminder is drafted. Ask: "What is disputed, and what does the client need from us?" |
+| A credit note or unmatched payment is not applied yet | Whoever applies payments in the books | The credit and the client's total with and without it. Ask: "Should this credit be applied, and to which invoice?" |
+| Two client names look like one company | Whoever keeps the client list | Both names side by side with address and email domain. Ask: "Are these two names the same client?" |

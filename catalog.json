@@ -467,15 +467,15 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-26",
-          "Claude Haiku, without code execution, 2026-11-26"
+          "Claude Sonnet, with code execution, 2026-12-09",
+          "Claude Haiku, without code execution, 2026-12-09"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26"
         ]
       },
-      "last_checked": "2026-11-26",
-      "next_check": "2027-02-26",
+      "last_checked": "2026-12-09",
+      "next_check": "2027-03-09",
       "video": "none yet",
       "related": [
         "contract-review",
@@ -495,8 +495,8 @@
         ],
         "answer_key": "recipes/deal-terms-contract/sample/answer-key.md",
         "runs": [
-          "recipes/deal-terms-contract/runs/2026-11-26-file-claude-haiku-nocode.md",
-          "recipes/deal-terms-contract/runs/2026-11-26-file-claude-sonnet-code.md"
+          "recipes/deal-terms-contract/runs/2026-12-09-file-claude-haiku-nocode.md",
+          "recipes/deal-terms-contract/runs/2026-12-09-file-claude-sonnet-code.md"
         ]
       }
     },
@@ -840,6 +840,54 @@
           "recipes/month-close/runs/2026-11-28-file-claude-sonnet-code-before-fix.md",
           "recipes/month-close/runs/2026-12-07-file-claude-haiku-nocode.md",
           "recipes/month-close/runs/2026-12-07-file-claude-sonnet-code.md"
+        ]
+      }
+    },
+    {
+      "id": "payout-reconciliation",
+      "title": "Match Stripe and PayPal payouts to your bank",
+      "shelf": "business",
+      "time_to_run": "15 minutes",
+      "modes": {
+        "file": "prompt.md",
+        "live": "SKILL.md"
+      },
+      "data_access": {
+        "file": "reads the processor exports and the bank statement you attach, writes nothing",
+        "live": "reads the bank account's rows from your Orla books and the processor exports you attach; never books, links or changes a row"
+      },
+      "checked_on": {
+        "file": [
+          "Claude Sonnet, with code execution, 2026-12-08",
+          "Claude Haiku, without code execution, 2026-12-08"
+        ],
+        "live": [
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-12-08"
+        ]
+      },
+      "last_checked": "2026-12-08",
+      "next_check": "2027-03-08",
+      "video": "none yet",
+      "related": [
+        "statement-import",
+        "month-close",
+        "sort-uncategorized"
+      ],
+      "skill": "orla-recipe-payout-reconciliation",
+      "files": {
+        "card": "recipes/payout-reconciliation/recipe.md",
+        "prompt": "recipes/payout-reconciliation/prompt.md",
+        "skill": "recipes/payout-reconciliation/SKILL.md",
+        "sample": [
+          "recipes/payout-reconciliation/sample/bank-statement-2026-11.csv",
+          "recipes/payout-reconciliation/sample/paypal-activity-2026-11.csv",
+          "recipes/payout-reconciliation/sample/stripe-payout-items-2026-11.csv",
+          "recipes/payout-reconciliation/sample/stripe-payouts-2026-11.csv"
+        ],
+        "answer_key": "recipes/payout-reconciliation/sample/answer-key.md",
+        "runs": [
+          "recipes/payout-reconciliation/runs/2026-12-08-file-claude-haiku-nocode.md",
+          "recipes/payout-reconciliation/runs/2026-12-08-file-claude-sonnet-code.md"
         ]
       }
     },

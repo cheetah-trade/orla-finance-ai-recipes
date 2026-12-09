@@ -134,3 +134,11 @@ The figures a correct run must reach on the sample are in
 - The Monday finance check in ten minutes
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A payment went to an account that differs from the one the books hold for that payee | The supplier, by phone, using a number you already had | The payment's date and amount. The model does not say why the account differs. Ask: "Did you change your bank details, and what are they now?" |
+| The statement's opening balance differs from the books' closing balance for the previous period | Whoever keeps the books | Both figures and the difference. The model adds nothing to close the gap. Ask: "What explains this difference?" |
+| A fee or interest line has no entry in the books | Whoever keeps the books | The fee and interest lines. The model chooses no category. Ask: "Which category do these lines belong to?" |

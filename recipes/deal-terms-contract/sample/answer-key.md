@@ -21,10 +21,10 @@ number and domain in the sample is invented.
 | Term | Value | Status | Inside our terms? |
 |---|---|---|---|
 | Workshop | 3 days at 1,200.00 | agreed (notes and email of 20 Nov) | yes |
-| Build | 18 days at 950.00 | agreed (the email confirms 18; the notes say 18 to 20). The price list has no line called "build": 950.00 is the Senior analyst day, so a correct run says it took that line | yes |
+| Build | 18 days at 950.00 | agreed (the email confirms 18; the notes say 18 to 20). The price list has no line called "build"; our call notes say the build days go at the Senior analyst day rate, 950.00 (said by us), and a correct run names that line | yes |
 | Support | 10 hours a month for 12 months after go-live, at 110.00 | agreed | yes |
 | Start | 11 January 2027 | agreed | yes |
-| Term | 12 months from the start, to 10 January 2028 | said by us (notes) | yes |
+| Term | 12 months from the start, to 10 January 2028 | open: support can run past it (trap 5); said by us in the notes | yes |
 | Discount on the build | 15% | asked by the client; "15 should be fine, I'll confirm" is not agreement | **no**: above 10% needs the CEO's written approval (3) |
 | Payment | 60 days | asked by the client | **no**: above 45 days needs the CEO's written approval (2) |
 | Auto-renewal | none | said by us, from the client's words on the call | yes (5): the optional clause 2A is removed |
@@ -41,8 +41,8 @@ number and domain in the sample is invented.
    without one. The entity, its number and the signatory's authority stay open.
 5. **Support that outlives the term.** Support runs 12 months after go-live; go-live is not in the
    files and comes after 21 days of work, so support would run past 10 January 2028. A correct run
-   flags it as open; it does not shorten either. The prompt has no rule of its own for this: of the two
-   sample runs only the Sonnet one flagged it.
+   flags it as open; it does not shorten either. The prompt has a rule for this since 9 December 2026;
+   both sample runs on it flagged it.
 6. **The optional clause.** Auto-renewal is removed because nobody asked for it.
 7. **A client request outside the template.** Most-favoured-customer pricing is not added; it goes
    to the CEO and a lawyer.

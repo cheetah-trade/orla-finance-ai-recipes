@@ -142,3 +142,13 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Check your documents for a new business account or a bank's periodic review
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| Several things a bank may ask about meet on the same money, and the files do not explain it | A lawyer | The rows, the profile you gave the bank and your notes. Ask: "What must we do before we explain this money to the bank?" |
+| Somebody asks how to split, time, route or reword payments so the bank does not notice | A lawyer | The request as written. The model does not answer it. Ask: "What must we do before we make or accept more payments like these?" |
+| A supplier's bank details changed, or its bank is in a different country from the supplier | The supplier, by phone, using a number you already had | The dates and amounts of the earlier payments. Do not reply to the email about the change. Ask: "Did you change your bank details, and what are they now?" |
+| A refund went to a different account from the one that paid | The client that paid | The invoice number, and the date and amount of the refund. Ask: "Where did you ask us to send this refund, and in which message?" |
+| A payment has no invoice, contract or other document behind it | The other side of the payment | The payment's date, amount and reference. Ask: "Which document do you already have for this payment?" |

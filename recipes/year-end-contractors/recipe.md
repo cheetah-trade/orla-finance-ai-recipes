@@ -167,3 +167,13 @@ these control figures:
 - Reconcile a client's statement against their books and sort the exceptions
 
 [Run it on your client's live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A payee's name matches a listed owner, partner or member of the client | The tax preparer | The rows, with category and description as written. Ask: "Report this payee, do not report it, or get more information first?" |
+| A payee reaches the threshold and has no W-9 on file | The client | Payee, rows and total by method. Ask: "Can you ask this vendor for a completed W-9 and send it through our secure channel?" |
+| Money came back from a payee in the year | The client | The payments and the money back, shown apart. The model subtracts nothing. Ask: "What was the money that came back?" |
+| A payee was paid by card or payment app | The tax preparer | All card and app rows, with the IRS text pasted into the prompt. Ask: "Count these payments, leave them out, or get more information first?" |
+| Two payee names may be the same person or business | The client | Both names with rows and totals. Nothing is merged. Ask: "Are these two names the same person or business?" |

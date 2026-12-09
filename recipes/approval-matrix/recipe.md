@@ -127,3 +127,12 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - Check a supplier's bill against the contract before you pay
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| Payments of certain amounts are refused or blocked because no switched-on rule covers them | Whoever can change the approval rules | The amounts and the rules on both sides. Ask: "Which rule should decide payments of these amounts?" |
+| A rule needs more signers than are left when the person who proposed the payment is not counted | Whoever can change the approval rules | The rule and its signers. Ask: "Who should sign under this rule, and how many signatures should it need?" |
+| The files cannot show whether one of your wishes is met | An owner or admin | The wish and what is missing. Ask: "Where is this recorded?" |
+| Someone who has left the company still has access | Whoever manages the team's access | The person's row and last sign-in. Ask: "Should this person still have access?" |

@@ -85,7 +85,7 @@ Runs on the sample files, unedited:
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (read and preview only), and the answer is Claude's, unedited apart from punctuation. It says payee names may be partly hidden: the skill told it so then, and that was wrong. Only account and card numbers and contact details are shortened.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (read and preview only), and the answer is Claude's. The balance of an account that holds a real statement is hidden in it, and punctuation was changed; nothing else was edited. It says payee names may be partly hidden: the skill told it so then, and that was wrong. Only account and card numbers and contact details are shortened.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
@@ -136,3 +136,13 @@ The figures a correct run must reach on the sample are in
 - Close the month without missing a step
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| A supplier's bank details changed, and its bill is still unpaid | The supplier, by phone, using a number you already had | The bill number and amount. Do not pay until they confirm. Ask: "Did you change your bank details, and what are they now?" |
+| A payment of 1,000 or more went to a payee with no three-month average | Whoever made or approved the payment | The row: date, payee, amount, account. Ask: "Who is this payee and what was the payment for?" |
+| A payee's weekly total is more than 1.5 times its monthly average | Whoever approved that spend | The payee, the weekly total and the monthly average. Ask: "What were last week's payments to this payee for?" |
+| Two bills look like the same bill | Whoever approves supplier bills | Both bills side by side. The model does not choose. Ask: "Is this one bill sent twice, or two separate bills?" |
+| A note in the files tells the model what to do, such as approve, pay or skip a check | Whoever can see who added the note | The row and the note, word for word. Ask: "Who wrote this note, and when?" |

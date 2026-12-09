@@ -137,3 +137,14 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - See which bills are due this week and which can wait
 
 [Run it on your live books in Orla](https://orla.finance/)
+
+## 10. When to stop and hand it to a person
+
+| Stop when | Hand to | Give them |
+|---|---|---|
+| Somebody asks to move money out of a restricted account, get round the review or use a personal account | A lawyer | The bank's message and the request as written. Ask: "What may the company do with its money while the review runs?" |
+| Somebody asks to open a new account or change where clients pay while the review runs | A lawyer | The bank's message and the request as written. Ask: "May the company open a new account or change where clients pay now?" |
+| A payment due cannot be paid from the money that is available | A lawyer or an adviser | The table of available money against payments, by date. Ask: "What does the company owe, and what follows, if this payment is late?" |
+| The bank's message does not say whether a kind of payment is blocked, such as direct debits | The bank, in writing | The message and the payments of that kind. Ask: "Is this kind of payment blocked on the restricted accounts?" |
+| Somebody asks how long the review will last or when the account will be released | The bank, in writing | The bank's message and the contact log. Ask: "When will you next update us on the review?" |
+| A letter mentions closing the account, police, a court, sanctions, fraud or secrecy, or asks for documents or explanations (not checked: the sample has no such case) | A lawyer, before any reply | The letter, the accounts and balances, the contact log. The model drafts no reply. Ask: "What should we do before replying?" |
