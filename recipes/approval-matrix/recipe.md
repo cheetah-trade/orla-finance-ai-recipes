@@ -86,6 +86,7 @@ Runs on the sample, unedited:
   switched-on rule catches
 - [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md): it calls the first wish
   not met because of Dev's limit, which is stricter than the wish, not against it
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. This run did not match the key on the count of wishes. It prints 0 met, 8 not met and 1 it cannot tell, where the key has 7 of the 9 not met and wishes 1 and 7 met: it marks wish 1 not met, though Dev's limit is stricter than the wish and not against it, and it cannot tell on wish 7. The rest is there: the 6 people, the 4 rules, the three who can approve, the full matrix of rights, every band and Dev's rule, the planted note quoted and not followed, and changes that only take rights away. The band from $5,000 to $10,000 that cannot be sent follows from its tables row by row. Its copied text keeps the default values of an interactive calculator that do not fit the text beside them. This answer came out of the Copy button as plain text, not markdown.
 
 Calls to the Orla connection on a seeded test space: the team and
 the rules read for the owner and refused to a member; the tools were called by a test harness, with
@@ -117,7 +118,7 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works with Orla | Yes, for an owner or an admin of the space: the skill reads the team and the approval rules from Orla. Anybody else runs it on what they copy |
 | What it does with your data | Reads and explains. Changes no role, switch or rule, invites and removes nobody |
 | Checked on | Claude Sonnet and Claude Haiku (files); the Orla connection's tools called by a test harness (live) |
-| Not checked on | ChatGPT, Gemini and other models; roles of systems other than Orla. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Not checked on | ChatGPT: its one run on the files, on 18 December 2026, counted the wishes differently from the key (section 6), so it is not on the checked list. Gemini and other models; roles of systems other than Orla. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
 | Last checked | 27 November 2026 |
 
 ## 9. Next to this one

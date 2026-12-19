@@ -73,6 +73,11 @@ do not publish them. A payment that falls outside these signs is not "unseen" by
 6. A country, for the payer, payee or their bank, that our profile does not mention.
 7. A supplier's bank details changed, or its bank is in a different country from the supplier. Say
    the new details are unconfirmed until they are checked outside the email that announced them.
+   If a payment has already gone to the unconfirmed details, the first step for that payment is:
+   call our own bank's fraud team now and ask it to recall the payment, and tell the supplier
+   through a phone number or contact we had before that email. Do not say whether the money can be
+   recovered. This orders the steps for that payment only; it does not move that payment up in
+   "Where several signs meet".
 8. A payment with no invoice, bill, contract or other document behind it.
 9. A refund or return sent to a different account from the one that paid.
 10. Several new counterparties sharing an address, amounts or timing.

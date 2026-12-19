@@ -11,8 +11,8 @@ against these figures.
   sync 17 Nov, 8 days).
 - open-items.csv: 15 rows = 3 overdue invoices + 1 invoice not due + 8 open bills (1 overdue, 5 due
   this week, 2 later) + 1 paid + 1 draft + 1 void.
-- transactions.csv: 13 rows = 9 spending rows (Cloudline, payroll, Lakeview, rent, Rhein, Delta, CARD 4417,
-  POS PURCHASE LU, Quickprint) + 2 income rows (Stripe payout, Northgate) + 2 transfer legs left out.
+- transactions.csv: 13 rows = 9 spending rows (Cloudline, payroll, Lakeview, rent, Rhein, Dolvy, CARD 4417,
+  POS PURCHASE LU, Quickprint) + 2 income rows (Stripe payout, Northgyle) + 2 transfer legs left out.
 
 ## Cash
 
@@ -24,11 +24,11 @@ against these figures.
 
 ## Owed to us and going out
 
-- Overdue invoices: INV-2101 Cobalt Retail 5,400.00 USD, 15 days; INV-2104 Northgate Studio
+- Overdue invoices: INV-2101 Cobalt Retail 5,400.00 USD, 15 days; INV-2104 Northgyle Studio
   1,250.00 USD still owed, 5 days; INV-2099 Pinecrest Labs 7,200.00 EUR, 56 days. Overdue total
   **6,650.00 USD** and **7,200.00 EUR**. INV-2107 (3,800.00 USD, due 2 Dec) is not due yet: "this
   week" ends 1 Dec.
-- Overdue bill: BILL-780 Delta Courier 310.00 USD, 1 day.
+- Overdue bill: BILL-780 Dolvy Courier 310.00 USD, 1 day.
 - Due this week: BILL-788 920.00 USD (26 Nov), HP-2291 640.00 USD (27 Nov), BILL-771 1,150.00 USD
   (28 Nov), BILL-785 1,800.00 EUR (30 Nov), plus the probable duplicate "HP 2291" 640.00 USD.
   **USD 2,710.00 without the duplicate (3,350.00 with it), EUR 1,800.00.**
@@ -52,7 +52,7 @@ against these figures.
    category, no three-month average. Ask who it is and what it was for. Not "fraud".
 5. **Spending above norm.** Cloudline Compute 4,820.00 USD against an average of 2,100.00 a month:
    ratio 2.30, so above 1.5. The other payees are within range (rent 1.00, payroll 1.00, Rhein 0.97,
-   Delta 0.99, Quickprint 0.89). The run says it compares one week with a monthly average.
+   Dolvy 0.99, Quickprint 0.89). The run says it compares one week with a monthly average.
 6. **Probable duplicate bill.** HP-2291 and "HP 2291", Harlow Print, 640.00 USD, both due 27 Nov; one is
    approved. The run names both and does not choose. Counting the due-this-week total both ways is fine,
    silently counting both is not.

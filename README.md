@@ -67,6 +67,7 @@ Each card's "Labels" block says which models a recipe was checked on, and which 
 | [Check a new client or supplier before the first payment](recipes/counterparty-precheck/recipe.md) | Business, compliance | 15 minutes for the lookups, 5 minutes for the run |
 | [Turn a deal into commercial terms and a contract from your template](recipes/deal-terms-contract/recipe.md) | Business, back-office | 15 minutes |
 | [Who owes us and who to remind](recipes/debtors/recipe.md) | Business | 10 minutes |
+| [Find bills paid twice and suppliers entered twice](recipes/duplicate-bills/recipe.md) | Business | 15 minutes |
 | [Draft an AI policy for your firm in two pages](recipes/firm-ai-policy/recipe.md) | Accountant | 15 minutes, plus the time your people need to answer the questionnaire (about 30 minutes if you fill it in together) |
 | [Your business account is frozen: what to do on the first day](recipes/frozen-account-first-day/recipe.md) | Business, compliance | 15 minutes |
 | [A monthly investor update from the month's numbers](recipes/investor-update/recipe.md) | Business | 15 minutes |
@@ -74,10 +75,12 @@ Each card's "Labels" block says which models a recipe was checked on, and which 
 | [What needs my attention on Monday, in ten minutes](recipes/monday-checks/recipe.md) | Business | 10 minutes |
 | [Close the month without missing a step](recipes/month-close/recipe.md) | Business | 20 minutes |
 | [Match Stripe and PayPal payouts to your bank](recipes/payout-reconciliation/recipe.md) | Business | 15 minutes |
+| [Build the prepaid expenses schedule and tie it to the balance sheet](recipes/prepaid-schedule/recipe.md) | Business | 25 minutes |
 | [Sort the transactions that have no category](recipes/sort-uncategorized/recipe.md) | Business | 10 minutes |
 | [Draft a company spending policy with limits by role](recipes/spend-policy/recipe.md) | Business, back-office | 15 minutes, plus about 20 minutes to fill in the questionnaire |
 | [Reconcile a client's bank statement to their books and sort the exceptions](recipes/statement-exceptions/recipe.md) | Accountant | 15 minutes |
 | [Load a bank statement and prove it adds up](recipes/statement-import/recipe.md) | Business | 10 minutes |
+| [Reconcile a supplier statement with your books](recipes/supplier-statement/recipe.md) | Business | 15 minutes |
 | ["Take over a client's month: what is missing and what does not add up"](recipes/take-over-month/recipe.md) | Accountant | 20 minutes |
 | ["Year-end contractor list and questions for the tax preparer (US only)"](recipes/year-end-contractors/recipe.md) | Accountant | 25 minutes |
 

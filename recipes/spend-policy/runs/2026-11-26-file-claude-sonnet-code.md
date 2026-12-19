@@ -1,4 +1,4 @@
-Run: file mode, Claude Sonnet, with code execution, 2026-11-26, on the final prompt. Blind: the model saw only the prompt and the sample files, not the answer key. It matches the key: 31 rows, purchases 28,815.20 and refunds 220.00, both months over the team lead limit, the split purchase, the leaver's claim, the caps per night and per head, no per diem rate; it also flags the two trips abroad without an approval in the file.
+Run: file mode, Claude Sonnet, with code execution, 2026-11-26, on the final prompt. Blind: the model saw only the prompt and the sample files, not the answer key. It matches the key: 31 rows, purchases 28,815.20 and refunds 220.00, both months over the team lead limit, the split purchase, the leaver's claim, the caps per night and per head, no per diem rate; it also flags the two trips abroad without an approval in the file. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 ## 1. Control block
 
@@ -86,13 +86,13 @@ Findings about the past, to set sensible limits. They are "outside the draft pol
 | 2026-08-25 | Omar Haddad | Skyline Air 980.00 | No receipt, receipt needed (over 25) | No approval or note. Flight class not stated, so economy cannot be checked. |
 | 2026-10-19 | Omar Haddad | Cash machine 200.00 | Never: cash withdrawal on a company card; also no receipt where one is needed | |
 | 2026-09-18 | Priti Shah | Page and Quill 32.00 | No receipt, receipt needed (over 25) | Whether it is a work or a personal purchase cannot be seen from the file. |
-| 2026-10-12 | Kit Morgan | Harbour Hotel 510.00, 3 nights London | Hotel above the UK cap: 170.00 a night against 150 | |
+| 2026-10-12 | Kit Morgan | Harbyne Hotel 510.00, 3 nights London | Hotel above the UK cap: 170.00 a night against 150 | |
 | 2026-09-03 | Sara Lind | Riverside Bistro 310.00, 4 people | Client meal above the cap: 77.50 a head against 60 | |
 | 2026-09-22 | Sara Lind | Lumen Cameras 1,450.00 twice, same day ("Camera body", "Lenses") | Looks split: same person, merchant and day, each under 2,000 and together 2,900, above it | The notes name two different items, so this may be legitimate; the owner can check the invoice. Under option D1(b), each is also under 1,500. |
 | 2026-09-10 | Maya Ellison | Pixelworks Software 59.00, "New monthly subscription" | Needed asking first (new subscription); no approval shown | Depends on D2. It renewed on 5 Nov (59.00). |
 | 2026-08-08 | Omar Haddad | Devtools Hub 1,100.00, "Annual licence" | Needed asking first (software subscription that renews); no approval shown | |
 | 2026-09-30 | Omar Haddad | Devtools Hub 1,100.00, "Second annual licence" | Same, and a second licence from the same merchant 7 weeks later | No approval shown. |
-| 2026-08-28, 09-15, 10-15, 11-14 | Tom Reyes | Cloudnest 1,850 / 1,850 / 1,920 / 1,920 | Recurring cost. Needed asking first on the first payment and on the price change; no approval shown (the start may be before August) | Depends on D7. |
+| 2026-08-28, 09-15, 10-15, 11-14 | Tom Reyes | Cloudnyst 1,850 / 1,850 / 1,920 / 1,920 | Recurring cost. Needed asking first on the first payment and on the price change; no approval shown (the start may be before August) | Depends on D7. |
 | 2026-08-04 | Maya Ellison | Skyline Air 1,240.00, Lisbon client visit | Needed asking first (travel abroad); no approval shown | Economy return per the note. Depends on D2. |
 | 2026-10-07 | Omar Haddad | Hotel am Fluss 412.30, 2 nights Berlin | Needed asking first (travel abroad); no approval shown | Cap abroad is EUR 180 a night. The row is 206.15 GBP a night, and without a rate this cannot be compared. |
 

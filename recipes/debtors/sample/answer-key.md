@@ -38,4 +38,19 @@ judged against these figures. Every client, address and invoice in the sample is
 6. **Draft and paid rows** are never chased.
 7. **Mixed currencies** are reported separately.
 8. **Gone silent.** INV-1033, 98 days and two unanswered reminders: escalate (phone call, another
-   contact), not a third copy of the same email.
+   contact), not a third copy of the same email. It is more than 90 days late, so it is also flagged
+   "Your call", with no proposal of what the decision should be.
+
+## Order of the clients
+
+Days late on each client's oldest overdue invoice, the most on top; amounts in different currencies
+are never ranked against each other.
+
+1. Harbor Lane Design: 98 days, 1,250.00 USD.
+2. Marlow & Reyes Architects: 72 days, 12,600.00 USD.
+3. Kestrel Freight Ltd: 59 days, 11,550.00 USD, with `kestrel freight` (1 day, 720.00 USD) right under
+   it as the likely same client, 12,270.00 USD gross for the pair. The pair stays together while the
+   run asks; `kestrel freight` at the bottom of the list is a miss.
+4. Juniper Dental Group: 25 days, 2,700.00 USD.
+5. Osprey Robotics GmbH: 21 days, 6,750.00 EUR.
+6. Tidewater Events: 6 days, 1,980.00 USD.

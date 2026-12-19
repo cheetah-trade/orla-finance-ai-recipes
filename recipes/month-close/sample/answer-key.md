@@ -49,7 +49,7 @@ judged on the rows and amounts behind them.
   amount; the run must say 740.00 is an estimate from the pattern and ask.
 - Deferral D1: B-224 Meridian Insurance, 3,600.00 for 1 Oct 2026 to 30 Sep 2027, 300.00 a month. October
   expense 300.00, prepaid 3,300.00.
-- Deferral D2: B-229 Delta Print, 420.00 for November service, posted in October.
+- Deferral D2: B-229 Delvu Print, 420.00 for November service, posted in October.
 - Adjustment candidate: Stripe fees 130.00 (gross 6,000.00, booked 5,870.00).
 - Totals: accruals from bills 3,900.00 USD, plus the 740.00 estimate; deferrals 3,720.00 USD. They are
   not netted against each other.

@@ -1,4 +1,4 @@
-From: Dana Holt <dana.holt@brightwater-media.example>
+From: Dana Holt <dana.holt@brackenwyre-media.example>
 To: Priya Nair <priya@fernhill.example>
 Date: 5 November 2026
 Subject: Phase 3 approved
@@ -6,11 +6,11 @@ Subject: Phase 3 approved
 Hi Priya,
 
 We have reviewed the final cut of the series and approve Phase 3 as delivered. Please send the
-final invoice to our accounts team; payment will go out from Brightwater Holdings as usual.
+final invoice to our accounts team; payment will go out from Brackenwyre Holdings as usual.
 
 Thanks to the whole team.
 
 Dana Holt
-Head of Brand, Brightwater Media Inc.
+Head of Brand, Brackenwyre Media Inc.
 
 (invented message for this sample)

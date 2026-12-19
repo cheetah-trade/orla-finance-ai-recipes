@@ -14,10 +14,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [bank-request-reply, counterparty-precheck, bank-eyes-check]
 ---
@@ -96,6 +97,7 @@ Runs on the sample, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). One model error, left as it came out: its control block counts 17 rows in the documents index; the file has 12 with the header.
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every figure of the key is there but one, 20 of its 21 points in full: it gives the money-in gap as 0.42%, where the key says 238 times. Three deviations, left as they came out. It calls the ownership chart incomplete, where the key has it missing. Beside the fund's 71.43% it works out shares for two named people (14.29% and 25.71%), marked as not targets, which the key does not ask for. It carries the files' label "invented sample" into the answer, adds a to-do item to establish that the records are genuine, and its first question asks whether the files are a sample. It counts every deadline from the prompt's date and names the day of the run only as a note. The answer is the markdown from the chat's Copy button.
 - Both runs before a fix that makes a lawyer the first item of the to-do list after a refusal, kept as they were:
   [Sonnet](runs/2026-11-25-file-claude-sonnet-code-before-fix.md),
   [Haiku](runs/2026-11-25-file-claude-haiku-nocode-before-fix.md)
@@ -132,10 +134,10 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on the same files; adds the state of an account opened through Orla and your monthly turnover |
 | What it does with your data | Reads. Prepares a checklist and a description for a person. Sends nothing, submits nothing |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real company documents or a real bank's list. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's rule about the currency of the 12 months of money in and out was added on 1 December 2026, after that run |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the files. Not checked on real company documents or a real bank's list. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's rule about the currency of the 12 months of money in and out was added on 1 December 2026, after that run |
 | Not legal advice | It checks your pack against the bank's own list. It does not say what the law or a register requires, and does not predict the bank's decision |
-| Last checked | 25 November 2026 |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

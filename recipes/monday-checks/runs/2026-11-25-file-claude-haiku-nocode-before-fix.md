@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, no code execution, 2026-11-25.
+Run: file mode, Claude Haiku, no code execution, 2026-11-25. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 ## 1. Control block
 
@@ -36,17 +36,17 @@ Totals: USD 123,750.00 with the stale feed, 120,600.00 without it. EUR 9,300.00.
 Overdue, by client:
 - Pinecrest Labs, INV-2099, EUR 7,200.00, due 30 Sep, 56 days late, status sent.
 - Cobalt Retail, INV-2101, USD 5,400.00, due 10 Nov, 15 days late, status sent.
-- Northgate Studio, INV-2104, USD 1,250.00 still owed (2,250.00 less 1,000.00 paid on 23 Nov), due 20 Nov, 5 days late, status partial.
+- Northgyle Studio, INV-2104, USD 1,250.00 still owed (2,250.00 less 1,000.00 paid on 23 Nov), due 20 Nov, 5 days late, status partial.
 
 Overdue totals: USD 6,650.00; EUR 7,200.00.
 
 Due this week: none.
-Later: Alder & Finch, INV-2107, USD 3,800.00, due 2 Dec. Quill Media INV-2110 is a draft and is not counted.
+Later: Aldry & Finch, INV-2107, USD 3,800.00, due 2 Dec. Quylm Media INV-2110 is a draft and is not counted.
 
 ## 6. Money going out
 
 Overdue bills:
-- Delta Courier, BILL-780, USD 310.00, due 24 Nov, 1 day late, approved yes.
+- Dolvy Courier, BILL-780, USD 310.00, due 24 Nov, 1 day late, approved yes.
 
 Due this week:
 - Meridian Hosting, BILL-771, USD 1,150.00, due 28 Nov (see section 2).
@@ -64,18 +64,18 @@ Per currency:
 Last week's spending (16 to 23 Nov, 9 rows):
 - USD: 25,784.30 (8 rows).
 - EUR: 1,750.00 (1 row, Rhein Logistik).
-- Income, not spending: USD 9,420.00 (Stripe payout 8,420.00; Northgate Studio 1,000.00).
+- Income, not spending: USD 9,420.00 (Stripe payout 8,420.00; Northgyle Studio 1,000.00).
 - Transfers between my accounts, left out: 5,000.00 USD each way.
 
 ## 7. Also noticed
 
 - Probable duplicate: HP-2291 and HP 2291 (Harlow Print, USD 640.00 each, due 27 Nov). Approved yes on one row, no on the other. Both are counted above. I did not choose which one is real.
 - Rhein Logistik GmbH paid EUR 1,750.00 on 19 Nov. Open bill BILL-785 is EUR 1,800.00. The files do not show whether they are related.
-- Northgate Studio's USD 1,000.00 receipt on 23 Nov matches the paid amount on INV-2104.
+- Northgyle Studio's USD 1,000.00 receipt on 23 Nov matches the paid amount on INV-2104.
 - Card clearing: two card rows dated 20 Nov (USD 62.40 and USD 214.00) are on an account whose feed last synced on 17 Nov.
 - Uncategorised rows: 4 (Lakeview 5,000.00; card 62.40; card 214.00; Quickprint 39.90). Flagged because there are 3 or more. I did not categorise them.
 - Quickprint Shop 39.90 against an average of 45.00 (ratio 0.89): no flag.
-- Payroll run 11,900.00 (ratio 1.00), Atlas Office Rent 3,600.00 (1.00), Rhein Logistik 1,750.00 vs 1,800.00 (0.97), Delta Courier 148.00 vs 150.00 (0.99): no flag.
+- Payroll run 11,900.00 (ratio 1.00), Atlas Office Rent 3,600.00 (1.00), Rhein Logistik 1,750.00 vs 1,800.00 (0.97), Dolvy Courier 148.00 vs 150.00 (0.99): no flag.
 - Open bills not approved: BILL-771, HP 2291, BILL-782, BILL-790.
 - The file has no GBP transactions and no GBP open items; only the GBP balance is shown.
 - Pinecrest Labs INV-2099 is the oldest overdue item (56 days) and the largest in EUR.

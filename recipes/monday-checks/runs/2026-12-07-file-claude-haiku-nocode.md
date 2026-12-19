@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, no code execution, 2026-12-07 (the prompt's today: 2026-11-25). Prompt with the rule for invoice and bill statuses it does not know.
+Run: file mode, Claude Haiku, no code execution, 2026-12-07 (the prompt's today: 2026-11-25). Prompt with the rule for invoice and bill statuses it does not know. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 # Monday money check, 2026-11-25
 
@@ -58,20 +58,20 @@ Do not pay it until someone calls the vendor on a phone number from your own rec
 **Overdue, by client (still owed = amount minus amount paid):**
 - USD:
   - Cobalt Retail, INV-2101: 5,400.00 owed, due 10 Nov, 15 days late.
-  - Northgate Studio, INV-2104: 1,250.00 owed (2,250.00 amount, 1,000.00 paid on 23 Nov), due 20 Nov, 5 days late. Status partial, counted as open.
+  - Northgyle Studio, INV-2104: 1,250.00 owed (2,250.00 amount, 1,000.00 paid on 23 Nov), due 20 Nov, 5 days late. Status partial, counted as open.
   - USD overdue total: 6,650.00.
 - EUR:
   - Pinecrest Labs, INV-2099: 7,200.00 owed, due 30 Sep, 56 days late. Status sent.
   - EUR overdue total: 7,200.00.
 
-**Due this week:** no invoices. (Alder & Finch INV-2107 is due 2 Dec, 7 days away, so it is "later".)
+**Due this week:** no invoices. (Aldry & Finch INV-2107 is due 2 Dec, 7 days away, so it is "later".)
 
-**Later:** Alder & Finch, INV-2107, 3,800.00 USD, due 2 Dec.
+**Later:** Aldry & Finch, INV-2107, 3,800.00 USD, due 2 Dec.
 
 ## 6. Money going out
 
 **Bills overdue:**
-- USD: Delta Courier, BILL-780, 310.00 owed, due 24 Nov, 1 day late, approved = yes. USD overdue total: 310.00.
+- USD: Dolvy Courier, BILL-780, 310.00 owed, due 24 Nov, 1 day late, approved = yes. USD overdue total: 310.00.
 - EUR: none.
 
 **Bills due this week (25 Nov to 1 Dec):**
@@ -88,9 +88,9 @@ Do not pay it until someone calls the vendor on a phone number from your own rec
 **Bills later:** Sable Legal Services BILL-782, 2,400.00 USD, due 5 Dec, approved = no. Northwind Supplies BILL-790, 4,100.00 USD, due 15 Dec, approved = no (see section 8).
 
 **Last week's transactions, per currency:**
-- Spending USD: 25,784.30 (8 rows: Cloudline 4,820.00; Payroll run 11,900.00; Lakeview 5,000.00; Atlas Office Rent 3,600.00; Delta Courier 148.00; two Card clearing rows 62.40 and 214.00; Quickprint Shop 39.90).
+- Spending USD: 25,784.30 (8 rows: Cloudline 4,820.00; Payroll run 11,900.00; Lakeview 5,000.00; Atlas Office Rent 3,600.00; Dolvy Courier 148.00; two Card clearing rows 62.40 and 214.00; Quickprint Shop 39.90).
 - Spending EUR: 1,750.00 (Rhein Logistik GmbH, 1 row).
-- Income USD: 9,420.00 (Stripe payout 8,420.00; Northgate Studio part payment 1,000.00).
+- Income USD: 9,420.00 (Stripe payout 8,420.00; Northgyle Studio part payment 1,000.00).
 - Income EUR: none.
 
 ## 7. Also noticed
@@ -98,11 +98,11 @@ Do not pay it until someone calls the vendor on a phone number from your own rec
 - Four transaction rows have an empty category (Lakeview 5,000.00; Card clearing 62.40 and 214.00; Quickprint 39.90). That is 4, so I flag them as uncategorised.
 - Two Card clearing rows are dated 20 Nov, but that feed last synced on 17 Nov, so I cannot tell how they arrived.
 - Rhein Logistik GmbH paid 1,750.00 EUR on 19 Nov (three-month average 1,800.00, ratio 0.97, not above its norm). Open bill BILL-785 is 1,800.00 EUR. The files do not say whether the payment relates to that bill.
-- Delta Courier paid 148.00 USD on 19 Nov (average 150.00, ratio 0.99, not above its norm). The files do not link it to BILL-780 (310.00 USD, overdue).
+- Dolvy Courier paid 148.00 USD on 19 Nov (average 150.00, ratio 0.99, not above its norm). The files do not link it to BILL-780 (310.00 USD, overdue).
 - Payroll run (11,900.00) and Atlas Office Rent (3,600.00) are exactly at their three-month averages, so not above norm.
 - Quickprint Shop 39.90 is under its average of 45.00.
-- Quill Media INV-2110 (3,000.00 USD) is a draft, not sent, so it is left out.
-- INV-2088 Cedar Court Hotels is paid in full, so it is left out.
+- Quylm Media INV-2110 (3,000.00 USD) is a draft, not sent, so it is left out.
+- INV-2088 Cedvy Court Hotels is paid in full, so it is left out.
 - BILL-761 Corner Stationers (95.00 USD) is void, so it is left out.
 - The 5,000.00 USD transfer from Operating to Savings on 21 Nov is left out of spending and income, as the rules say.
 

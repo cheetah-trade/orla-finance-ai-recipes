@@ -43,15 +43,17 @@ which one.
    need one invoice's due date, payments or lines to explain a figure.
 5. Build the review: overdue by client with invoices, still owed by currency, days late, last
    reminder, the promise or the pause if there is one, and the next step; totals per currency;
-   the contested list; what is not due yet.
+   the contested list; what is not due yet. Order the clients by `days_late`, the most days late
+   on top; the same `days_late`: the larger amount owed first when both are in one currency,
+   otherwise by name. Never rank amounts in different currencies against each other.
 6. The next step: start from Orla's `next_step` and `said`, and check it against the ladder in
    `prompt.md`. If they differ, show both and say which you recommend and why. `promised_on`
    today or later means wait, not remind; `promised_on` in the past means the promise was
    broken: say so and follow the ladder. A pause (`reminders_paused_on`) means the client
    answered: the person reads the reply in Orla before anything is sent. More than 90 days late
-   is the person's decision whatever Orla suggests. `answered_on` and `reminders` do not see a
-   reply the client sent by email: ask the person whether the client wrote back by email, and
-   about disputes or payment plans agreed outside Orla.
+   is the person's call whatever Orla suggests: keep the escalation, and also flag it "Your call".
+   `answered_on` and `reminders` do not see a reply the client sent by email: ask the person whether
+   the client wrote back by email, and about disputes or payment plans agreed outside Orla.
 7. For each invoice that should get a reminder today, call `orla_preview_invoice_reminder` with the
    invoice number (for example `invoice: "INV-0042"`). It sends nothing. Show the person who the
    letter goes to (to and cc), the subject, the text and the amount owed. If the answer says

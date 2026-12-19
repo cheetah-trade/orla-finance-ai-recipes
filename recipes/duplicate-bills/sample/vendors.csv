@@ -1,0 +1,14 @@
+vendor_id,name,country,tax_id,bank_account,email
+V01,Northgate Paper Co,US,84-1100231,****4417,ap@northgate-paper.example
+V02,Brightvane Cleaning Services,US,84-2200342,****5521,billing@brightvane.example
+V03,Tallis Logistics Ltd,GB,GB 301 4455 12,****8830,accounts@tallis-logistics.example
+V04,Tallis Logistics Limited,GB,GB301445512,****8830,invoices@tallislogistics.example
+V05,Quillon Software Inc,US,84-3300453,****2290,ar@quillon.example
+V06,Meridian Metals LLC,US,84-4400564,****6104,ar@meridian-metals.example
+V07,Meridian Metal Works LLC,US,84-9900675,****7752,accounts@meridianmetalworks.example
+V08,Corvid Office Rentals,US,84-5500786,****3318,rent@corvid-offices.example
+V09,Lumen Freight GmbH,DE,DE812345678,****9941,billing@lumen-freight.example
+V10,Ashbrove Consulting,US,84-6600897,****3318,hello@ashbrove.example
+V11,Pinecrest Packaging,US,84-7700908,****1187,orders@pinecrest-pack.example
+V12,Delta Fence Works,US,84-8800019,****4062,office@delta-fence.example
+V13,Opal Signs,US,84-1200120,****7390,accounts@opalsigns.example

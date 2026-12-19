@@ -13,10 +13,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [take-over-month, missing-docs-letter, statement-exceptions]
 ---
@@ -105,14 +106,17 @@ the client's vendor list or becomes a question. It reviews one client per run.
 
 ## 6. What comes out
 
-Runs on the sample files, unedited:
+Runs on the sample files. On 19 December 2026 one company in the sample got a new invented name.
+The runs were made on the earlier name; in their records only that name was replaced, and the rest
+is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). Two model errors, left as they came out: its client question 11 writes "Graystone AV Equipment Inc", where the prompt says to leave Inc out of client questions, and its preparer question on the same payee (Q8) offers options only for the purchase, not for reporting the payee.
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure, all 16 payee rows and every trap of the key are there. Three deviations, left as they came out. It put the day of the run, 2026-12-18, in place of the date on the prompt's first line; it says so and asks to read the IRS page again, and the figures do not change. Its options for the tax preparer read "Report the payee / do not report the payee"; none is marked, but the wording is close to the edge of the rule. For the two Vega payees it writes that the shared surname may suggest a relationship, which the files do not show. ChatGPT itself folded the long pasted prompt into a text attachment. The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. It breaks the skill's rules in four places, left as they are. It takes Rowan Fitzgerald's 3,200.00 out of the bank column because the note names a payment app and shows that payee BELOW on 500.00; by the skill those rows stay in the bank column with a flag, so the payee reaches the threshold on 3,700.00 and the compared total is 57,470.00, not 54,270.00. It mentions that a contact holds a tax id. Its client question on Graystone keeps "Inc" and suggests an answer. Its preparer questions lack the four parts the prompt asks for.
 
-The figures in full are in [`sample/answer-key.md`](sample/answer-key.md). Both file runs matched
+The figures in full are in [`sample/answer-key.md`](sample/answer-key.md). All three file runs matched
 these control figures:
 
 - 34 payment rows, 33 inside 1 January to 24 November 2026, 1 left out (dated 29 December 2025);
@@ -155,10 +159,10 @@ these control figures:
 | Works with Orla | Yes, on live books, one client per run; W-9 status still comes from the client's vendor list |
 | What it does with your data | This recipe reads the client's data and drafts questions for you to send. Gives no tax conclusion, never prepares, files or sends a form, never changes anything and has no write step |
 | Where it applies | United States only |
-| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026 |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's note on a contact's last payment (step 5) was changed on 26 November 2026, after that run, and has not been run since; its wording on the flag for cash and crypto (step 2) was corrected on 8 December 2026 and has not been run either. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
+| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026; ChatGPT (files), 18 December 2026 |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the files. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's note on a contact's last payment (step 5) was changed on 26 November 2026, after that run, and has not been run since; its wording on the flag for cash and crypto (step 2) was corrected on 8 December 2026 and has not been run either. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
 | Sources | IRS instructions page, https://www.irs.gov/instructions/i1099mec, Revised 12/2026, read on 25 November 2026. The sample's threshold, comparison ("or more") and due date wording ("on or before January 31") come from that reading. When we read it, the page said the threshold applies to tax years beginning after 2025 and is adjusted for inflation from 2027 (our summary, not a quote): read the page again before every season |
-| Last checked | 25 November 2026 |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

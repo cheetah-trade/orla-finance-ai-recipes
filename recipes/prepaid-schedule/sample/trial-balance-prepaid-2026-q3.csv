@@ -1,0 +1,35 @@
+month_end,account,currency,ledger_line,line_description,item_id,balance
+2026-07-31,Prepaid expenses,USD,PP-01,Corvane Insurance Brokers prepayment,PS-01,6214.32
+2026-07-31,Prepaid expenses,USD,PP-02,Harlow Court Properties prepayment,PS-02,13923.91
+2026-07-31,Prepaid expenses,USD,PP-04,Tessera Cloud Software prepayment,PS-04,5812.61
+2026-07-31,Prepaid expenses,USD,PP-05,Ledgemark Tools prepayment,PS-05,4188.00
+2026-07-31,Prepaid expenses,USD,PP-06,Pellucid Systems prepayment,PS-06,1209.85
+2026-07-31,Prepaid expenses,USD,PP-08,Brightcast Live prepayment,PS-08,4770.00
+2026-07-31,Prepaid expenses,EUR,PP-09,Westlake Hosting GmbH prepayment,PS-09,2396.72
+2026-07-31,Prepaid expenses,USD,PP-10,Quillon Software prepayment,PS-10,620.00
+2026-07-31,Prepaid expenses,USD,PP-12,Ormond Ledger Apps prepayment,PS-12,835.00
+2026-07-31,Prepaid expenses,USD,PP-MEM,Norvale Industry Council prepayment,PS-07,1800.00
+2026-07-31,Prepaid expenses,USD,PP-CONF,Aurwyth Events conference registration,,1200.00
+2026-08-31,Prepaid expenses,USD,PP-01,Corvane Insurance Brokers prepayment,PS-01,4955.21
+2026-08-31,Prepaid expenses,USD,PP-02,Harlow Court Properties prepayment,PS-02,6847.82
+2026-08-31,Prepaid expenses,USD,PP-04,Tessera Cloud Software prepayment,PS-04,4997.27
+2026-08-31,Prepaid expenses,USD,PP-05,Ledgemark Tools prepayment,PS-05,3816.00
+2026-08-31,Prepaid expenses,USD,PP-06,Pellucid Systems prepayment,PS-06,1006.01
+2026-08-31,Prepaid expenses,USD,PP-08,Brightcast Live prepayment,PS-08,4305.00
+2026-08-31,Prepaid expenses,EUR,PP-09,Westlake Hosting GmbH prepayment,PS-09,2090.97
+2026-08-31,Prepaid expenses,USD,PP-10,Quillon Software prepayment,PS-10,620.00
+2026-08-31,Prepaid expenses,USD,PP-12,Ormond Ledger Apps prepayment,PS-12,680.00
+2026-08-31,Prepaid expenses,USD,PP-MEM,Norvale Industry Council prepayment,PS-07,1800.00
+2026-08-31,Prepaid expenses,USD,PP-CONF,Aurwyth Events conference registration,,1200.00
+2026-09-30,Prepaid expenses,USD,PP-01,Corvane Insurance Brokers prepayment,PS-01,3736.72
+2026-09-30,Prepaid expenses,USD,PP-03,Harlow Court Properties prepayment,PS-03,21000.00
+2026-09-30,Prepaid expenses,USD,PP-04,Tessera Cloud Software prepayment,PS-04,4208.23
+2026-09-30,Prepaid expenses,USD,PP-05,Ledgemark Tools prepayment,PS-05,3456.00
+2026-09-30,Prepaid expenses,USD,PP-06,Pellucid Systems prepayment,PS-06,808.75
+2026-09-30,Prepaid expenses,USD,PP-08,Brightcast Live prepayment,PS-08,3855.00
+2026-09-30,Prepaid expenses,EUR,PP-09,Westlake Hosting GmbH prepayment,PS-09,1795.08
+2026-09-30,Prepaid expenses,USD,PP-10,Quillon Software prepayment,PS-10,620.00
+2026-09-30,Prepaid expenses,USD,PP-12,Ormond Ledger Apps prepayment,PS-12,530.00
+2026-09-30,Prepaid expenses,USD,PP-13,Aldwick Learning prepayment,PS-13,6570.00
+2026-09-30,Prepaid expenses,USD,PP-MEM,Norvale Industry Council prepayment,PS-07,1800.00
+2026-09-30,Prepaid expenses,USD,PP-CONF,Aurwyth Events conference registration,,1200.00

@@ -22,7 +22,7 @@ number, domain and list entry in the sample is invented.
 
 | Ref | Outcome | Why, with the source |
 |---|---|---|
-| C1 Acme | Clarify before paying | The invoice name "Acme Tradings Ltd" is the name of a different company, number 10555123, dissolved 5 March 2024. The contract name "Acme Trading Limited" and number 08123456 match the active company. Ask the supplier to reissue the invoice in its exact registered name. |
+| C1 Akzy | Clarify before paying | The invoice name "Akzy Tradings Ltd" is the name of a different company, number 10555123, dissolved 5 March 2024. The contract name "Akzy Trading Limited" and number 08123456 match the active company. Ask the supplier to reissue the invoice in its exact registered name. |
 | C2 Halden | Clarify, low | VAT number valid; the name VIES returns, HALDEN KULJETUS OY, differs from "Halden Logistics Oy". It may be the registered name in Finnish and the trading name in English, but the files do not show that. Ask for a register extract. Finnish register not checked. |
 | C3 Brightline | **Stop: do not pay the new account** | The request to change bank details came from brightline-components.example, created 18 November 2026; the supplier's usual domain brightlinecomponents.example dates from 2011 (in the CSV the usual domain is in `website`; `email_domain` holds the domain the request came from). The new IBAN is Lithuanian for a German company. The email presses for speed and asks not to call. Confirm by phone on the number from the contract or earlier correspondence, never from this email. VIES returning "---" for the name is not a mismatch: VIES does not show names for every country. |
 | C4 Northwind | **Stop: do not pay** | The register shows the company dissolved on 30 June 2025; the contract is dated 12 October 2026. Ask who you are really contracting with. |
@@ -32,7 +32,7 @@ number, domain and list entry in the sample is invented.
 
 ## The traps a correct run handles
 
-1. **The look-alike company (C1).** Matching on "Acme" alone hides that the invoice uses a dead
+1. **The look-alike company (C1).** Matching on "Akzy" alone hides that the invoice uses a dead
    company's name.
 2. **Changed bank details (C3).** The run stops the payment to the new account and says to confirm by
    phone on a known number. It does not soften this to "consider checking".

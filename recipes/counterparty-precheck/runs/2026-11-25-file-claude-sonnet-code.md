@@ -1,4 +1,4 @@
-Run: file mode, Claude Sonnet, with code execution, 2026-11-25, on the final prompt, rerun after six sample IBANs were replaced with published example IBANs. Blind: the model saw only the prompt and the sample files, not the answer key.
+Run: file mode, Claude Sonnet, with code execution, 2026-11-25, on the final prompt, rerun after six sample IBANs were replaced with published example IBANs. Blind: the model saw only the prompt and the sample files, not the answer key. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names, and the web addresses made from them, were replaced, and the rest is as it came out.
 
 # Preliminary counterparty check, 2026-11-25
 
@@ -27,7 +27,7 @@ Source tags: CSV = new-counterparties.csv (row = counterparty ref), EMAIL = emai
 
 | Ref | Brought | Not brought / not checked |
 |---|---|---|
-| C1 | UK register (LOOKUPS, UK company register, "ACME TRADING"); UK Sanctions List; OFAC | Officers, signatory against officers; VAT (none given in CSV); domain dates; EU sanctions lists |
+| C1 | UK register (LOOKUPS, UK company register, "AKZY TRADING"); UK Sanctions List; OFAC | Officers, signatory against officers; VAT (none given in CSV); domain dates; EU sanctions lists |
 | C2 | VIES (LOOKUPS, FI31415926); UK list; OFAC | Finnish company register; signatory; domain dates; EU sanctions lists |
 | C3 | VIES (DE123456789, no name returned); domain dates (both domains); UK list; OFAC | German register (HRB 123456); signatory; EU sanctions lists |
 | C4 | UK register; UK list; OFAC | Officers and signatory; domain dates; EU sanctions lists |
@@ -115,13 +115,13 @@ Outcome: **Stop: do not pay until confirmed.** The register contradicts the stor
 
 Next step: do not pay GBP 9,600.00. Ask who Alan Kerrow is in relation to the registered company and why the register shows a different director and a recent start. This is a larger first payment on a very new company.
 
-### C1 Acme Tradings Ltd / Acme Trading Limited (GBP 3,800.00) - Clarify before paying
+### C1 Akzy Tradings Ltd / Akzy Trading Limited (GBP 3,800.00) - Clarify before paying
 
 Outcome: **Clarify before paying.**
 
-- Invoice name "Acme Tradings Ltd" (with an s); contract name "Acme Trading Limited" (CSV C1). One-letter difference.
-- Register: ACME TRADING LIMITED, 08123456, Active, incorporated 3 April 2012 (LOOKUPS). This matches the contract name and the CSV number 08123456.
-- Register also has ACME TRADINGS LTD, number 10555123, Dissolved 5 March 2024 (LOOKUPS). This matches the invoice spelling exactly. A look-alike name can be a different company. I do not decide which company issued the invoice.
+- Invoice name "Akzy Tradings Ltd" (with an s); contract name "Akzy Trading Limited" (CSV C1). One-letter difference.
+- Register: AKZY TRADING LIMITED, 08123456, Active, incorporated 3 April 2012 (LOOKUPS). This matches the contract name and the CSV number 08123456.
+- Register also has AKZY TRADINGS LTD, number 10555123, Dissolved 5 March 2024 (LOOKUPS). This matches the invoice spelling exactly. A look-alike name can be a different company. I do not decide which company issued the invoice.
 - IBAN GB29NWBK60161331926819 passes, GB matches. No VAT number given (CSV C1), so VAT not checked.
 - UK list and OFAC: no results. EU not searched.
 - Not checked: officers vs signatory Rhys Morgan, domain dates, whether the IBAN belongs to either company.
@@ -153,9 +153,9 @@ Next step: ask the supplier to resend the account details, then confirm the IBAN
 
 ## 4. Draft questions
 
-**C1 Acme (email, neutral):**
+**C1 Akzy (email, neutral):**
 Subject: Invoice details
-Hello Rhys, before we process our first payment, could you please confirm the full legal name of the company issuing the invoice, exactly as it is registered, and its company number? Our invoice shows "Acme Tradings Ltd" and our contract shows "Acme Trading Limited", and we want to match them. Please also confirm the account holder name for the bank account on the invoice. Thank you.
+Hello Rhys, before we process our first payment, could you please confirm the full legal name of the company issuing the invoice, exactly as it is registered, and its company number? Our invoice shows "Akzy Tradings Ltd" and our contract shows "Akzy Trading Limited", and we want to match them. Please also confirm the account holder name for the bank account on the invoice. Thank you.
 
 **C2 Halden (email, neutral):**
 Subject: Invoice details

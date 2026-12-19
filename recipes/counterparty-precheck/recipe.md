@@ -14,10 +14,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [account-opening-pack, bank-request-reply, bills-due]
 ---
@@ -90,12 +91,15 @@ bring the lookups Orla does not hold, and you start any new screening in Orla yo
 
 ## 6. What comes out
 
-Runs on the sample, unedited:
+Runs on the sample. On 19 December 2026 some companies in the sample got new invented names.
+The runs were made on the earlier names; in their records only those names, and the web
+addresses made from them, were replaced, and the rest is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md): it cannot compute IBAN
   check digits, so it marks every IBAN not verified, and it stops C1 and C2 where the key says
   clarify (the run's first line also names C6, but there the key accepts either)
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every figure and check of the key is there, and six of its seven outcomes. Four deviations, left as they came out. It stops C1, the invoice in a closed company's name, where the key asks to clarify before paying: stricter than the key, on the same facts. It calls C2's name match likely, where the key says clarify, low. It sends C4 to a lawyer, which the key does not ask for. It carries the files' label "invented sample data" into the answer. The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. The run is from before 26 November and 5 December 2026: where it says the connection gives no email domain, and the same word for a reviewed and an unreviewed match, it is out of date.
 
@@ -127,10 +131,10 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on your list and lookups |
 | Works with Orla | Yes, on your contacts, with Orla's screening result for each |
 | What it does with your data | Reads. Prepares questions for a person. Pays nothing, contacts nobody, starts no paid check |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models; real register and list outputs (the sample's lookups are invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps that tell an unreviewed sanctions match from a confirmed one (step 3, changed on 26 November 2026) and that compare the email domain, the bank country and the day the bank details last changed (step 2, changed on 5 December 2026) are newer than that run and have not been run since |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models; real register and list outputs (the sample's lookups are invented). ChatGPT on live books: the run in ChatGPT was on the files. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps that tell an unreviewed sanctions match from a confirmed one (step 3, changed on 26 November 2026) and that compare the email domain, the bank country and the day the bank details last changed (step 2, changed on 5 December 2026) are newer than that run and have not been run since |
 | Not a screening | It is a preliminary check of what you brought. It does not replace a sanctions screening your business may be required to run |
-| Last checked | 25 November 2026 |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

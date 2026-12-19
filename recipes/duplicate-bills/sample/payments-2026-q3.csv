@@ -1,0 +1,22 @@
+payment_id,date,payee,reference,amount,currency
+P01,2026-07-03,Corvid Office Rentals,RENT-JUL,-4200.00,USD
+P02,2026-08-03,Corvid Office Rentals,RENT-AUG,-4200.00,USD
+P03,2026-08-04,Northgate Paper Co,INV-0042,-1250.00,USD
+P04,2026-08-09,Brightvane Cleaning Services,INV-0107,-880.00,USD
+P05,2026-08-17,Tallis Logistics Ltd,TL-3391,-2430.00,USD
+P06,2026-09-01,Ashbrove Consulting,AP-4400 part 1,-1500.00,USD
+P07,2026-09-02,Corvid Office Rentals,RENT-SEP,-4200.00,USD
+P08,2026-09-02,Quillon Software Inc,Q-8812,-3600.00,USD
+P09,2026-09-05,Meridian Metals LLC,MM-5501,-1975.50,USD
+P10,2026-09-10,Delta Fence Works,DF-0620,-1500.00,USD
+P11,2026-09-10,Pinecrest Packaging,PP-2201,-640.00,USD
+P12,2026-09-12,Delta Fence Works,DF-0620,-1500.00,USD
+P13,2026-09-15,Opal Signs,OS-1188,-760.00,USD
+P14,2026-09-16,Opal Signs,OS-1188,-760.00,USD
+P15,2026-09-18,Meridian Metals LLC,MM-5517,-1972.00,USD
+P16,2026-09-20,Lumen Freight GmbH,LF-7710,-2100.00,EUR
+P17,2026-09-29,Ashbrove Consulting,AP-4400 part 2,-1500.00,USD
+P18,2026-09-30,Opal Signs,Refund OS-1188,760.00,USD
+P19,2026-09-22,Pinecrest Packaging,Transfer 0922,-450.00,USD
+P20,2026-09-26,Pinecrest Packaging,Transfer 0926,-450.00,USD
+P21,2026-09-30,Pinecrest Packaging,Credit,450.00,USD

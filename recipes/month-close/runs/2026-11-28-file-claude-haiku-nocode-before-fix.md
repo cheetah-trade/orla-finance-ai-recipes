@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, no code execution, 2026-11-28 (the prompt's today: 2026-11-25). Prompt with totals per currency for unreconciled rows and for costs missing from the month (owner's decision 28.11.2026).
+Run: file mode, Claude Haiku, no code execution, 2026-11-28 (the prompt's today: 2026-11-25). Prompt with totals per currency for unreconciled rows and for costs missing from the month (owner's decision 28.11.2026). On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 # Month-end check for October 2026 (today 2026-11-25)
 
@@ -28,17 +28,17 @@ Column names: all columns you listed are present under the names in the files. M
 | T01 | 2026-09-30 | OP-USD | Skyline Hosting | -740.00 | USD | no (left out) | yes | Hosting |
 | T02 | 2026-10-01 | OP-USD | Harbor Realty | -4,200.00 | USD | yes | yes | Rent |
 | T03 | 2026-10-02 | OP-USD | Northwind Ltd | +9,600.00 | USD | yes | yes | Sales revenue |
-| T04 | 2026-10-03 | CARD-USD | Lumen Software | -480.00 | USD | yes | yes | Software |
-| T05 | 2026-10-03 | CARD-USD | Lumen Software | -480.00 | USD | yes | NO | Software |
+| T04 | 2026-10-03 | CARD-USD | Lymvo Software | -480.00 | USD | yes | yes | Software |
+| T05 | 2026-10-03 | CARD-USD | Lymvo Software | -480.00 | USD | yes | NO | Software |
 | T06 | 2026-10-04 | EUR-ACC | Berlin Coworking | -650.00 | EUR | yes | yes | Coworking |
 | T07 | 2026-10-06 | OP-USD | Transfer to EUR-ACC | -2,000.00 | USD | yes | yes | Transfers |
 | T08 | 2026-10-06 | EUR-ACC | Transfer from OP-USD | +1,840.00 | EUR | yes | yes | Transfers |
-| T09 | 2026-10-08 | CARD-USD | Fastlane Couriers | -64.20 | USD | yes | yes | Shipping |
+| T09 | 2026-10-08 | CARD-USD | Fastlyne Couriers | -64.20 | USD | yes | yes | Shipping |
 | T10 | 2026-10-09 | OP-USD | Stripe payout | +5,870.00 | USD | yes | yes | Sales revenue |
 | T11 | 2026-10-12 | OP-USD | Meridian Insurance | -3,600.00 | USD | yes | yes | Insurance |
-| T12 | 2026-10-16 | OP-USD | Brightside Marketing | -1,500.00 | USD | yes | yes | Marketing |
+| T12 | 2026-10-16 | OP-USD | Brinkslade Marketing | -1,500.00 | USD | yes | yes | Marketing |
 | T13 | 2026-10-18 | CARD-USD | Office Depot | -186.40 | USD | yes | yes | Office supplies |
-| T14 | 2026-10-20 | OP-USD | Alder & Finch | +3,200.00 | USD | yes | yes | Sales revenue |
+| T14 | 2026-10-20 | OP-USD | Aldry & Finch | +3,200.00 | USD | yes | yes | Sales revenue |
 | T15 | 2026-10-21 | CARD-USD | PayPal *DGTL | -310.00 | USD | yes | yes | (none) |
 | T16 | 2026-10-22 | OP-USD | Cobalt Legal | -2,200.00 | USD | yes | yes | Legal |
 | T17 | 2026-10-23 | OP-USD | Transfer to savings | -1,000.00 | USD | yes | yes | Transfers |
@@ -58,12 +58,12 @@ Column names: all columns you listed are present under the names in the files. M
 | 5 | Uncategorised | FAIL | 3 rows: T15 -310.00 USD, T18 -950.00 USD, T20 -200.00 USD. Total -1,460.00 USD. No EUR. |
 | 6 | Suspense and clearing | FLAG | Suspense 300.00 (Sep 30) to 1,760.00 (Oct 31): movement +1,460.00 USD. The three uncategorised rows total 1,460.00 USD, which equals the growth. The files do not show that these rows were posted to Suspense, so this is a question for you. |
 | 7 | Cutoff | FAIL | B-228 Vantage Contractors: service Oct 1 to 31, bill dated 2026-10-27 (inside month), 2,750.00 USD, not posted. B-230 Orbit Analytics: service Oct 1 to 31, bill dated 2026-11-04 (after month), 1,150.00 USD, not posted. Total 3,900.00 USD. No EUR. |
-| 8 | Recurring costs with no bill | FLAG | Skyline Hosting: bills in Aug (B-195, 740.00) and Sep (B-208, 740.00), none for Oct. Lumen Software, Harbor Realty have Oct bills. Kinetic Print has only Sep, so it does not qualify. Question: late, cancelled or paid outside the files? |
-| 9 | Deferrals | FLAG | B-224 Meridian Insurance: posted in full to Oct, service Oct 1 2026 to Sep 30 2027 (12 months): prepaid 3,300.00, belongs to Oct 300.00. B-229 Delta Print: posted to Oct, service Nov 1 to 30 (starts after month): whole 420.00 prepaid. Total prepaid 3,720.00 USD. See drafts. |
-| 10 | Duplicates | FLAG | Possible duplicate: T04 and T05, same account (CARD-USD), date 2026-10-03, payee Lumen Software, amount -480.00 USD. Only one Oct Lumen bill exists (B-222, 480.00), so the same bill may have been paid twice. Nothing removed or merged. |
+| 8 | Recurring costs with no bill | FLAG | Skyline Hosting: bills in Aug (B-195, 740.00) and Sep (B-208, 740.00), none for Oct. Lymvo Software, Harbor Realty have Oct bills. Kinetic Print has only Sep, so it does not qualify. Question: late, cancelled or paid outside the files? |
+| 9 | Deferrals | FLAG | B-224 Meridian Insurance: posted in full to Oct, service Oct 1 2026 to Sep 30 2027 (12 months): prepaid 3,300.00, belongs to Oct 300.00. B-229 Delvu Print: posted to Oct, service Nov 1 to 30 (starts after month): whole 420.00 prepaid. Total prepaid 3,720.00 USD. See drafts. |
+| 10 | Duplicates | FLAG | Possible duplicate: T04 and T05, same account (CARD-USD), date 2026-10-03, payee Lymvo Software, amount -480.00 USD. Only one Oct Lymvo bill exists (B-222, 480.00), so the same bill may have been paid twice. Nothing removed or merged. |
 | 11 | Own transfers | COULD NOT CHECK | T07 (OP-USD, 2026-10-06, -2,000.00 USD) and T08 (EUR-ACC, 2026-10-06, +1,840.00 EUR): both legs present, same date. Amounts are in different currencies and no rate is given, so they cannot be compared. T17 (OP-USD, 2026-10-23, -1,000.00 USD, "Transfer to savings"): the other leg is not in the files. |
 | 12 | Payment processors | FLAG | T10 Stripe payout: 5,870.00 USD booked as Sales revenue. Its note says gross 6,000.00, fees 130.00 per payout report. The fee is not booked separately: no fee line in the ledger summary. |
-| 13 | Unpaid bills (for the record, not an error) | FLAG | Open bills: B-213 Kinetic Print 310.00 (Sep bill, posted Sep); B-228 Vantage 2,750.00; B-229 Delta Print 420.00 (posted Oct); B-230 Orbit 1,150.00. Total 4,630.00 USD. No EUR. |
+| 13 | Unpaid bills (for the record, not an error) | FLAG | Open bills: B-213 Kinetic Print 310.00 (Sep bill, posted Sep); B-228 Vantage 2,750.00; B-229 Delvu Print 420.00 (posted Oct); B-230 Orbit 1,150.00. Total 4,630.00 USD. No EUR. |
 | 14 | Variance review | FLAG | Flagged: Software, Hosting, Insurance, Legal (see section 4). |
 | 15 | Could not check | COULD NOT CHECK | See section 5. |
 
@@ -88,7 +88,7 @@ Accrual totals: USD 4,640.00 in total, of which 3,900.00 from bills in the files
 | # | Item | Move from | Move to | Prepaid part | Belongs to October | Cur |
 |---|---|---|---|---|---|---|
 | D1 | Meridian Insurance B-224: 3,600.00, 12 service months, 300.00 per month | expense (insurance) | prepaid expenses | 3,300.00 | 300.00 | USD |
-| D2 | Delta Print B-229: 420.00, service Nov 1 to 30 | expense (account where B-229 was posted, not visible in the ledger summary) | prepaid expenses | 420.00 | 0.00 | USD |
+| D2 | Delvu Print B-229: 420.00, service Nov 1 to 30 | expense (account where B-229 was posted, not visible in the ledger summary) | prepaid expenses | 420.00 | 0.00 | USD |
 
 Deferral totals: prepaid 3,720.00 USD (D1 3,300.00 + D2 420.00). Belongs to October: 300.00 USD. No EUR.
 
@@ -106,7 +106,7 @@ Deferral totals: prepaid 3,720.00 USD (D1 3,300.00 + D2 420.00). Belongs to Octo
 | Payroll | 7,800.00 | 7,800.00 | 0.00 | 0.0% | no | T19 -7,800.00, not reconciled, note "bank shows pending". |
 | Rent | 4,200.00 | 4,200.00 | 0.00 | 0.0% | no | T02 and B-221, 4,200.00. |
 | Coworking | 705.00 | 704.00 | -1.00 | -0.1% | no | Ledger is USD, but the only Oct item is B-227 and T06 in EUR (650.00). 704 USD cannot be matched to 650 EUR without a rate: could not check. |
-| Software | 480.00 | 960.00 | +480.00 | +100.0% | **FLAG** | T04 -480.00 and T05 -480.00, both 2026-10-03, Lumen Software. Only one Oct bill (B-222, 480.00). Possible duplicate (check 10). Question for you. |
+| Software | 480.00 | 960.00 | +480.00 | +100.0% | **FLAG** | T04 -480.00 and T05 -480.00, both 2026-10-03, Lymvo Software. Only one Oct bill (B-222, 480.00). Possible duplicate (check 10). Question for you. |
 | Hosting | 740.00 | 0.00 | -740.00 | -100.0% | **FLAG** | No Oct Skyline bill, no Oct Skyline payment in the files. Sep 740.00 = B-208. Nothing in the files explains the zero. Question (check 8). |
 | Insurance | 300.00 | 3,600.00 | +3,300.00 | +1,100.0% | **FLAG** | B-224 3,600.00 (annual premium, service to Sep 2027) and T11 -3,600.00. Posted in full in one month: see deferral D1. Sep 300.00: no bill or row in files, could not check. |
 | Marketing | 1,400.00 | 1,500.00 | +100.00 | +7.1% | no | T12 and B-225, 1,500.00. |
@@ -119,10 +119,10 @@ Deferral totals: prepaid 3,720.00 USD (D1 3,300.00 + D2 420.00). Belongs to Octo
 ### Questions for you
 
 1. Skyline Hosting: no October bill (Aug and Sep were 740.00 each). Is the bill late, cancelled, or already paid outside these files?
-2. Lumen Software: T04 and T05 are both -480.00 on 2026-10-03, with one bill (B-222). Is T05 a second payment or a duplicate entry? I removed nothing.
+2. Lymvo Software: T04 and T05 are both -480.00 on 2026-10-03, with one bill (B-222). Is T05 a second payment or a duplicate entry? I removed nothing.
 3. Vantage Contractors B-228 (2,750.00, scanned bill from the shared inbox, entered 2026-11-12): do you accept October service for an accrual?
 4. Orbit Analytics B-230 (1,150.00, dated 2026-11-04, service October): accrue to October?
-5. Delta Print B-229 (420.00): posted to October, service in November. Which expense account received it? No P&L line of 420.00 is visible in the ledger summary.
+5. Delvu Print B-229 (420.00): posted to October, service in November. Which expense account received it? No P&L line of 420.00 is visible in the ledger summary.
 6. Prepaid expenses: what caused the -300.00 difference between closing Sep 30 (2,400.00) and opening Oct 1 (2,100.00)? I do not know why.
 7. CARD-USD: after the unreconciled T05 (-480.00), the ledger is still 125.00 lower than the bank statement. What is this?
 8. Suspense 1,760.00: are T15, T18 and T20 (1,460.00) the rows in it? You choose their categories.

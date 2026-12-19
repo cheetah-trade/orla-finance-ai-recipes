@@ -14,10 +14,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [bank-request-reply, cash-forecast, bills-due]
 ---
@@ -84,10 +85,13 @@ Orla does not know.
 
 ## 6. What comes out
 
-Runs on the sample, unedited:
+Runs on the sample. On 19 December 2026 some companies in the sample got new invented names.
+The runs were made on the earlier names; in their records only those names were replaced, and the
+rest is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every figure of the key is there: £12,400 to use, not £126,700, and the first shortfall on 28 November, the payroll day, £13,940 short. One deviation, left as it came out: in its plan for the first 24 hours payroll comes sixth, after tomorrow's hosting payment, where the key puts it first. It also notes that 28 November 2026 is a Saturday and asks to confirm the payroll day. The answer is the markdown from the chat's Copy button.
 - Both runs before a fix that says an account at another bank is available unless the files say otherwise, kept as they were:
   [Sonnet](runs/2026-11-25-file-claude-sonnet-code-before-fix.md),
   [Haiku](runs/2026-11-25-file-claude-haiku-nocode-before-fix.md)
@@ -125,10 +129,10 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books, with the bank's message and the list of restricted accounts from you |
 | What it does with your data | Reads. Prepares a plan and a draft letter for a person. Sends nothing, never moves money |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on a real bank's message. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps that read the payments due and the payment queue were changed on 1 December 2026, when Orla began to name the account a payment is set up on; the run is from before that and says the opposite, and the steps have not been run since |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the files. Not checked on a real bank's message. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps that read the payments due and the payment queue were changed on 1 December 2026, when Orla began to name the account a payment is set up on; the run is from before that and says the opposite, and the steps have not been run since |
 | Not legal advice | It separates available money from locked money and drafts questions for the bank. It does not say what your rights are, why the account was frozen or when it will be released |
-| Last checked | 25 November 2026 |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 
@@ -148,3 +152,25 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | The bank's message does not say whether a kind of payment is blocked, such as direct debits | The bank, in writing | The message and the payments of that kind. Ask: "Is this kind of payment blocked on the restricted accounts?" |
 | Somebody asks how long the review will last or when the account will be released | The bank, in writing | The bank's message and the contact log. Ask: "When will you next update us on the review?" |
 | A letter mentions closing the account, police, a court, sanctions, fraud or secrecy, or asks for documents or explanations (not checked: the sample has no such case) | A lawyer, before any reply | The letter, the accounts and balances, the contact log. The model drafts no reply. Ask: "What should we do before replying?" |
+
+## 11. Why was the account frozen?
+
+The bank may not tell you, and this recipe does not guess. Do not write to the bank with your own theory, and do not send explanations it has not asked for. Find out what is restricted and what the bank needs from you.
+
+Talk to a lawyer before you write if the bank's message, or any letter from a public body:
+
+- says the account is being closed, or that money will be held or returned to senders;
+- says the police, a court, a tax authority or another public body is involved;
+- mentions sanctions, fraud, money laundering or suspicious activity;
+- asks you to explain payments or send documents;
+- tells you not to disclose the review: then do not give the message to an AI tool either.
+
+If none of these apply, ask the bank in writing, through a channel that accepts replies, for:
+
+- a case reference;
+- what exactly is restricted: which accounts, money in, money out, cards, direct debits;
+- a written list of anything it needs from you;
+- a named contact and when it will next update you;
+- whether it will consider letting specific payments go out, and how to request that.
+
+Do not move money around the restriction. Talk to a lawyer before you open a new account or change where clients pay.

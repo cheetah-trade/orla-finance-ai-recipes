@@ -13,11 +13,12 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-12-07
-next_check: 2027-03-07
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [bills-due, debtors, investor-update]
 ---
@@ -78,17 +79,20 @@ labelled as its own. Unsigned deals are not in the books at all.
 
 ## 6. What comes out
 
-Runs on the sample file, unedited:
+Runs on the sample file. On 19 December 2026 some companies in the sample got new invented names.
+The runs were made on the earlier names; in their records only those names were replaced, and the
+rest is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md). One model error, left as it came out: it says nothing from the file falls after week 13, but payroll, rent, software, the contractor and the subscription payouts all repeat in March. The 13-week figures are not affected.
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Run with the hint cut from the prompt's first line, so that it reads "Today is: 2026-11-25"; with the prompt as copied the model put the day of the run, 2026-12-18, in place of that date, and the comparison with the key did not hold. Every control figure, both weekly tables and every trap of the key are there, with no deviation of substance. The copied text keeps leftovers of markup from its formulas and one chart. It says it calculated with Python; the text does not show whether code ran. The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
 Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with a line added (read and preview only, and the minimum balance to keep), and the answer is Claude's. The balance of an account that holds a real statement, and the totals, the runway and the exact run-out day that depend on it, are hidden in it, and punctuation was changed; nothing else was edited.
 
 The figures a correct run must reach on the sample are in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
+[`sample/answer-key.md`](sample/answer-key.md). All three file runs matched these control figures:
 
 - Week 13 closing cash in the base case: 18,850.00 USD (and 8,200.00 EUR), which is 11,150.00 under
   the 30,000.00 minimum. In the downside case: 13,450.00 USD.
@@ -126,9 +130,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on a file |
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Builds a forecast for a person to read. Never moves money and has no write step |
-| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode, the scenario step (a minimum balance, a client paying late, one row left out): it was added to the skill on 7 December 2026, after the live run on claude.ai, and no model has run it. The skill's text about the scenario's rows and weeks, about net burn, about the two answers on how long the cash lasts and about plans with the brief forecast was corrected on 8 December 2026 and has not been run since |
-| Last checked | 7 December 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (file); Claude Opus 5.5 on claude.ai (live, test space) |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the files. Live mode, the scenario step (a minimum balance, a client paying late, one row left out): it was added to the skill on 7 December 2026, after the live run on claude.ai, and no model has run it. The skill's text about the scenario's rows and weeks, about net burn, about the two answers on how long the cash lasts and about plans with the brief forecast was corrected on 8 December 2026 and has not been run since |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

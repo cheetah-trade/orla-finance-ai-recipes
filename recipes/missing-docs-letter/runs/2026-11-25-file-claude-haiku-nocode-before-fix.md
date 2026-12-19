@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the prompt after the compliance and editor review. Blind: the model saw only the prompt and the three sample files, not the answer key. Kept as the run before a prompt fix: every figure and trap matched the key, but the letter was not grouped by account and then by month. The prompt now shows the layout and says a full account number appears nowhere in the answer. The run after the fix is 2026-11-25-file-claude-haiku-nocode.md.
+Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the prompt after the compliance and editor review. Blind: the model saw only the prompt and the three sample files, not the answer key. Kept as the run before a prompt fix: every figure and trap matched the key, but the letter was not grouped by account and then by month. The prompt now shows the layout and says a full account number appears nowhere in the answer. The run after the fix is 2026-11-25-file-claude-haiku-nocode.md. On 19 December 2026 one company in the sample got a new invented name. This run was made on the earlier name; in this record only that name was replaced, and the rest is as it came out.
 
 # Missing documents: Larkspur Design Co. (LDC-01)
 
@@ -39,7 +39,7 @@ Working table (one row per transaction, and where I put it; amounts in the row's
 | T14 | LDC-01 | 2026-04-08 | EUR-0915 | Atelier Brandt GmbH | -650.00 | EUR | letter, new item |
 | T15 | LDC-01 | 2026-04-14 | CHK-4821 | Greywater Plumbing | -540.00 | USD | internal, rule 6 |
 | T16 | LDC-01 | 2026-04-15 | CARD-7730 | Pixelforge Cloud | -89.00 | USD | letter, series |
-| T17 | LDC-01 | 2026-04-30 | CARD-7730 | Parkside Garage | -18.00 | USD | letter, small items |
+| T17 | LDC-01 | 2026-04-30 | CARD-7730 | Parkwyde Garage | -18.00 | USD | letter, small items |
 | T18 | LDC-01 | 2026-05-12 | CHK-4821 | Riverbend Supplies | -980.00 | USD | letter, new item |
 | T19 | LDC-01 | 2026-05-15 | CARD-7730 | Pixelforge Cloud | -89.00 | USD | letter, series |
 | T20 | LDC-01 | 2026-06-02 | CARD-7730 | Metro Cab | -23.40 | USD | letter, small items |
@@ -84,7 +84,7 @@ I keep your books. For the period 1 Nov 2025 to 31 Oct 2026 we are missing the d
 - 7 Jul 2026, 128.00 USD, Quillmate Stationery: invoice or receipt
 - 20 Oct 2026, 735.00 USD, Sable & Rowe Catering: invoice or receipt
 - Pixelforge Cloud, 89.00 USD each month, 12 payments from 15 Nov 2025 to 15 Oct 2026, 1,068.00 USD in total: invoices, or one statement that covers all 12 payments
-- Small payments: 4 payments, 149.40 USD in total: 3 Feb 2026 Bistro Calloway 46.80 USD; 30 Apr 2026 Parkside Garage 18.00 USD; 2 Jun 2026 Metro Cab 23.40 USD; 25 Aug 2026 Bistro Calloway 61.20 USD. Receipts for these, if you have them.
+- Small payments: 4 payments, 149.40 USD in total: 3 Feb 2026 Bistro Calloway 46.80 USD; 30 Apr 2026 Parkwyde Garage 18.00 USD; 2 Jun 2026 Metro Cab 23.40 USD; 25 Aug 2026 Bistro Calloway 61.20 USD. Receipts for these, if you have them.
 
 **Still waiting (reminder of an earlier request)**
 

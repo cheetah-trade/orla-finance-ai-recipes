@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the final prompt (after the compliance and editor review and the layout fix after the first Haiku run). Blind: the model saw only the prompt and the three sample files, not the answer key.
+Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the final prompt (after the compliance and editor review and the layout fix after the first Haiku run). Blind: the model saw only the prompt and the three sample files, not the answer key. On 19 December 2026 one company in the sample got a new invented name. This run was made on the earlier name; in this record only that name was replaced, and the rest is as it came out.
 
 # Larkspur Design Co. (LDC-01): missing documents, draft letter and internal table
 
@@ -63,7 +63,7 @@ We are keeping your records complete for the period 1 November 2025 to 31 Octobe
     - 20 Oct 2026, 735.00 USD, Sable & Rowe Catering: invoice or receipt
 
   - Pixelforge Cloud, 89.00 USD, 12 payments from 15 Nov 2025 to 15 Oct 2026: invoices, or one statement that covers all 12 payments
-  - Small payments: 3 Feb 2026 Bistro Calloway 46.80 USD; 30 Apr 2026 Parkside Garage 18.00 USD; 2 Jun 2026 Metro Cab 23.40 USD; 25 Aug 2026 Bistro Calloway 61.20 USD. 4 payments, total 149.40 USD. Receipts if you have them.
+  - Small payments: 3 Feb 2026 Bistro Calloway 46.80 USD; 30 Apr 2026 Parkwyde Garage 18.00 USD; 2 Jun 2026 Metro Cab 23.40 USD; 25 Aug 2026 Bistro Calloway 61.20 USD. 4 payments, total 149.40 USD. Receipts if you have them.
 
 **EUR account ending 0915**
 

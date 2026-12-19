@@ -14,10 +14,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-26
     - Claude Haiku, without code execution, 2026-11-26
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26
-last_checked: 2026-11-26
-next_check: 2027-02-26
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [counterparty-precheck, bills-due, contract-review]
 ---
@@ -85,6 +86,7 @@ Runs on the sample, unedited:
 - [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md): it cannot compute IBAN
   check digits, so it marks every bill "Clarify before paying: IBAN not verified" where nothing
   else is wrong
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure and trap of the key is there. It stops two bills (Q-1043 and QIT-1043) and gives Q-1057 "Clarify before paying", with Stop only if it would be paid to the new account; the key allows that when both reasons are named, and they are. Other deviations, left as they came out: it put the day of the run, 2026-12-18, in place of the date on the prompt's first line; the figures of the key do not depend on the date, and it adds a remark that the due dates have passed; one sentence of its opening does not hold together; its written draft to Quayside asks about the change of bank details under a heading that says "by phone only". The answer was copied from the page, so its tables come out one value per line.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
@@ -112,9 +114,9 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on your bills and contract terms |
 | Works with Orla | Yes, on the supplier bills in your books, with Orla's warnings about new bank details and look-alike bills; the contract terms come from you |
 | What it does with your data | Reads. Prepares questions for a person. Pays nothing, changes no bank details, contacts nobody |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's step that reads the supplier's contract in Orla (amount, currency, term, renewal) and looks for a bill dated after a contract that was not renewed was added on 27 November 2026, after that run, and has not been run |
-| Last checked | 26 November 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models. ChatGPT on live books: the run in ChatGPT was on the files. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's step that reads the supplier's contract in Orla (amount, currency, term, renewal) and looks for a bill dated after a contract that was not renewed was added on 27 November 2026, after that run, and has not been run |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

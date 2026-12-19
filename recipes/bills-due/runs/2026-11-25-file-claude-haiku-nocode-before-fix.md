@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, no code execution, 2026-11-25.
+Run: file mode, Claude Haiku, no code execution, 2026-11-25. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 ## 1. Control block
 
@@ -32,8 +32,8 @@ Run: file mode, Claude Haiku, no code execution, 2026-11-25.
 | HP 2291 | Harlow Print | USD | 640.00 | 640.00 | 2026-11-27 | file | This week | probable duplicate of HP-2291 |
 | GL-5530 | Greenline Cleaning | USD | 380.00 | 380.00 | 2026-11-25 | worked out from terms (bill 15 Nov + net 10) | This week | late fee column empty: no data |
 | JS-0412 | Juniper Signs | USD | 275.00 | 275.00 | 2026-11-23 | worked out from terms (due on receipt, bill 23 Nov) | Overdue, 2 days late | late fee column empty: no data |
-| BILL-780 | Delta Courier | USD | 310.00 | 310.00 | 2026-11-24 | file | Overdue, 1 day late | file says: none stated |
-| AT-77120 | Apex Telecom | USD | 220.00 | 220.00 | 2026-11-29 | file | This week | file says: 25.00 USD fee if paid after the due date |
+| BILL-780 | Dolvy Courier | USD | 310.00 | 310.00 | 2026-11-24 | file | Overdue, 1 day late | file says: none stated |
+| AT-77120 | Apvy Telecom | USD | 220.00 | 220.00 | 2026-11-29 | file | This week | file says: 25.00 USD fee if paid after the due date |
 | QD-0093 | Quartz Design | USD | 2,000.00 | 1,500.00 | 2026-11-30 | file | This week | partial: 500.00 paid 12 Nov; late fee column empty: no data |
 | SL-3318 | Sable Legal Services | USD | 2,400.00 | 2,400.00 | 2026-12-05 | worked out from terms (bill 5 Nov + net 30) | Later | late fee column empty: no data |
 | OP-6612 | Orchard Packaging | USD | 5,000.00 | 5,000.00 | 2026-12-10 | file | Later | file says: 2% off if paid by 2026-11-30 |
@@ -78,10 +78,10 @@ EUR, cash above minimum at start: 3,000.00.
 | Bill | Vendor | Amount | Due date | What waiting costs, per the file |
 |---|---|---|---|---|
 | JS-0412 | Juniper Signs | 275.00 USD | 2026-11-23 (worked out from terms), already 2 days late | no data (late fee column empty) |
-| BILL-780 | Delta Courier | 310.00 USD | 2026-11-24, already 1 day late | none stated |
+| BILL-780 | Dolvy Courier | 310.00 USD | 2026-11-24, already 1 day late | none stated |
 | HP-2291 | Harlow Print | 640.00 USD | 2026-11-27 | no data (counted once, see section 6) |
 | GL-5530 | Greenline Cleaning | 380.00 USD | 2026-11-25 (worked out from terms) | no data |
-| AT-77120 | Apex Telecom | 220.00 USD | 2026-11-29 | 25.00 USD fee if paid after the due date (as written in the file) |
+| AT-77120 | Apvy Telecom | 220.00 USD | 2026-11-29 | 25.00 USD fee if paid after the due date (as written in the file) |
 | QD-0093 | Quartz Design | 1,500.00 USD still owed | 2026-11-30 | no data |
 
 - Total of the can-wait USD rows: 3,325.00. Two of them (JS-0412 and BILL-780) are already overdue. The plan does not cover them, so they need your decision on what to pay.

@@ -1,5 +1,5 @@
 ref,name_on_invoice,legal_name_on_contract,role,country,registration_number,vat_number,iban_on_invoice,iban_on_file,email_domain,website,signatory,first_payment,currency,notes
-C1,Acme Tradings Ltd,Acme Trading Limited,supplier,GB,08123456,,GB29NWBK60161331926819,,acmetrading.example,acmetrading.example,Rhys Morgan,3800.00,GBP,new packaging supplier
+C1,Akzy Tradings Ltd,Akzy Trading Limited,supplier,GB,08123456,,GB29NWBK60161331926819,,akzytrading.example,akzytrading.example,Rhys Morgan,3800.00,GBP,new packaging supplier
 C2,Halden Logistics Oy,Halden Logistics Oy,supplier,FI,3141592-6,FI31415926,FI2112345600000785,,halden-logistics.example,halden-logistics.example,Aino Virtanen,6250.00,EUR,freight forwarder for the Nordic route
 C3,Brightline Components GmbH,Brightline Components GmbH,supplier,DE,HRB 123456,DE123456789,LT121000011101001000,DE89370400440532013000,brightline-components.example,brightlinecomponents.example,Jonas Weber,14200.00,EUR,existing supplier since 2022; invoice BC-7781 came with the email about new bank details
 C4,Northwind Data Services Ltd,Northwind Data Services Ltd,supplier,GB,09876543,,GB82WEST12345698765432,,northwind-data.example,northwind-data.example,Claire Dunn,2150.00,GBP,data hosting; contract signed 12 October 2026

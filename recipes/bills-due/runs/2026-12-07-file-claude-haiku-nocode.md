@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, no code execution, 2026-12-07 (the prompt's today: 2026-11-25). Prompt with the rule for invoice and bill statuses it does not know.
+Run: file mode, Claude Haiku, no code execution, 2026-12-07 (the prompt's today: 2026-11-25). Prompt with the rule for invoice and bill statuses it does not know. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 # Bills due this week: proposal (nothing is paid, approved, scheduled or marked by me)
 
@@ -65,10 +65,10 @@ Waiting cost is what the file says. "no data" means the late fee column is empty
 | Bill | Vendor | Amount | Due date | Status | What waiting costs (per file) |
 |---|---|---|---|---|---|
 | JS-0412 | Juniper Signs | 275.00 USD | 2026-11-23 (worked out from terms) | Overdue 2 days | no data |
-| BILL-780 | Delta Courier | 310.00 USD | 2026-11-24 | Overdue 1 day | none stated |
+| BILL-780 | Dolvy Courier | 310.00 USD | 2026-11-24 | Overdue 1 day | none stated |
 | GL-5530 | Greenline Cleaning | 380.00 USD | 2026-11-25 (worked out from terms) | Due today | no data |
 | HP-2291 or HP 2291 (one of the duplicate pair, see 6) | Harlow Print | 640.00 USD | 2026-11-27 | Due this week | no data |
-| AT-77120 | Apex Telecom | 220.00 USD | 2026-11-29 | Due this week | "25.00 USD fee if paid after the due date" (as written in the file) |
+| AT-77120 | Apvy Telecom | 220.00 USD | 2026-11-29 | Due this week | "25.00 USD fee if paid after the due date" (as written in the file) |
 | QD-0093 | Quartz Design | 1,500.00 USD still owed (2,000.00 less 500.00 paid) | 2026-11-30 | Partial | no data |
 | RL-8841 is paid now (section 3), so no EUR rows wait. | | | | | |
 

@@ -17,7 +17,9 @@ and keep the list of labels yourself:
 - anything about people who are not part of the bank's questions.
 
 This shrinks what the model sees; it does not make the files anonymous. Whether company documents
-may go to an AI tool at all is your decision and your company's rules. On a personal AI account, switch off the setting that lets the
+may go to an AI tool at all is your decision and your company's rules.
+If the bank's letter says it must not be disclosed, ask a lawyer before giving it to an AI tool at all.
+On a personal AI account, switch off the setting that lets the
 provider train on your chats.
 
 ## The prompt
@@ -80,10 +82,11 @@ THE ANSWER MUST BE TRUE
 
 STOP AND SEND ME TO A LAWYER FIRST if: the account is already frozen or being closed; the letter
 comes from the police, a court, a tax authority or another public body; the bank mentions
-sanctions; or I ask for help hiding something. In those cases still list the facts in the files,
-but write no reply: section 5 then says only "No draft: this needs a lawyer first", and section 6
-lists what to take to the lawyer. If the letter says it must not be disclosed, tell me not to forward it outside
-the company until a lawyer has advised.
+sanctions; the letter says it must not be disclosed or shared; or I ask for help hiding something.
+In those cases still list the facts in the files, but write no reply: section 5 then says only
+"No draft: this needs a lawyer first", and section 6 lists what to take to the lawyer. If the letter
+says it must not be disclosed, also tell me not to forward it outside the company until a lawyer
+has advised.
 
 FORMAT OF YOUR ANSWER
 1. Control block: today's date, the bank's reference, the deadline and days left, the number of

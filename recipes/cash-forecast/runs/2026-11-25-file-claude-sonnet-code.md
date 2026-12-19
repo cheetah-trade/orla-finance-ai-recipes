@@ -1,4 +1,4 @@
-Run: file mode, Claude Sonnet, with code execution, 2026-11-25.
+Run: file mode, Claude Sonnet, with code execution, 2026-11-25. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 Columns: the file has `usual_days_after_due` where you wrote "usual days after due"; I used it for that. All other columns match. All figures are estimates for you to review.
 
@@ -7,7 +7,7 @@ Columns: the file has `usual_days_after_due` where you wrote "usual days after d
 - Rows in the file: opening 4, setting 2, invoice 7, bill 5, recurring 5, one_off 3, pipeline 2 (28 rows).
 - Invoices used: 5 (INV-3001, INV-3004, INV-3006, INV-3010, INV-3008). Left out: 2.
   - INV-3002 Pinecrest Labs, EUR 7,200.00: expected date 2026-10-30 (due 2026-09-30 plus 30), before today; 26 days past its usual pattern (56 days past due). Left out of both cases.
-  - INV-3012 Quill Media, USD 3,000.00: draft.
+  - INV-3012 Quylm Media, USD 3,000.00: draft.
 - Recurring occurrences counted (first date to 2027-02-23): Payroll biweekly 7; Office rent monthly 3; Software subscriptions monthly 3; EU contractor monthly 3; Subscription revenue payouts monthly 3.
 - Opening cash as of 2026-11-25: USD 110,000.00 (Operating 52,000 + Payroll 18,000 + Savings 40,000); EUR 11,000.00. At the rate you gave on 2026-11-25 (1.08 USD per EUR): combined USD 121,880.00.
 - Check (opening plus every weekly net equals the week 13 closing balance):
@@ -128,7 +128,7 @@ One-offs on their own line (not in net burn, gross burn or runway): quarterly ta
 ## 6. What the table rests on
 
 - Opening cash, 4 accounts: known. Includes Savings (40,000) and Payroll (18,000) as available cash; see questions.
-- Invoices, known: INV-3001 (5,400, expected 11-30), INV-3004 (6,000, 12-05), INV-3006 (12,500, 01-22), INV-3008 (EUR 5,000, 12-26). Assumed: INV-3010 Meadow Foods (4,000, no days given, used the due date 12-22).
+- Invoices, known: INV-3001 (5,400, expected 11-30), INV-3004 (6,000, 12-05), INV-3006 (12,500, 01-22), INV-3008 (EUR 5,000, 12-26). Assumed: INV-3010 Meadel Foods (4,000, no days given, used the due date 12-22).
 - Bills, 5 lines: known, paid on due date.
 - Recurring costs (payroll, rent, software, EU contractor): known. Subscription revenue payouts (9,000 a month): assumed (average of the last three months).
 - One-offs: tax and insurance known; equipment purchase assumed.
@@ -136,9 +136,9 @@ One-offs on their own line (not in net burn, gross burn or runway): quarterly ta
 
 ## 7. Not in the numbers
 
-- Unsigned pipeline: Harbor Analytics contract USD 40,000 (2027-01-15); Seed extension USD 100,000 (2027-02-01). Possible upside only.
+- Unsigned pipeline: Harvyk Analytics contract USD 40,000 (2027-01-15); Seed extension USD 100,000 (2027-02-01). Possible upside only.
 - Invoices left out: INV-3002 Pinecrest Labs EUR 7,200 (26 days past its expected date; 56 days past due).
-- Drafts: INV-3012 Quill Media USD 3,000.
+- Drafts: INV-3012 Quylm Media USD 3,000.
 - After week 13: nothing from the file falls after 2027-02-23.
 - Invoices you have not issued yet are not in the file, so money in is likely understated and burn overstated if you have sales coming.
 
@@ -149,10 +149,10 @@ One-offs on their own line (not in net burn, gross burn or runway): quarterly ta
 ## 9. Questions for me and what I could not work out
 
 - INV-3002 Pinecrest Labs (EUR 7,200): still expected, written off, or being chased? It is out of both cases until you tell me.
-- INV-3010 Meadow Foods has no payment history: do you want a number of days after due for it?
+- INV-3010 Meadel Foods has no payment history: do you want a number of days after due for it?
 - Is Savings (40,000) available for operating cash, and does the USD 30,000 minimum apply to all three USD accounts together? Payroll (18,000) is also counted in opening cash and as an account paying payroll.
 - The equipment purchase is not ordered yet: keep it in the table or take it out?
 - Subscription revenue payouts are an average of the last three months: do you have a more specific schedule?
 - Is the 20 percent drop in the downside meant for the subscription payouts only (the only incoming recurring row)? That is how I applied it.
-- Does an invoice due 2026-12-30 (Quill Media) get issued soon? It is a draft and out of the numbers.
+- Does an invoice due 2026-12-30 (Quylm Media) get issued soon? It is a draft and out of the numbers.
 - Taxes: I draw no tax conclusions; the quarterly tax payment is taken as in the file.
