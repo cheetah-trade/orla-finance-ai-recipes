@@ -1,4 +1,4 @@
-Run: file mode, Claude Sonnet, with code execution, 2026-11-25, on the final prompt (after the compliance and editor review and the layout fix after the first Haiku run). Blind: the model saw only the prompt and the three sample files, not the answer key.
+Run: file mode, Claude Sonnet, with code execution, 2026-11-25, on the final prompt (after the compliance and editor review and the layout fix after the first Haiku run). Blind: the model saw only the prompt and the three sample files, not the answer key. On 19 December 2026 one company in the sample got a new invented name. This run was made on the earlier name; in this record only that name was replaced, and the rest is as it came out.
 
 ## 1. Control block
 
@@ -71,7 +71,7 @@ October 2026
 
 Series and small items for this card:
 - Pixelforge Cloud, 89.00 USD, 12 payments, first 2025-11-15, last 2026-10-15: the invoices, or one statement that covers all 12 payments.
-- Small payments: 2026-02-03 Bistro Calloway 46.80 USD; 2026-04-30 Parkside Garage 18.00 USD; 2026-06-02 Metro Cab 23.40 USD; 2026-08-25 Bistro Calloway 61.20 USD. That is 4 payments, 149.40 USD in total. Please send receipts if you have them.
+- Small payments: 2026-02-03 Bistro Calloway 46.80 USD; 2026-04-30 Parkwyde Garage 18.00 USD; 2026-06-02 Metro Cab 23.40 USD; 2026-08-25 Bistro Calloway 61.20 USD. That is 4 payments, 149.40 USD in total. Please send receipts if you have them.
 
 **EUR account ending 0915**
 

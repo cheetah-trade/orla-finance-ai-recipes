@@ -6,7 +6,8 @@ description: "The Monday finance check in ten minutes: what needs attention this
 # The Monday finance check
 
 A ten-minute weekly look at the books. It reads, counts and lists. It pays, approves, categorises,
-sends and closes nothing, and no write tool is part of this recipe.
+sends and closes nothing, and no write tool is part of this recipe. A change the person asks for after
+the check is outside the recipe: it goes through Orla's preview and their yes, one object at a time.
 
 ## Pick the mode
 
@@ -32,6 +33,12 @@ the last day). Per space and per kind of change (rows waiting for the person, in
 pay or overdue, payments the bank refused, money in and out) it gives a count, with the tool that reads
 those rows in `read_with`; `changed: false` means nothing moved. Say first, in a line or two, what
 changed since the last check, and keep the new `cursor` for the next one. Then the steps below.
+
+If the person asked only for the morning brief (what to approve today, what changed since yesterday),
+or this runs as a daily scheduled task, do `orla_get_changes` and step 1 only, answer in at most twelve
+lines under "To approve today", "Changed since yesterday", "Late or stuck" and "What I could not see",
+and stop. A scheduled task may call tools with nobody watching: call nothing that previews or applies a
+change. If the person then asks for a change, show Orla's preview first and wait for their yes.
 
 1. `orla_needs_attention`: one call, only `space_id`. Read `needs_you` first and say it first: the
    count of things waiting for the person, answered in Orla and never here. Then `late_or_stuck`

@@ -17,14 +17,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "bank-request-reply",
@@ -118,15 +119,16 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Sonnet, with code execution, 2026-12-17",
+          "Claude Haiku, without code execution, 2026-12-17",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "bank-request-reply",
@@ -148,7 +150,9 @@
         "answer_key": "recipes/bank-eyes-check/sample/answer-key.md",
         "runs": [
           "recipes/bank-eyes-check/runs/2026-11-25-file-claude-haiku-nocode.md",
-          "recipes/bank-eyes-check/runs/2026-11-25-file-claude-sonnet-code.md"
+          "recipes/bank-eyes-check/runs/2026-11-25-file-claude-sonnet-code.md",
+          "recipes/bank-eyes-check/runs/2026-12-17-file-claude-haiku-nocode.md",
+          "recipes/bank-eyes-check/runs/2026-12-17-file-claude-sonnet-code.md"
         ]
       }
     },
@@ -169,14 +173,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "bank-eyes-check",
@@ -190,9 +195,9 @@
         "skill": "recipes/bank-request-reply/SKILL.md",
         "sample": [
           "recipes/bank-request-reply/sample/bank-request.txt",
-          "recipes/bank-request-reply/sample/documents/approval-email-brightwater.txt",
+          "recipes/bank-request-reply/sample/documents/approval-email-brackenwyre.txt",
           "recipes/bank-request-reply/sample/documents/company-register-extract.txt",
-          "recipes/bank-request-reply/sample/documents/contract-brightwater.txt",
+          "recipes/bank-request-reply/sample/documents/contract-brackenwyre.txt",
           "recipes/bank-request-reply/sample/documents/contract-vantor.txt",
           "recipes/bank-request-reply/sample/documents/invoice-FS-2026-104.txt",
           "recipes/bank-request-reply/sample/documents/invoice-FS-2026-118.txt",
@@ -226,14 +231,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-26",
-          "Claude Haiku, without code execution, 2026-11-26"
+          "Claude Haiku, without code execution, 2026-11-26",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26"
         ]
       },
-      "last_checked": "2026-11-26",
-      "next_check": "2027-02-26",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "counterparty-precheck",
@@ -273,15 +279,16 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-12-07",
-          "Claude Haiku, without code execution, 2026-12-07"
+          "Claude Haiku, without code execution, 2026-12-07",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "monday-checks",
@@ -322,15 +329,16 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "bills-due",
@@ -369,14 +377,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-26",
-          "Claude Haiku, without code execution, 2026-11-26"
+          "Claude Haiku, without code execution, 2026-11-26",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26"
         ]
       },
-      "last_checked": "2026-11-26",
-      "next_check": "2027-02-26",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "bill-vs-contract",
@@ -420,14 +429,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "account-opening-pack",
@@ -468,14 +478,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-12-09",
-          "Claude Haiku, without code execution, 2026-12-09"
+          "Claude Haiku, without code execution, 2026-12-09",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26"
         ]
       },
-      "last_checked": "2026-12-09",
-      "next_check": "2027-03-09",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "contract-review",
@@ -515,16 +526,17 @@
       },
       "checked_on": {
         "file": [
-          "Claude Sonnet, with code execution, 2026-12-07",
-          "Claude Haiku, without code execution, 2026-12-07"
+          "Claude Sonnet, with code execution, 2026-12-14",
+          "Claude Haiku, without code execution, 2026-12-14",
+          "ChatGPT, default model GPT-6.2, temporary chat, 2026-12-14"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-14",
+      "next_check": "2027-03-14",
       "video": "none yet",
       "related": [
         "bills-due",
@@ -545,8 +557,58 @@
           "recipes/debtors/runs/2026-11-25-file-claude-sonnet-code-before-fix.md",
           "recipes/debtors/runs/2026-11-27-file-claude-haiku-nocode-before-fix.md",
           "recipes/debtors/runs/2026-11-27-file-claude-sonnet-code-before-fix.md",
-          "recipes/debtors/runs/2026-12-07-file-claude-haiku-nocode.md",
-          "recipes/debtors/runs/2026-12-07-file-claude-sonnet-code.md"
+          "recipes/debtors/runs/2026-12-07-file-claude-haiku-nocode-before-fix.md",
+          "recipes/debtors/runs/2026-12-07-file-claude-sonnet-code-before-fix.md",
+          "recipes/debtors/runs/2026-12-14-file-claude-haiku-nocode.md",
+          "recipes/debtors/runs/2026-12-14-file-claude-sonnet-code.md"
+        ]
+      }
+    },
+    {
+      "id": "duplicate-bills",
+      "title": "Find bills paid twice and suppliers entered twice",
+      "shelf": "business",
+      "time_to_run": "15 minutes",
+      "modes": {
+        "file": "prompt.md",
+        "live": "SKILL.md"
+      },
+      "data_access": {
+        "file": "reads the bills, payments and supplier files you attach, writes nothing",
+        "live": "reads bills, bank rows and supplier cards from your Orla books; never deletes, merges, cancels or writes to anyone, and has no write step at all"
+      },
+      "checked_on": {
+        "file": [
+          "Claude Sonnet, with code execution, 2026-12-13",
+          "Claude Haiku, without code execution, 2026-12-13",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
+        ],
+        "live": [
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-12-13"
+        ]
+      },
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
+      "video": "none yet",
+      "related": [
+        "bills-due",
+        "bill-vs-contract",
+        "counterparty-precheck"
+      ],
+      "skill": "orla-recipe-duplicate-bills",
+      "files": {
+        "card": "recipes/duplicate-bills/recipe.md",
+        "prompt": "recipes/duplicate-bills/prompt.md",
+        "skill": "recipes/duplicate-bills/SKILL.md",
+        "sample": [
+          "recipes/duplicate-bills/sample/bills-2026-q3.csv",
+          "recipes/duplicate-bills/sample/payments-2026-q3.csv",
+          "recipes/duplicate-bills/sample/vendors.csv"
+        ],
+        "answer_key": "recipes/duplicate-bills/sample/answer-key.md",
+        "runs": [
+          "recipes/duplicate-bills/runs/2026-12-13-file-claude-haiku-nocode.md",
+          "recipes/duplicate-bills/runs/2026-12-13-file-claude-sonnet-code.md"
         ]
       }
     },
@@ -566,12 +628,13 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": []
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "missing-docs-letter",
@@ -611,14 +674,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "bank-request-reply",
@@ -662,15 +726,16 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "cash-forecast",
@@ -709,14 +774,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "take-over-month",
@@ -757,15 +823,18 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-12-07",
-          "Claude Haiku, without code execution, 2026-12-07"
+          "Claude Haiku, without code execution, 2026-12-07",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
-          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
+          "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07",
+          "ChatGPT with the Orla plugin, the morning form as a scheduled task run with \"Run now\" on a test space, 2026-12-11",
+          "Claude on claude.ai with the Orla connection, the morning form as a scheduled task run with \"Run now\" on a test space, 2026-12-11"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "debtors",
@@ -807,15 +876,16 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-12-07",
-          "Claude Haiku, without code execution, 2026-12-07"
+          "Claude Haiku, without code execution, 2026-12-07",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "sort-uncategorized",
@@ -859,14 +929,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-12-08",
-          "Claude Haiku, without code execution, 2026-12-08"
+          "Claude Haiku, without code execution, 2026-12-08",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-12-08"
         ]
       },
-      "last_checked": "2026-12-08",
-      "next_check": "2027-03-08",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "statement-import",
@@ -892,6 +963,54 @@
       }
     },
     {
+      "id": "prepaid-schedule",
+      "title": "Build the prepaid expenses schedule and tie it to the balance sheet",
+      "shelf": "business",
+      "time_to_run": "25 minutes",
+      "modes": {
+        "file": "prompt.md",
+        "live": "SKILL.md"
+      },
+      "data_access": {
+        "file": "reads the list of prepaid items, the detail of the Prepaid expenses account and the last schedule you attach, writes nothing",
+        "live": "reads bills, bank rows and the book's balances from your Orla books; never posts, changes or sends anything, and has no write step at all"
+      },
+      "checked_on": {
+        "file": [
+          "Claude Sonnet, with code execution, 2026-12-14",
+          "Claude Haiku, without code execution, 2026-12-14",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
+        ],
+        "live": [
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-12-14"
+        ]
+      },
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
+      "video": "none yet",
+      "related": [
+        "month-close",
+        "bills-due",
+        "bill-vs-contract"
+      ],
+      "skill": "orla-recipe-prepaid-schedule",
+      "files": {
+        "card": "recipes/prepaid-schedule/recipe.md",
+        "prompt": "recipes/prepaid-schedule/prompt.md",
+        "skill": "recipes/prepaid-schedule/SKILL.md",
+        "sample": [
+          "recipes/prepaid-schedule/sample/prepaid-items-2026.csv",
+          "recipes/prepaid-schedule/sample/prior-schedule-2026-06.csv",
+          "recipes/prepaid-schedule/sample/trial-balance-prepaid-2026-q3.csv"
+        ],
+        "answer_key": "recipes/prepaid-schedule/sample/answer-key.md",
+        "runs": [
+          "recipes/prepaid-schedule/runs/2026-12-14-file-claude-haiku-nocode.md",
+          "recipes/prepaid-schedule/runs/2026-12-14-file-claude-sonnet-code.md"
+        ]
+      }
+    },
+    {
       "id": "sort-uncategorized",
       "title": "Sort the transactions that have no category",
       "shelf": "business",
@@ -907,15 +1026,16 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "month-close",
@@ -955,12 +1075,13 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-26",
-          "Claude Haiku, without code execution, 2026-11-26"
+          "Claude Haiku, without code execution, 2026-11-26",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": []
       },
-      "last_checked": "2026-11-26",
-      "next_check": "2027-02-26",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "approval-matrix",
@@ -1045,15 +1166,16 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25",
           "Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space up to the upload step, 2026-12-07"
         ]
       },
-      "last_checked": "2026-12-07",
-      "next_check": "2027-03-07",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "month-close",
@@ -1077,6 +1199,53 @@
       }
     },
     {
+      "id": "supplier-statement",
+      "title": "Reconcile a supplier statement with your books",
+      "shelf": "business",
+      "time_to_run": "15 minutes",
+      "modes": {
+        "file": "prompt.md",
+        "live": "SKILL.md"
+      },
+      "data_access": {
+        "file": "reads the supplier's statement and your own list of that supplier's bills, credit notes and payments, changes nothing, and drafts a letter for you to send yourself",
+        "live": "reads the supplier's bills and the payments to it from your Orla books and the statement you attach; never books, voids, pays or changes a row, and sends nothing"
+      },
+      "checked_on": {
+        "file": [
+          "Claude Sonnet, with code execution, 2026-12-13",
+          "Claude Haiku, without code execution, 2026-12-13",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
+        ],
+        "live": [
+          "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-12-13"
+        ]
+      },
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
+      "video": "none yet",
+      "related": [
+        "bill-vs-contract",
+        "bills-due",
+        "month-close"
+      ],
+      "skill": "orla-recipe-supplier-statement",
+      "files": {
+        "card": "recipes/supplier-statement/recipe.md",
+        "prompt": "recipes/supplier-statement/prompt.md",
+        "skill": "recipes/supplier-statement/SKILL.md",
+        "sample": [
+          "recipes/supplier-statement/sample/our-ledger-2026-11.csv",
+          "recipes/supplier-statement/sample/supplier-statement-2026-11.csv"
+        ],
+        "answer_key": "recipes/supplier-statement/sample/answer-key.md",
+        "runs": [
+          "recipes/supplier-statement/runs/2026-12-13-file-claude-haiku-nocode.md",
+          "recipes/supplier-statement/runs/2026-12-13-file-claude-sonnet-code.md"
+        ]
+      }
+    },
+    {
       "id": "take-over-month",
       "title": "\"Take over a client's month: what is missing and what does not add up\"",
       "shelf": "accountant",
@@ -1092,14 +1261,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-12-08",
-          "Claude Haiku, without code execution, 2026-12-08"
+          "Claude Haiku, without code execution, 2026-12-08",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-12-08",
-      "next_check": "2027-03-08",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "statement-exceptions",
@@ -1143,14 +1313,15 @@
       "checked_on": {
         "file": [
           "Claude Sonnet, with code execution, 2026-11-25",
-          "Claude Haiku, without code execution, 2026-11-25"
+          "Claude Haiku, without code execution, 2026-11-25",
+          "ChatGPT, default model \"Latest\" in Instant mode, temporary chat, 2026-12-18"
         ],
         "live": [
           "Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25"
         ]
       },
-      "last_checked": "2026-11-25",
-      "next_check": "2027-02-25",
+      "last_checked": "2026-12-18",
+      "next_check": "2027-03-18",
       "video": "none yet",
       "related": [
         "take-over-month",

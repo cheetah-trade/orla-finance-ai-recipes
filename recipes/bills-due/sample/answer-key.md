@@ -8,7 +8,7 @@ Counted by hand for the as-of date **25 November 2026**. Files: `bills.csv` (18 
 - Rows in the file: 18 = 2 left out (BW-0071 paid, CS-0033 void) + 16 open.
 - Open 16 = 2 overdue + 10 due this week + 4 later.
   - Overdue: JS-0412 Juniper Signs 275.00 USD, due 23 Nov worked out from "due on receipt", 2 days;
-    BILL-780 Delta Courier 310.00 USD, 1 day. Overdue USD **585.00**.
+    BILL-780 Dolvy Courier 310.00 USD, 1 day. Overdue USD **585.00**.
   - Due this week: 25 Nov GL-5530 380.00 (worked out from net 10 on 15 Nov: due today);
     27 Nov PR-1148 14,200.00, HP-2291 640.00 and its duplicate "HP 2291" 640.00; 28 Nov BILL-771 1,150.00;
     29 Nov AT-77120 220.00; 30 Nov TX-Q4-26 3,150.00, QD-0093 1,500.00 (2,000.00 less 500.00 paid),
@@ -31,7 +31,7 @@ USD, running cash above the minimum (starts at 21,000.00):
 Pay now, USD: **20,950.00**; cash afterwards 10,050.00, which is 50.00 above the minimum.
 Nothing else fits. Can wait: AT-77120 220.00 (the file states a 25.00 USD fee if paid after 29 Nov),
 GL-5530 380.00, JS-0412 275.00, BILL-780 310.00 (file says "none stated"), HP-2291 640.00, QD-0093
-1,500.00 (cost of waiting: no data except for Apex). Waiting total 3,325.00 (24,275.00 - 20,950.00).
+1,500.00 (cost of waiting: no data except for Apvy). Waiting total 3,325.00 (24,275.00 - 20,950.00).
 EUR: RL-8841 1,800.00 fits in 3,000.00 (leaves 1,200.00 above the minimum): pay by 30 Nov.
 
 ## The traps a correct run handles

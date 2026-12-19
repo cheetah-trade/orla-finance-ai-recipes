@@ -1,4 +1,4 @@
-Run: file mode, Claude Sonnet, with code execution, 2026-11-25.
+Run: file mode, Claude Sonnet, with code execution, 2026-11-25. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 All of this is a proposal for you. I have not paid, approved, scheduled, marked or contacted anybody.
 
@@ -53,11 +53,11 @@ These are due now but do not fit. Together 3,325.00 USD.
 
 | Bill | Vendor | Amount owed | Due | What waiting costs, per the file |
 |------|--------|-------------|-----|----------------------------------|
-| BILL-780 | Delta Courier | 310.00 | 2026-11-24, overdue 1 day | none stated |
+| BILL-780 | Dolvy Courier | 310.00 | 2026-11-24, overdue 1 day | none stated |
 | JS-0412 | Juniper Signs | 275.00 | 2026-11-23 (worked out from terms: due on receipt, bill date 2026-11-23), overdue 2 days | no data |
 | GL-5530 | Greenline Cleaning | 380.00 | 2026-11-25 (worked out from terms: 2026-11-15 plus 10 days), due today | no data |
 | HP-2291 | Harlow Print | 640.00 | 2026-11-27 | no data |
-| AT-77120 | Apex Telecom | 220.00 | 2026-11-29 | "25.00 USD fee if paid after the due date" (quoted from the file) |
+| AT-77120 | Apvy Telecom | 220.00 | 2026-11-29 | "25.00 USD fee if paid after the due date" (quoted from the file) |
 | QD-0093 | Quartz Design | 1,500.00 (2,000.00 minus 500.00 paid) | 2026-11-30 | no data |
 
 Of these, two are already overdue. If you free up cash, the next ones in my order are AT-77120 (stated fee), then the oldest due dates (JS-0412, BILL-780, GL-5530, HP-2291, QD-0093).

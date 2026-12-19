@@ -1,4 +1,4 @@
-Run: file mode, Claude Sonnet, with code execution, 2026-12-07 (the prompt's today: 2026-11-25). Prompt with the rule for invoice and bill statuses it does not know.
+Run: file mode, Claude Sonnet, with code execution, 2026-12-07 (the prompt's today: 2026-11-25). Prompt with the rule for invoice and bill statuses it does not know. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 Everything below is a proposal for you. Nothing is paid, approved, scheduled, marked or sent.
 
@@ -63,10 +63,10 @@ Total 3,325.00 USD.
 | Bill | Vendor | Owed | Due | What waiting costs according to the file |
 |---|---|---|---|---|
 | JS-0412 | Juniper Signs | 275.00 | 2026-11-23 (worked out from terms: due on receipt = bill date 2026-11-23), 2 days late | no data |
-| BILL-780 | Delta Courier | 310.00 | 2026-11-24, 1 day late | none stated |
+| BILL-780 | Dolvy Courier | 310.00 | 2026-11-24, 1 day late | none stated |
 | HP-2291 | Harlow Print | 640.00 | 2026-11-27 (due date column; see duplicate note) | no data |
 | GL-5530 | Greenline Cleaning | 380.00 | 2026-11-25 (worked out from terms: 2026-11-15 + 10 days), due today | no data |
-| AT-77120 | Apex Telecom | 220.00 | 2026-11-29 | "25.00 USD fee if paid after the due date" (as written in the file) |
+| AT-77120 | Apvy Telecom | 220.00 | 2026-11-29 | "25.00 USD fee if paid after the due date" (as written in the file) |
 | QD-0093 | Quartz Design | 1,500.00 (2,000.00 minus 500.00 paid) | 2026-11-30 | no data |
 
 Overdue bills (JS-0412, BILL-780) are not in the pay-now list because the cash above the minimum goes to payroll, tax and the critical rent first under your order. That is for you to confirm.

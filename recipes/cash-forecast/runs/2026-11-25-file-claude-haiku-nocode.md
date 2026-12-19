@@ -1,10 +1,10 @@
-Run: file mode, Claude Haiku, no code execution, 2026-11-25.
+Run: file mode, Claude Haiku, no code execution, 2026-11-25. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names were replaced, and the rest is as it came out.
 
 ## 1. Control block
 
 - Rows in the file by kind: opening 4, setting 2, invoice 7, bill 5, recurring 5, one_off 3, pipeline 2. Total 28 rows.
-- Invoices used in the base case (5): INV-3001 Cobalt USD 5,400 (expected Nov 30); INV-3004 Northgate USD 6,000 (Dec 5); INV-3006 Alder & Finch USD 12,500 (Jan 22, 2027); INV-3010 Meadow Foods USD 4,000 (Dec 22, assumed: no usual days, so due date used); INV-3008 Kestrel EU GmbH EUR 5,000 (Dec 26).
-- Invoices left out (2): INV-3002 Pinecrest Labs EUR 7,200, expected date Oct 30, 2026 (due Sep 30 + 30 days), which is 26 days before today; the file says 56 days past the due date. Left out, see question 1. INV-3012 Quill Media USD 3,000, draft (left out by rule).
+- Invoices used in the base case (5): INV-3001 Cobalt USD 5,400 (expected Nov 30); INV-3004 Northgyle USD 6,000 (Dec 5); INV-3006 Aldry & Finch USD 12,500 (Jan 22, 2027); INV-3010 Meadel Foods USD 4,000 (Dec 22, assumed: no usual days, so due date used); INV-3008 Kestrel EU GmbH EUR 5,000 (Dec 26).
+- Invoices left out (2): INV-3002 Pinecrest Labs EUR 7,200, expected date Oct 30, 2026 (due Sep 30 + 30 days), which is 26 days before today; the file says 56 days past the due date. Left out, see question 1. INV-3012 Quylm Media USD 3,000, draft (left out by rule).
 - Bills counted (5): BILL-771 Meridian USD 1,150 (Nov 28); RL-8841 Rhein EUR 1,800 (Nov 30); SL-3318 Sable USD 2,400 (Dec 5); OP-6612 Orchard USD 5,000 (Dec 10); CP-0914 Cedar USD 3,300 (Dec 30).
 - Recurring occurrences counted through Feb 23, 2027 (week 13):
   - Payroll USD -14,200, biweekly from Nov 27: 7 (Nov 27, Dec 11, Dec 25, Jan 8, Jan 22, Feb 5, Feb 19).
@@ -46,14 +46,14 @@ The "of which one-offs" column is part of money out. Money in and out are not mo
 
 Week detail for the working (USD):
 - W1: in Cobalt 5,400; out Meridian 1,150, Payroll 14,200, Rent 3,600.
-- W2: in Northgate 6,000, Subscription payouts 9,000; out Sable 2,400, Software 1,300.
+- W2: in Northgyle 6,000, Subscription payouts 9,000; out Sable 2,400, Software 1,300.
 - W3: out Orchard 5,000, Payroll 14,200, Quarterly tax 6,500.
-- W4: in Meadow Foods 4,000.
+- W4: in Meadel Foods 4,000.
 - W5: out Payroll 14,200.
 - W6: in Subscription payouts 9,000; out Cedar 3,300, Rent 3,600, Software 1,300.
 - W7: out Payroll 14,200.
 - W8: out Annual insurance 9,600.
-- W9: in Alder & Finch 12,500; out Payroll 14,200.
+- W9: in Aldry & Finch 12,500; out Payroll 14,200.
 - W10: in Subscription payouts 9,000; out Rent 3,600.
 - W11: out Software 1,300, Payroll 14,200.
 - W12: out Equipment 4,000.
@@ -79,7 +79,7 @@ Week detail for the working (USD):
 
 ## 4. Downside case
 
-Changes only: each base-case invoice is 30 days later (Cobalt to Dec 30, Northgate to Jan 4, Meadow to Jan 21, Alder to Feb 21, Kestrel to Jan 25); subscription payouts are 20 percent lower (7,200). Costs unchanged. Pinecrest stays left out.
+Changes only: each base-case invoice is 30 days later (Cobalt to Dec 30, Northgyle to Jan 4, Meadel to Jan 21, Aldry to Feb 21, Kestrel to Jan 25); subscription payouts are 20 percent lower (7,200). Costs unchanged. Pinecrest stays left out.
 
 USD:
 
@@ -182,7 +182,7 @@ Known:
 - Minimum balance 30,000 USD (setting row).
 
 Assumed:
-- INV-3010 Meadow Foods USD 4,000 on its due date, Dec 22 (no usual days in the file, so the due date is used; no payment history).
+- INV-3010 Meadel Foods USD 4,000 on its due date, Dec 22 (no usual days in the file, so the due date is used; no payment history).
 - Subscription revenue payouts USD 9,000 per month (average of the last three months).
 - Equipment purchase USD 4,000 (Feb 10, 2027; planned, not ordered).
 
@@ -191,9 +191,9 @@ Assumed:
 - Invoices left out, because the expected date has passed:
   - INV-3002 Pinecrest Labs, EUR 7,200. Expected Oct 30, 2026 by its usual 30 days after due; 26 days late against that date (56 days past the due date).
 - Drafts left out:
-  - INV-3012 Quill Media, USD 3,000, due Dec 30, 2026, status draft (not issued).
+  - INV-3012 Quylm Media, USD 3,000, due Dec 30, 2026, status draft (not issued).
 - Unsigned pipeline, possible upside only (not cash):
-  - Harbor Analytics contract, USD 40,000, Jan 15, 2027, unsigned.
+  - Harvyk Analytics contract, USD 40,000, Jan 15, 2027, unsigned.
   - Seed extension, USD 100,000, Feb 1, 2027, unsigned. The note on this row is covered in section 10.
 - Falls after week 13 (listed, not counted):
   - Payroll, USD -14,200 (Mar 5, 2027).
@@ -211,8 +211,8 @@ Assumed:
 
 1. Pinecrest Labs EUR 7,200: is it still expected? Its usual pattern put the date at Oct 30, 2026. If you expect it, give me a date I can use.
 2. Savings USD 40,000 is included in opening cash as the file gives it. Is all of it available for operating payments?
-3. Meadow Foods has no usual days after due and no payment history. Is Dec 22 the right expected date?
-4. Quill Media (draft, USD 3,000): when will it be issued, and when is it expected to be paid?
+3. Meadel Foods has no usual days after due and no payment history. Is Dec 22 the right expected date?
+4. Quylm Media (draft, USD 3,000): when will it be issued, and when is it expected to be paid?
 5. Subscription revenue payouts are an average of the last three months. Is USD 9,000 per month right going forward?
 6. Equipment purchase (USD 4,000, Feb 10, 2027) is planned but not ordered. Is it still going ahead, and in that month?
 7. The minimum balance of 30,000 is set in USD only. Do you also want a minimum for the EUR account?

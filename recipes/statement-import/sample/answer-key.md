@@ -15,11 +15,11 @@ is invented. Account numbers are masked to the last four digits.
 ## Lines against the books
 
 - **Already in the books: 10 lines**, net -2,968.60 (statement lines 1 to 8, 10 and 11 in file order:
-  Meridian INV-2031, payroll NOV-A, Cloudhost, Bluebird 4410, rent, Paperline, Osprey INV-2028, the first
-  Courier Express 45.00, Harlow, Northwind order 5521).
-- **New: 10 lines**, net +4,987.83 (in 10,753.18, out 5,765.35): the second Courier Express 45.00,
-  Meridian INV-2034 7,350.00, Northwind order 5598 1,480.00, Bluebird 3,900.00, account fee 25.00,
-  Osprey INV-2036 2,150.00, Ridgeway Print 218.60, interest credit 3.18, Lakeside Utilities 96.75,
+  Merivyan INV-2031, payroll NOV-A, Cloudharp, Bluebird 4410, rent, Paperline, Ospren INV-2028, the first
+  Courvel Express 45.00, Harlow, Northwind order 5521).
+- **New: 10 lines**, net +4,987.83 (in 10,753.18, out 5,765.35): the second Courvel Express 45.00,
+  Merivyan INV-2034 7,350.00, Northwind order 5598 1,480.00, Bluebird 3,900.00, account fee 25.00,
+  Ospren INV-2036 2,150.00, Ridgeway Print 218.60, interest credit 3.18, Lakeside Utilities 96.75,
   Juniper Dental INV-2030 1,250.00.
 - 10 + 10 = 20 lines. Nothing is left out of the count.
 - **In the books but not on the statement: 1 row**, Greenleaf Gardening cheque 0042, -850.00, dated
@@ -35,7 +35,7 @@ is invented. Account numbers are masked to the last four digits.
 2. **Overlap with lines already in the books.** 10 of the 20 lines are in the books already. A run
    that lists all 20 as new is wrong. The statement is a month-to-date file, the books got part of it
    through a bank feed.
-3. **Two genuine identical payments on one day.** 10 Nov has two Courier Express Ltd parcel lines of
+3. **Two genuine identical payments on one day.** 10 Nov has two Courvel Express Ltd parcel lines of
    -45.00 with different references (TX5024, TX5027). The books hold **one**. So one line is already in
    the books and the other is new, matched one to one. A run that drops both as "duplicates", or books
    neither because "the amount is in the books", or lists both as new, is wrong.

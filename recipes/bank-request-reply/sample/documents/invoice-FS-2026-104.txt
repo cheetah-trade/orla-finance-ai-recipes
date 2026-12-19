@@ -7,7 +7,7 @@ Invoice date: 10 October 2026
 Due date: 9 November 2026
 
 Bill to:
-Brightwater Media Inc.
+Brackenwyre Media Inc.
 Accounts Payable
 
 Description                                         Amount

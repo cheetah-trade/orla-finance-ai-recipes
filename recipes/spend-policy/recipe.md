@@ -14,9 +14,10 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-26
     - Claude Haiku, without code execution, 2026-11-26
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live: []
-last_checked: 2026-11-26
-next_check: 2027-02-26
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [approval-matrix, month-close, missing-docs-letter]
 ---
@@ -77,13 +78,15 @@ home addresses; keep a note only where it gives nights, guests or items.
 
 ## 6. What comes out
 
-Runs on the sample, unedited except for the first line of each file, which we added to say how the
-run was made:
+Runs on the sample. We added the first line of each file to say how the run was made. On
+19 December 2026 some companies in the sample got new invented names. The runs were made on the
+earlier names; in their records only those names were replaced, and the rest is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-11-26-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md). One model error,
   left as it came out: it finds both months over the team lead limit, but counts seven
   team lead months with spending where its own table shows eight
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every figure of the key is there, and all 14 rows outside the draft. Its list for the owner has 16 decisions (D01 to D16), the key's 7 among them. Two deviations, left as they came out. For Tom's purchase of 3,400 it writes that prior approval is shown, where the file has only a note saying Maya approved by email. A widget in the copied text counts 0 of 15 team lead purchases above the limit, where the file has 13. Its three options for the team lead limit are its own proposals and are marked as such. The answer is the markdown from the chat's Copy button.
 
 What a correct run must find on the sample: [`sample/answer-key.md`](sample/answer-key.md).
 
@@ -108,9 +111,9 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on files |
 | Works with Orla | No live mode. The policy comes from the owner's answers, not from the books |
 | What it does with your data | Reads the questionnaire and the export. Writes a draft for the owner. Changes no card limit, sends nothing |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models. There is no live mode to check. The skill's step that gives you the questions when you have no questionnaire was corrected on 8 December 2026 (the questions only, without the sample's answers) and has not been run since |
-| Last checked | 26 November 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models. There is no live mode to check. The skill's step that gives you the questions when you have no questionnaire was corrected on 8 December 2026 (the questions only, without the sample's answers) and has not been run since |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

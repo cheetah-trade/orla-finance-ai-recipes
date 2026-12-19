@@ -13,10 +13,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [take-over-month, year-end-contractors, firm-ai-policy]
 ---
@@ -95,18 +96,21 @@ records, not on the client's transaction.
 
 ## 6. What comes out
 
-Runs on the sample files, unedited:
+Runs on the sample files. On 19 December 2026 one company in the sample got a new invented name.
+The runs were made on the earlier name; in their records only that name was replaced, and the rest
+is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md), and
   [its run before a prompt fix](runs/2026-11-25-file-claude-haiku-nocode-before-fix.md): every
   figure matched, but the letter was not grouped by account and then by month; the prompt now shows
   the layout and says a full account number appears nowhere in the answer.
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure and trap of the key is there. One deviation, left as it came out: it put the day of the run, 2026-12-18, in place of the date on the prompt's first line; the figures of the key do not depend on the date, but the reply-by date of 2026-12-09 was then already past, and the answer keeps it and warns twice to correct it before sending. The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
 The full answer for the sample is in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
+[`sample/answer-key.md`](sample/answer-key.md). All three file runs matched these control figures:
 
 - 37 rows in the file, 36 of this client and 1 of another client; 25 rows go in the letter and 12 in
   the internal table.
@@ -145,9 +149,9 @@ The full answer for the sample is in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on one client's live books; earlier requests and unmatched files are pasted by you |
 | What it does with your data | Reads. Drafts a letter and an internal table for a person. Never sends, never attaches files, never asks the client for secrets, and has no write step |
-| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026 |
-| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
-| Last checked | 25 November 2026 |
+| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026; ChatGPT (files), 18 December 2026 |
+| Not checked on | Gemini and other models: not on the checked list yet. ChatGPT on live books: the run in ChatGPT was on the files. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

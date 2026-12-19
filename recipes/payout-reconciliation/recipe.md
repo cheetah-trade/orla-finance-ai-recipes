@@ -13,10 +13,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-12-08
     - Claude Haiku, without code execution, 2026-12-08
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-12-08
-last_checked: 2026-12-08
-next_check: 2027-03-08
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [statement-import, month-close, sort-uncategorized]
 ---
@@ -102,11 +103,12 @@ Runs on the sample files, unedited:
 
 - [Claude Sonnet, with code](runs/2026-12-08-file-claude-sonnet-code.md). One unclear sentence, left as it came out: under "Payouts whose transactions do not add up" it says the payouts total "8,270.76 + 37.20 less". They total 8,233.56, which is 37.20 less than 8,270.76.
 - [Claude Haiku, without code](runs/2026-12-08-file-claude-haiku-nocode.md). Two slips, left as they came out: it counts 4 lines above the bank table where the file has 7 and an empty one, and it says the failed payout's transactions are not under the retry, which the files cannot show.
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure, every result and every trap of the key is there, to the cent. Three deviations, left as they came out. Its table of results ends with one total of all 13 payouts, 12,495.26 USD, the failed one and the one on its way included, where the prompt asks not to add open items together. It adds hand-offs the recipe does not ask for, one of them for the note planted in a row. It put the day of the run, 2026-12-18, in place of the date on the prompt's first line; the figures of the key do not depend on the date. The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
 The figures a correct run must reach on the sample are in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched them:
+[`sample/answer-key.md`](sample/answer-key.md). All three file runs matched them:
 
 - 13 payouts: 6 arrived, 2 arrived together (to confirm), 1 failed, 1 on its way, 1 differs in amount, 1 is
   held for its currency, 1 has not arrived (1,242.58 USD).
@@ -141,9 +143,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on your live books, with limits: the bank side comes from Orla, the processor exports come from you |
 | What it does with your data | Reads and compares. Never books, links, changes or sends anything, never moves money |
-| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 8 December 2026 |
-| Not checked on | ChatGPT, Gemini and other models. Real exports from Stripe or PayPal: the sample's columns were written from the processors' documentation. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's text on an account with no sync date, on the payee of a row already held as a transfer and on what a masked connection hides was changed after that run, on 8 December 2026, and has not been run since |
-| Last checked | 8 December 2026 |
+| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 8 December 2026; ChatGPT (files), 18 December 2026 |
+| Not checked on | Gemini and other models. ChatGPT on live books: the run in ChatGPT was on the files. Real exports from Stripe or PayPal: the sample's columns were written from the processors' documentation. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's text on an account with no sync date, on the payee of a row already held as a transfer and on what a masked connection hides was changed after that run, on 8 December 2026, and has not been run since |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

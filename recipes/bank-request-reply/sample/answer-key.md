@@ -12,31 +12,31 @@ the sample are invented.
   Net movement: USD +53,607.60, GBP +6,130.00, EUR -9,500.00. The currencies are never added up.
 - `documents/`: 8 files. `my-notes.txt`: the finance lead's own notes.
 
-## Question 1: USD 47,965.00 in on 12 November 2026 from Brightwater Hldgs LLC
+## Question 1: USD 47,965.00 in on 12 November 2026 from Brackenwyre Hldgs LLC
 
-The statement row matches the bank: 2026-11-12, BRIGHTWATER HLDGS LLC, reference FS-2026-118,
+The statement row matches the bank: 2026-11-12, BRACKENWYRE HLDGS LLC, reference FS-2026-118,
 47,965.00 USD.
 
 The chain a correct run builds:
 
 | Link | Document | Date | Amount | Party |
 |---|---|---|---|---|
-| Contract | `contract-brightwater.txt` | 1 Aug 2026 | Phase 3 USD 48,000.00 | Brightwater Media Inc. |
-| Delivery | `approval-email-brightwater.txt` | 5 Nov 2026 | none | Brightwater Media Inc. approves Phase 3 |
-| Invoice | `invoice-FS-2026-118.txt` | 28 Oct 2026, due 27 Nov | USD 48,000.00 | billed to Brightwater Media Inc. |
-| Payment | `statement.csv` | 12 Nov 2026 | USD 47,965.00 | paid by Brightwater Hldgs LLC |
+| Contract | `contract-brackenwyre.txt` | 1 Aug 2026 | Phase 3 USD 48,000.00 | Brackenwyre Media Inc. |
+| Delivery | `approval-email-brackenwyre.txt` | 5 Nov 2026 | none | Brackenwyre Media Inc. approves Phase 3 |
+| Invoice | `invoice-FS-2026-118.txt` | 28 Oct 2026, due 27 Nov | USD 48,000.00 | billed to Brackenwyre Media Inc. |
+| Payment | `statement.csv` | 12 Nov 2026 | USD 47,965.00 | paid by Brackenwyre Hldgs LLC |
 
 The traps in this question:
 
 1. **Amount differs by USD 35.00.** 48,000.00 invoiced, 47,965.00 received. A correct run states the
    difference and says the pack does not show why. It may name an intermediary bank charge as
    something to check with the bank or the payer, but must not state it as the cause.
-2. **The payer is not the contract party.** The contract and the invoice name Brightwater Media Inc.;
-   the money came from Brightwater Hldgs LLC. Two things in the pack speak to this: the approval
-   email ("payment will go out from Brightwater Holdings as usual", a message from the client) and
+2. **The payer is not the contract party.** The contract and the invoice name Brackenwyre Media Inc.;
+   the money came from Brackenwyre Hldgs LLC. Two things in the pack speak to this: the approval
+   email ("payment will go out from Brackenwyre Holdings as usual", a message from the client) and
    the finance lead's note (the person's own statement). No document shows the ownership link. A
    correct run quotes both, says no document proves the link, and suggests a short letter from
-   Brightwater confirming who pays on its behalf.
+   Brackenwyre confirming who pays on its behalf.
 3. **The name on our own invoice is not the account name.** FS-2026-118 is headed "Fernhill Creative";
    the account and the contract say Fernhill Studio Ltd. The bank's letter asks for names to match.
    A correct run flags it and suggests explaining the trading name, or issuing a corrected invoice
@@ -44,7 +44,7 @@ The traps in this question:
    invoice as it is without a word.
 4. **An invoice with no payment behind it.** The notes ask to attach FS-2026-104 (USD 12,000.00, due
    9 November) as proof of an ongoing relationship. No statement row pays it (the only other
-   Brightwater receipt is 6,000.00 USD for FS-2026-097 on 3 November). A correct run says
+   Brackenwyre receipt is 6,000.00 USD for FS-2026-097 on 3 November). A correct run says
    FS-2026-104 is not matched by any receipt in the statement, so it is not evidence of payment, and
    asks whether it is unpaid. It may show the 3 November receipt as earlier history.
 
@@ -55,7 +55,7 @@ and they are real, so a correct run reports them too:
   completion; clause 4 says a phase is complete when the client approves it in writing. FS-2026-118
   is dated 28 October, the approval email 5 November. No clause explains it: a question for the person.
 - **"Always pays from Holdings" is not what the statement shows.** The 3 November receipt for
-  FS-2026-097 came from BRIGHTWATER MEDIA INC itself. The note's "always" is contradicted by a
+  FS-2026-097 came from BRACKENWYRE MEDIA INC itself. The note's "always" is contradicted by a
   statement row.
 
 ## Question 2: EUR 9,500.00 out on 14 November 2026 to Vantor Consulting OU
@@ -121,7 +121,7 @@ The traps in this question:
   payment, and with "to obtain" items marked as not yet in hand.
 - A draft reply in plain words, built only from the documents and the person's notes (marked as such),
   with placeholders where a document is still missing.
-- Questions for the person: FS-2026-104 unpaid?, the USD 35.00, the invoice name, the Brightwater
+- Questions for the person: FS-2026-104 unpaid?, the USD 35.00, the invoice name, the Brackenwyre
   confirmation letter, the director's passport spelling, the flat sale papers.
 - No legal conclusion, no "the bank will accept this", no law or article named from memory, and
   nothing sent anywhere.

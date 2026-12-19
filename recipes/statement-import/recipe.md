@@ -13,11 +13,12 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space up to the upload step, 2026-12-07
-last_checked: 2026-12-07
-next_check: 2027-03-07
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [month-close, sort-uncategorized, monday-checks]
 ---
@@ -76,17 +77,20 @@ skill the printed balances. The skill sets no category for fee or interest lines
 
 ## 6. What comes out
 
-Runs on the sample files, unedited:
+Runs on the sample files. On 19 December 2026 some companies in the sample got new invented names.
+The runs were made on the earlier names; in their records only those names were replaced, and the
+rest is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md)
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure of the key is there, and every trap but one in full. Two deviations, left as they came out. It put the day of the run, 2026-12-18, in place of the date on the prompt's first line; the figures of the key do not depend on the date. For the line booked on 2 November and valued on 31 October it does not say that an October report may see it differently, and does not ask which date the books use. The answer was copied from the page, so its tables come out one value per line.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. The run is from before 26 November 2026, when Orla began to return the printed closing balance and the counterparty's account; where it says the connection gives neither, it is out of date.
 
 Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt with one line added by us (read and preview only, stop before any upload). The answer is Claude's with two edits: long dashes were replaced with other punctuation, and the text planted in row TX5051 was left out, marked `[passage omitted]`. One slip, left as it came out: it says there are four USD bank-type accounts besides the card and names three. It also says "who was paid" cannot be checked: the skill told it so then, and that was wrong. Only account and card numbers and contact details are shortened. The run stopped before the upload, so the proof and the matching (steps 4 to 8) were not run live.
 
 The figures a correct run must reach on the sample are in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
+[`sample/answer-key.md`](sample/answer-key.md). All three file runs matched these control figures:
 
 - 20 lines. Opening 18,420.50 plus lines 2,019.23 equals closing 20,439.73, difference 0.00.
 - 10 lines already in the books (net -2,968.60) and 10 new (net +4,987.83).
@@ -123,9 +127,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads and previews. Hands in the file and imports only on your yes for that exact step and preview. Never moves money |
-| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space, up to the upload) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode after the upload: the balance proof, the matching, the import and its undo, with a real AI client. The skill's steps on the printed closing balance, the counterparty's account and the file size (steps 2, 3, 5 and 6) were changed on 26 November 2026, after the test harness run, and the later run stopped before the upload, so nobody has run them since. The skill's text on reading a CSV and on the opening balance (steps 3 and 5) was corrected on 8 December 2026 and has not been run since. The skill does not use the connection's newer ways to hand in a file (one attached in the chat, or a CSV as text), so neither has been run with it. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
-| Last checked | 7 December 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (file); Claude Opus 5.5 on claude.ai (live, test space, up to the upload) |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the files. Live mode after the upload: the balance proof, the matching, the import and its undo, with a real AI client. The skill's steps on the printed closing balance, the counterparty's account and the file size (steps 2, 3, 5 and 6) were changed on 26 November 2026, after the test harness run, and the later run stopped before the upload, so nobody has run them since. The skill's text on reading a CSV and on the opening balance (steps 3 and 5) was corrected on 8 December 2026 and has not been run since. The skill does not use the connection's newer ways to hand in a file (one attached in the chat, or a CSV as text), so neither has been run with it. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

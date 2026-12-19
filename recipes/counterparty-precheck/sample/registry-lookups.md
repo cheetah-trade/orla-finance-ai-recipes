@@ -5,9 +5,9 @@ below is invented for this sample.
 
 ## UK company register
 
-Search "ACME TRADING":
-- ACME TRADING LIMITED, company number 08123456, Active, incorporated 3 April 2012.
-- ACME TRADINGS LTD, company number 10555123, Dissolved on 5 March 2024.
+Search "AKZY TRADING":
+- AKZY TRADING LIMITED, company number 08123456, Active, incorporated 3 April 2012.
+- AKZY TRADINGS LTD, company number 10555123, Dissolved on 5 March 2024.
 
 Search "NORTHWIND DATA SERVICES":
 - NORTHWIND DATA SERVICES LTD, company number 09876543, Dissolved on 30 June 2025.

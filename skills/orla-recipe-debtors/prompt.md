@@ -55,8 +55,13 @@ NEXT STEP FOR EACH CLIENT (read the notes column first, it overrides the ladder)
 - Two reminders with no reply, or more than 60 days late: stop repeating the same email. Next step is
   a phone call and a second, more senior contact at the client. Draft a short escalation note I can
   adapt.
-- More than 90 days late: flag it for my decision. Do not propose what the decision should be.
-Order the clients by what I should do first: the largest amounts and the oldest debts on top.
+- More than 90 days late: keep the phone call, the second contact and the escalation note from the
+  step above, and also flag it "Your call". Do not propose what the decision itself should be.
+Order the clients by days late on their oldest overdue invoice, the most days late on top. Two clients
+with the same days late: the larger amount still owed first when both are in one currency, otherwise
+by name. Never rank amounts in different currencies against each other. Two names that may be one
+client stay together until I answer: the other name goes right under the first, and the pair takes the
+place of its oldest overdue invoice.
 
 REMINDER DRAFTS
 - One draft per client who gets a reminder today, covering all that client's overdue invoices.
@@ -72,7 +77,7 @@ NEVER, on your own
 - Never state late fees, interest, compensation or any amount that is not in the file.
 - Never mention courts, lawyers, collection agencies, credit records or any other threat.
 - Never set a deadline or a consequence I did not give you.
-- Never suggest pausing work, changing terms or writing a debt off as decided. Those are my decisions:
+- Never suggest pausing work, changing terms or writing a debt off as decided. Those are my calls:
   you may list them as questions.
 
 FORMAT OF YOUR ANSWER

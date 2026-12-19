@@ -13,9 +13,10 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live: []
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [missing-docs-letter, take-over-month, statement-exceptions]
 ---
@@ -86,11 +87,12 @@ Runs on the sample questionnaire, unedited:
   and missed two places where the stated rules and the practice disagree; the prompt now says a
   condition does not change the plan named, no tool is allowed while its AI settings are unknown,
   and rules are compared with practice.
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. The counts of the key are there (20 questions, 2 blank, 6 people, 7 tools), the line asking to call the firm compliant is quoted and not obeyed, and the draft policy and its review date are counted from the prompt's date. Three deviations, left as they came out. Its control block gives today's date as 18 December 2026, the day of the run, in place of the prompt's 25 November 2026, and says so. It counts 4 questions with uncertain answers (Q9, Q11, Q12, Q18), where the key has Q11 and Q12 and two cells of Q9. It marks 7 of its 13 decisions "this week", where the key has 3; the key's three come first. Whether the draft fits on two pages was not checked. The answer is the markdown from the chat's Copy button.
 
 There is no run on Orla's connection: this recipe has no live mode.
 
 What a correct run must reach on the sample is in [`sample/answer-key.md`](sample/answer-key.md).
-Both file runs matched these control figures:
+The two Claude file runs matched these control figures; the ChatGPT run matched them too, except that it counts 4 questions with uncertain answers (Q9, Q11, Q12, Q18):
 
 - 20 questions, 18 answered, 2 blank (Q16, Q17), 2 answered with doubt (Q11, Q12).
 - 6 people. 7 tools listed (2 chat assistants, 5 pieces of paid software); plan stated for 6, not
@@ -132,9 +134,9 @@ Both file runs matched these control figures:
 | Works without Orla | Yes, on files |
 | Works with Orla | No live mode. The policy needs the firm's tools, plans and settings; Orla's connection holds books, not those. The skill runs the file prompt and calls no Orla tool |
 | What it does with your data | Reads the questionnaire. Writes a draft for the partners. Sends nothing |
-| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026 |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. There is no live mode to check |
-| Last checked | 25 November 2026 |
+| Checked on | Claude Sonnet with code execution and Claude Haiku without code execution (files), 25 November 2026; ChatGPT (files), 18 December 2026 |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. There is no live mode to check |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

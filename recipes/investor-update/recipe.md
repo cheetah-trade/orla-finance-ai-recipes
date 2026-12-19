@@ -13,11 +13,12 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-25
     - Claude Haiku, without code execution, 2026-11-25
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-12-07
-next_check: 2027-03-07
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [cash-forecast, month-close, monday-checks]
 ---
@@ -82,13 +83,14 @@ Runs on the sample files, unedited:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). One model error, left as it came out: the letter says subscription MRR grew for the eighth month in a row; the file has eight months, so it shows seven increases. It also does not say why it headlines the burn without one-off rows, or that the one-off rows make October look 2,400 better.
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure of the key is there, the runway as 8.36 and 7.45 months where the key rounds to 8.4 and 7.5. Three deviations, left as they came out. It shows the burn with and without the one-off rows and does not say in words that they make October look 2,400 better. Its letter states the owner's own claims (the team plan, a second support engineer, two late payers) as facts, which the prompt allows; only its table of claims marks them as not backed. It put the day of the run, 2026-12-18, in place of the date on the prompt's first line; the figures of the key do not depend on the date. In the middle of the run the chat showed "Connection interrupted" for about a minute, and the answer then completed by itself. This answer came out of the Copy button as plain text, not markdown.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
 Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's. The balance of an account that holds a real statement, and the totals and runway that include it, are hidden in it, and punctuation was changed; nothing else was edited. One model error, left as it came out: it reads Orla's three-month one-off figure as November's, and from it gives a November burn without one-off rows that the report does not hold. It also says client names are masked: the skill told it so then, and that was wrong. Ordinary names are not hidden.
 
 The figures a correct run must reach on the sample are in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
+[`sample/answer-key.md`](sample/answer-key.md). All three file runs matched these control figures:
 
 - Net burn 19,700 USD in October (22,100 without the one-off grant and premium), against 14,600 in
   September.
@@ -124,9 +126,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Drafts a letter for a person to edit. Never sends it and never moves money |
-| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode with a founder's notes: the live run on claude.ai had none, so the list of claims the books do not back has been checked on files only. The skill's text about Orla's average burn and the one-off rows was corrected on 8 December 2026 and has not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
-| Last checked | 7 December 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (file); Claude Opus 5.5 on claude.ai (live, test space) |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the files. Live mode with a founder's notes: the live run on claude.ai had none, so the list of claims the books do not back has been checked on files only. The skill's text about Orla's average burn and the one-off rows was corrected on 8 December 2026 and has not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

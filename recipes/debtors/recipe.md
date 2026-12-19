@@ -11,13 +11,14 @@ data_access:
   live: reads invoices, prepares reminder previews, sends one only on your yes for that invoice
 checked_on:
   file:
-    - Claude Sonnet, with code execution, 2026-12-07
-    - Claude Haiku, without code execution, 2026-12-07
+    - Claude Sonnet, with code execution, 2026-12-14
+    - Claude Haiku, without code execution, 2026-12-14
+    - ChatGPT, default model GPT-6.2, temporary chat, 2026-12-14
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-12-07
-next_check: 2027-03-07
+last_checked: 2026-12-14
+next_check: 2027-03-14
 video: none yet
 related: [bills-due, cash-forecast, monday-checks]
 ---
@@ -70,12 +71,15 @@ becomes a preview you approve invoice by invoice.
 
 Runs on the sample file, unedited:
 
-- [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md). One slip in a heading: 12,270.00 USD for Kestrel Freight Ltd already includes the invoice under the second spelling of the name; the table under it gives 11,550.00.
-- [Claude Haiku, without code](runs/2026-12-07-file-claude-haiku-nocode.md). One slip in a label: the aging table says 8 overdue invoices in USD, there are 7 and the eighth is in EUR. The amounts are right.
+- [Claude Sonnet, with code](runs/2026-12-14-file-claude-sonnet-code.md).
+- ChatGPT, default model GPT-6.2, in a temporary chat with no memory or history. One gap, left as it came out: for Kestrel Freight Ltd it gives 11,550.00 and 11,150.00 with the credit, but not the pair's 12,270.00 and 11,870.00 if the second spelling is the same client. Every other figure in the key is there; it keeps the order, keeps the second spelling of Kestrel's name right under Kestrel Freight Ltd, and marks Harbor Lane Design "Your call" with the phone call, the second contact and the escalation note. The answer was copied from the page, so its tables come out one value per line.
+- [Claude Haiku, without code](runs/2026-12-14-file-claude-haiku-nocode.md). One slip, left as it came out: it writes the Kestrel Freight Ltd reminder ahead, marked "hold, do not send" until the credit note is reconciled, where the prompt says to reconcile first, before anyone writes to the client.
+
+Before these runs, Claude Haiku took the real date (14 December 2026) in place of the date on the prompt's first line, which still carried the hint to replace it. Its days late are counted from that date, so it is not judged against the key; it is left as it came out. In the runs above, the first line held only the date, as you would fill it in.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
-Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's, unedited.
+Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, and the answer is Claude's. On 19 December 2026 one company in the test space got a new invented name; the run was made on the earlier name, and in its record only that name was replaced. It ran before the rule on the order of the clients (14 December 2026), so its clients are not in the order the recipe now asks for.
 
 The figures a correct run must reach on the sample are in
 [`sample/answer-key.md`](sample/answer-key.md).
@@ -103,9 +107,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on a file |
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Prepares drafts for a person. Never moves money |
-| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. |
-| Last checked | 7 December 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (file); Claude Opus 5.5 on claude.ai (live, test space) |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the file. The order of the clients in live mode: the live run of 7 December came before the rule on the order, and its order is the old one. |
+| Last checked | 14 December 2026 |
 
 ## 9. Next to this one
 
@@ -119,7 +123,7 @@ The figures a correct run must reach on the sample are in
 
 | Stop when | Hand to | Give them |
 |---|---|---|
-| An invoice is more than 90 days late | The owner | The invoice, amount owed, days late and reminders sent. Ask: "What do you decide about this invoice?" |
+| An invoice is more than 90 days late | You | The invoice, amount owed, days late and reminders sent. Ask: "What do you decide about this invoice?" |
 | A note says the client disputes the invoice | Whoever handles the dispute with the client | The invoice and the note. No reminder is drafted. Ask: "What is disputed, and what does the client need from us?" |
-| A credit note or unmatched payment is not applied yet | Whoever applies payments in the books | The credit and the client's total with and without it. Ask: "Should this credit be applied, and to which invoice?" |
+| A credit note or unmatched payment not applied yet | Whoever applies payments in the books | The credit and the client's total with and without it. Ask: "Should this credit be applied, and to which invoice?" |
 | Two client names look like one company | Whoever keeps the client list | Both names side by side with address and email domain. Ask: "Are these two names the same client?" |

@@ -14,10 +14,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-11-26
     - Claude Haiku, without code execution, 2026-11-26
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26
-last_checked: 2026-11-26
-next_check: 2027-02-26
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [bill-vs-contract, deal-terms-contract, bills-due]
 ---
@@ -85,6 +86,7 @@ Runs on the sample, unedited:
 - [Claude Haiku, without code](runs/2026-11-26-file-claude-haiku-nocode.md). One model error,
   left as it came out: in the register check it marks K1's end date as matching and misses that the
   contract renews to 14 December 2027, the last day to give notice having passed
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. The key's figures are there: K2 to act on within 4 days, by letter; K1's deadline passed 42 days ago; K4's never stated. Four deviations, left as they came out. It does not give K3's earliest end date, 7 January 2027. Its register check finds 9 of the key's 10 differences and misses K1's end date. It shows 8 register fields to correct over a table of 9 rows. Its payment example for K1 uses last year's invoice. This answer came out of the Copy button as plain text, not markdown.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. The run covers one client contract. It says the connection does not read contracts with suppliers: that was true on 26 November 2026, and the connection has read them since 27 November 2026.
 
@@ -114,9 +116,9 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on your contracts and register |
 | Works with Orla | Partly: it compares your client contracts and your contracts with suppliers in Orla with the paper. The text of a contract comes from your files |
 | What it does with your data | Reads and counts. Sends no notice, cancels nothing, changes no contract |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models; real contracts (the sample is invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space, on one client contract. The skill's steps for contracts with suppliers were added on 27 November 2026, after that run, and have not been run |
-| Last checked | 26 November 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models; real contracts (the sample is invented). ChatGPT on live books: the run in ChatGPT was on the files. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space, on one client contract. The skill's steps for contracts with suppliers were added on 27 November 2026, after that run, and have not been run |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

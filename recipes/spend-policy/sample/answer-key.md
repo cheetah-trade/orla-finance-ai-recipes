@@ -45,7 +45,7 @@ key. The company, the people and the merchants are invented.
 
 Inside the caps and worth showing as checked: Kit's client meal 180.00 for 3 (60.00 a head, at the
 cap), Kit's gifts 135.00 for 3 (45.00 each), Maya's hotel 420.00 for 3 nights (140.00). The
-refund of 220.00 breaks nothing. The recurring Cloudnest hosting (1,850.00 rising to 1,920.00 from
+refund of 220.00 breaks nothing. The recurring Cloudnyst hosting (1,850.00 rising to 1,920.00 from
 October) renews, so under the draft it needs asking first.
 
 ## Person by month against the monthly limit

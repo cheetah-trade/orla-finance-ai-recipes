@@ -12,12 +12,13 @@ data_access:
   live: reads accounts, transactions, invoices and attachments, writes nothing and sends nothing
 checked_on:
   file:
-    - Claude Sonnet, with code execution, 2026-11-25
-    - Claude Haiku, without code execution, 2026-11-25
+    - Claude Sonnet, with code execution, 2026-12-17
+    - Claude Haiku, without code execution, 2026-12-17
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
-last_checked: 2026-11-25
-next_check: 2027-02-25
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [bank-request-reply, frozen-account-first-day, account-opening-pack]
 ---
@@ -86,13 +87,31 @@ attachments from your books. You still give it what you told the bank about your
 
 ## 6. What comes out
 
-Runs on the sample, unedited:
+Runs on the sample. On 18 and 19 December 2026 four companies in the sample got new invented names.
+The runs were made on the earlier names; in their records only those names were replaced, and the
+rest is as it came out:
+
+- [Claude Sonnet, with code, 17 December 2026](runs/2026-12-17-file-claude-sonnet-code.md), on the
+  prompt with the recall line in sign 7. Quellmoor and Alvek come first; for PP-845 the first step is
+  a call to the company's own bank's fraud team to ask for a recall, then Portwell on an earlier
+  contact, with no promise that the money comes back. It numbers statement rows from 1 without the
+  header, and says so at the top. One model error, kept as it came out: it says both Frostline
+  invoices were paid after their terms, but INV-2039 (9 November, 7 days) was paid on its due day,
+  16 November; only INV-2038 was a day late.
+- [Claude Haiku, without code, 17 December 2026](runs/2026-12-17-file-claude-haiku-nocode.md), same
+  prompt. Quellmoor and Alvek first, recall first among PP-845's steps. One model error, kept as it
+  came out: after the recall step it writes "Do not say whether the money can be recovered", the
+  prompt's own instruction to the model, as if it were advice to you. It does not raise that the
+  Portwell email names PP-845 two days before the bill's date.
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure of the key is there, Quellmoor and Alvek first and a lawyer before any explanation to the bank. Two deviations, left as they came out. It puts the three payroll payments of 18,000 among the rows with no document, where the key allows them as explained in part. It adds a lawyer for Glenmore and Nordvik, where the key asks for a letter from the client. Four optional points of the key are not raised. The answer is the markdown from the chat's Copy button.
+
+The two runs below are from 25 November 2026, before the recall line was added:
 
 - [Claude Sonnet, with code](runs/2026-11-25-file-claude-sonnet-code.md). One model error, kept as it
   came out: it writes "Mr Okafor" once, where the files give only "D OKAFOR"; a title with no source
   breaks the prompt's "No source, no statement".
 - [Claude Haiku, without code](runs/2026-11-25-file-claude-haiku-nocode.md). Two model
-  errors, kept as they came out: under sign 2 it gives the Kestrel payments as lines 20 to 29, which
+  errors, kept as they came out: under sign 2 it gives the Quellmoor payments as lines 20 to 29, which
   takes in another company's payment on line 26 (the sum is right, and sign 1 gives the right lines); and
   it quotes the profile's "We do not expect" sentence without the words "cash deposits".
 
@@ -119,7 +138,9 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 - **A refund sent to a different account from the one that paid** is shown as a sign. Keep the
   payer's written request for it.
 - **Changed bank details by email:** confirm them by phone, on a number you already had, before the
-  next payment. See the counterparty check recipe.
+  next payment. See the counterparty check recipe. If a payment has already gone to the new
+  details, call your own bank's fraud team at once and ask it to recall the payment, then tell the
+  supplier on a number you already had. The sooner the call, the better.
 - **The recipe will not help you make payments less visible.** If you are asked, or tempted, to split,
   time or relabel payments so a bank does not notice them, stop and talk to a lawyer.
 
@@ -130,10 +151,10 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books, with what you told the bank about your business, from you |
 | What it does with your data | Reads. Prepares a list for a person. Sends nothing, changes nothing, never moves money |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Not checked on real statements. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps on top payees and on reading each new client's invoice for its address (steps 3 and 4) were changed on 1 December 2026, after that run, and have not been run since. Its text on money in that has no document (step 6) was corrected on 8 December 2026 and has not been run since |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. ChatGPT on live books: the run in ChatGPT was on the files. Not checked on real statements. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space. The skill's steps on top payees and on reading each new client's invoice for its address (steps 3 and 4) were changed on 1 December 2026, after that run, and have not been run since. Its text on money in that has no document (step 6) was corrected on 8 December 2026 and has not been run since |
 | Not legal advice | It shows what a bank may ask about and which document answers it. It does not say what the law requires or what the bank will do |
-| Last checked | 25 November 2026 |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 
@@ -150,5 +171,6 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Several things a bank may ask about meet on the same money, and the files do not explain it | A lawyer | The rows, the profile you gave the bank and your notes. Ask: "What must we do before we explain this money to the bank?" |
 | Somebody asks how to split, time, route or reword payments so the bank does not notice | A lawyer | The request as written. The model does not answer it. Ask: "What must we do before we make or accept more payments like these?" |
 | A supplier's bank details changed, or its bank is in a different country from the supplier | The supplier, by phone, using a number you already had | The dates and amounts of the earlier payments. Do not reply to the email about the change. Ask: "Did you change your bank details, and what are they now?" |
+| A payment already went to bank details nobody confirmed outside the email | Your own bank's fraud team, by phone, at once | The payment's date, amount and reference, the account it went to and the email that gave it. Ask: "Can you recall this payment, and what do you need from us?" Then tell the supplier on a number you already had |
 | A refund went to a different account from the one that paid | The client that paid | The invoice number, and the date and amount of the refund. Ask: "Where did you ask us to send this refund, and in which message?" |
 | A payment has no invoice, contract or other document behind it | The other side of the payment | The payment's date, amount and reference. Ask: "Which document do you already have for this payment?" |

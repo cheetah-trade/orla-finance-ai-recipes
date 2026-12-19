@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the final prompt (after the compliance and editor review). Blind: the model saw only the prompt and the two sample files, not the answer key.
+Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the final prompt (after the compliance and editor review). Blind: the model saw only the prompt and the two sample files, not the answer key. On 19 December 2026 one company in the sample got a new invented name. This run was made on the earlier name; in this record only that name was replaced, and the rest is as it came out.
 
 # Year-end vendor payments list, draft for the accountant
 
@@ -57,7 +57,7 @@ Sorted by paid by check, ACH or wire, largest first. "Paid" means check, ACH or 
 | 2 | Graystone AV Equipment Inc | legal name (V10) | 8,400.00 | REACHES THE THRESHOLD | 0.00 | 0.00 | 0.00 | on file, dated 2026-06-20 | C corporation | W-9 ENTITY TYPE; GOODS IN AN EXPENSE CATEGORY | P15 |
 | 3 | Keller & Ames PC | legal name (V08) | 7,500.00 | REACHES THE THRESHOLD | 0.00 | 0.00 | 0.00 | on file, dated 2024-11-05 | S corporation | W-9 ENTITY TYPE; LEGAL SERVICES | P09 |
 | 4 | Juniper Ridge Consulting LLC | legal name (V03) | 6,000.00 | REACHES THE THRESHOLD | 0.00 | 0.00 | 0.00 | on file, dated 2026-03-30 | LLC (tax classification line left blank) | W-9 ENTITY TYPE (vendor list: the tax classification line was left blank) | P08, P22 |
-| 5 | Cobalt Data Systems Inc | legal name (V02) | 4,800.00 | REACHES THE THRESHOLD | 0.00 | 0.00 | 0.00 | not on file | not on file | NO W-9; NAME IS NOT A W-9 (the name does not show what the W-9 would say) | P03, P14, P29 |
+| 5 | Cobrel Data Systems Inc | legal name (V02) | 4,800.00 | REACHES THE THRESHOLD | 0.00 | 0.00 | 0.00 | not on file | not on file | NO W-9; NAME IS NOT A W-9 (the name does not show what the W-9 would say) | P03, P14, P29 |
 | 6 | Pinecrest IT Services | legal name (V11) | 3,600.00 | REACHES THE THRESHOLD | 0.00 | 0.00 | 0.00 | not on file | not on file | NO W-9 | P06, P19, P32 |
 | 7 | Fernway Cleaning Co | trade name (V01) | 2,700.00 | REACHES THE THRESHOLD | 0.00 | 0.00 | 0.00 | on file, dated 2019-03-02 | Individual/sole proprietor | none | P02, P07, P11, P20, P25, P33 |
 | 8 | Tidewater Copywriting | trade name (V04) | 2,350.00 | REACHES THE THRESHOLD | 400.00 | 0.00 | 0.00 | on file, dated 2025-06-01 | Individual/sole proprietor | MONEY BACK. With money back taken off: 1,950.00. Paid reaches the threshold; the figure with money back taken off does not. | P05, P13, P17 |
@@ -72,7 +72,7 @@ Sorted by paid by check, ACH or wire, largest first. "Paid" means check, ACH or 
 
 Notes on the table:
 
-- Vendor list note for Cobalt Data Systems Inc (V02): "W-9 requested by email 2026-02-11".
+- Vendor list note for Cobrel Data Systems Inc (V02): "W-9 requested by email 2026-02-11".
 - Vendor list note for Keller & Ames PC (V08): "Law firm".
 - Payee 13 and payee 12 are shown side by side under flags, not matched (see section 6).
 - Alder Street Photography (WITHIN) and the BELOW payees with no flags are not in the question list in section 6, because the rules you gave do not put them there. They stay in this table for your review.
@@ -96,7 +96,7 @@ IRS sentence, as you pasted it: "Our summary of the page, not a quote: payments 
 
 ## 5. Questions for the client (draft for you to send)
 
-1. Cobalt Data Systems: Please get a W-9 form from Cobalt Data Systems and send it to us through our usual secure channel. Payments in the file: 2026-02-11, 1,600.00; 2026-06-15, 1,600.00; 2026-10-14, 1,600.00; ACH; account CHK-2281.
+1. Cobrel Data Systems: Please get a W-9 form from Cobrel Data Systems and send it to us through our usual secure channel. Payments in the file: 2026-02-11, 1,600.00; 2026-06-15, 1,600.00; 2026-10-14, 1,600.00; ACH; account CHK-2281.
 2. Pinecrest IT Services: Please get a W-9 form from Pinecrest IT Services and send it to us through our usual secure channel. Payments in the file: 2026-03-13, 1,200.00; 2026-07-14, 1,200.00; 2026-11-12, 1,200.00; ACH; account CHK-2281.
 3. CloudDesk Software: Please get a W-9 form from CloudDesk Software and send it to us through our usual secure channel. Payment in the file: 2026-01-05, 2,640.00, card, account CARD-7730.
 4. Juniper Ridge Consulting: The W-9 we have from Juniper Ridge Consulting has a blank line. Please get the form from them and send it to us through our usual secure channel. Payments: 2026-04-07, 3,000.00; 2026-08-17, 3,000.00; ACH; account CHK-2281.
@@ -124,7 +124,7 @@ Each question has Fact, Amount, Source and Options. The options are the plain ch
 - Source: P01 (2026-01-05). Vendor list V12.
 - Options: report this payee / do not report this payee / get more information first.
 
-**Q3. Cobalt Data Systems Inc (NO W-9)**
+**Q3. Cobrel Data Systems Inc (NO W-9)**
 - Fact: Vendor list V02, no W-9 on file. Vendor list note: "W-9 requested by email 2026-02-11". The name does not show what the W-9 would say.
 - Amount: paid by ACH 4,800.00 (3 rows). Status REACHES THE THRESHOLD.
 - Source: P03, P14, P29. Vendor list V02.

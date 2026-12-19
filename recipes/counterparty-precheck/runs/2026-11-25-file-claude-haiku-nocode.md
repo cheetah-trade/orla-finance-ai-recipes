@@ -1,4 +1,4 @@
-Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the final prompt, rerun after six sample IBANs were replaced with published example IBANs. Blind: the model saw only the prompt and the sample files, not the answer key. Without code it did not compute IBAN check digits and gave no counterparty the outcome "Nothing found"; it stopped C1, C2 and C6, where the key says clarify.
+Run: file mode, Claude Haiku, without code execution, 2026-11-25, on the final prompt, rerun after six sample IBANs were replaced with published example IBANs. Blind: the model saw only the prompt and the sample files, not the answer key. Without code it did not compute IBAN check digits and gave no counterparty the outcome "Nothing found"; it stopped C1, C2 and C6, where the key says clarify. On 19 December 2026 some companies in the sample got new invented names. This run was made on the earlier names; in this record only those names, and the web addresses made from them, were replaced, and the rest is as it came out.
 
 # Preliminary counterparty check, 25 November 2026
 
@@ -21,7 +21,7 @@ I could not run code in this session. All sums below were done by hand, and no I
 
 | Ref | Brought (registry-lookups.md line) | Not brought |
 |---|---|---|
-| C1 | UK register search "ACME TRADING" (lines 8-10); UK Sanctions List and OFAC, no results (lines 27-31) | VAT (none on file); officers; domain; EU sanctions |
+| C1 | UK register search "AKZY TRADING" (lines 8-10); UK Sanctions List and OFAC, no results (lines 27-31) | VAT (none on file); officers; domain; EU sanctions |
 | C2 | VIES FI31415926 (line 21); UK and OFAC, no results | Finnish business register; officers; domain; EU sanctions |
 | C3 | VIES DE123456789 (line 22); UK and OFAC, no results; domain dates for both domains (lines 39-41) | German commercial register (HRB 123456); officers; EU sanctions |
 | C4 | UK register search "NORTHWIND DATA SERVICES" (lines 12-13); UK and OFAC, no results | Officers; domain; EU sanctions |
@@ -84,12 +84,12 @@ The EU sanctions lists were not searched for anyone (registry-lookups.md, line 3
 - **Not checked:** the website beyond the quoted claim; IBAN GB33BUKB20201555555555 (GB prefix matches, not verified); EU sanctions. UK and OFAC showed no results (lines 30-31).
 - **Next step:** ask Kerrow about the 2009 claim and the role of Alan Kerrow (see section 4). Check the register yourself.
 
-### Card 6: C1 Acme Tradings Ltd (supplier, GB). Outcome: Stop, do not pay until confirmed
+### Card 6: C1 Akzy Tradings Ltd (supplier, GB). Outcome: Stop, do not pay until confirmed
 
-- **Matched:** company number 08123456 (csv row C1) and the name "Acme Trading Limited" on the contract match ACME TRADING LIMITED, Active, incorporated 3 April 2012 (registry-lookups.md, line 9).
-- **Did not match:** the invoice name "Acme Tradings Ltd" (csv row C1) matches exactly ACME TRADINGS LTD, company 10555123, "Dissolved on 5 March 2024" (lookups line 10). The invoice name and the invoice number point to different companies. Which entity you pay is not clear.
-- **Not checked:** VAT (none on file); officers and signatory Rhys Morgan; domain acmetrading.example; EU sanctions. IBAN GB29NWBK60161331926819 (GB prefix matches, not verified).
-- **Next step:** ask Acme which legal name and company number its invoices are issued under (see section 4). Check the register yourself.
+- **Matched:** company number 08123456 (csv row C1) and the name "Akzy Trading Limited" on the contract match AKZY TRADING LIMITED, Active, incorporated 3 April 2012 (registry-lookups.md, line 9).
+- **Did not match:** the invoice name "Akzy Tradings Ltd" (csv row C1) matches exactly AKZY TRADINGS LTD, company 10555123, "Dissolved on 5 March 2024" (lookups line 10). The invoice name and the invoice number point to different companies. Which entity you pay is not clear.
+- **Not checked:** VAT (none on file); officers and signatory Rhys Morgan; domain akzytrading.example; EU sanctions. IBAN GB29NWBK60161331926819 (GB prefix matches, not verified).
+- **Next step:** ask Akzy which legal name and company number its invoices are issued under (see section 4). Check the register yourself.
 
 ### Card 7: C7 Solenne Atelier SARL (supplier, FR). Outcome: Clarify before paying: IBAN not verified
 
@@ -99,7 +99,7 @@ The EU sanctions lists were not searched for anyone (registry-lookups.md, line 3
 
 ## 4. Draft questions (short, neutral, one per counterparty)
 
-- **C1 Acme:** "Could you confirm the exact legal name and company number that your invoices should be issued under?"
+- **C1 Akzy:** "Could you confirm the exact legal name and company number that your invoices should be issued under?"
 - **C2 Halden:** "Could you confirm the exact legal name registered under VAT number FI31415926?"
 - **C3 Brightline (phone call only, not email):** on a number you already had, ask whether the bank details changed; the IBAN and account name for invoice BC-7781; who sent the email from brightline-components.example; and whether that is their domain. Do not read out or confirm any IBAN from the email.
 - **C4 Northwind:** "Could you confirm your current legal entity and company number for the contract signed on 12 October 2026?"

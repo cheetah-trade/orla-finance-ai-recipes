@@ -14,10 +14,11 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-12-09
     - Claude Haiku, without code execution, 2026-12-09
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-26
-last_checked: 2026-12-09
-next_check: 2027-03-09
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [contract-review, approval-matrix, spend-policy]
 ---
@@ -95,6 +96,7 @@ Runs on the sample, unedited:
   term itself is marked said by us where the key has it open; invoicing, governing law and the
   workshop and support rates are marked open where our standard terms and price list set them; the
   client is written "Harrow & Finch Limited" while it calls itself "Harrow and Finch Limited"
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every figure of the key is there: 33,900 GBP at list, 31,335 with the 15% asked, about 36,000 quoted, with no figure adjusted to reach it, 3 terms for the CEO. Three deviations, left as they came out. It leaves the 18 days of development open, where the key has them agreed by the client's email. It does not show the 10% case. It adds a column "Timing" to the template's schedule of services. At the end it repeats the files' label "invented sample data". The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies. After the run, the client's registration number in the recorded replies was replaced with the sample's invented one; nothing else was changed.
 
@@ -125,10 +127,10 @@ What a correct run must find on the sample: [`sample/answer-key.md`](sample/answ
 | Works without Orla | Yes, on your notes, price list, standard terms and template |
 | Works with Orla | Yes, it also compares the client's details and any existing contract with them in Orla |
 | What it does with your data | Reads. Writes a draft for you. Sends nothing, creates no contract, signs nothing |
-| Checked on | Claude Sonnet and Claude Haiku (files) |
-| Not checked on | ChatGPT, Gemini and other models; your own template (the sample's is invented). Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (files) |
+| Not checked on | Gemini and other models; your own template (the sample's is invented). ChatGPT on live books: the run in ChatGPT was on the files. Live mode with a real AI client and a person signed in: the connection's tools were only called by a test harness on a seeded test space |
 | Not legal advice | It fills your own template with what your files say |
-| Last checked | 9 December 2026 |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

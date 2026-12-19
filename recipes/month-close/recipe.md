@@ -13,11 +13,12 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-12-07
     - Claude Haiku, without code execution, 2026-12-07
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-12-07
-next_check: 2027-03-07
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [sort-uncategorized, statement-import, investor-update]
 ---
@@ -78,17 +79,20 @@ statement comparison.
 
 ## 6. What comes out
 
-Runs on the sample files, unedited:
+Runs on the sample files. On 19 December 2026 some companies in the sample got new invented names.
+The runs were made on the earlier names; in their records only those names were replaced, and the
+rest is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md)
 - [Claude Haiku, without code](runs/2026-12-07-file-claude-haiku-nocode.md)
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Every control figure of the key is there. Four deviations, left as they came out. It marks the check of the Stripe fee FAIL and the check of unpaid bills PASS, where the key has FLAG for both; the rows and the sums are the key's. Its draft entry for Delvu Print leaves one line without an account and says so. It put the day of the run, 2026-12-18, in place of the date on the prompt's first line; the figures of the key do not depend on the date. In the middle of the run the chat showed "Connection interrupted" for about a minute, and the answer then completed by itself. The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
 Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (November 2026, read and preview only), and the answer is Claude's. The balance of an account that holds a real statement, and the totals that include it, are hidden in it, the ids in its links are cut short and punctuation was changed; nothing else was edited.
 
 The figures a correct run must reach on the sample are in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
+[`sample/answer-key.md`](sample/answer-key.md). All three file runs matched these control figures:
 
 - 21 bank rows, 19 dated in October, 2 left out as boundary rows; 3 rows not reconciled.
 - Card account: difference of -605.00 against the statement, of which -480.00 is explained and
@@ -124,9 +128,9 @@ The figures a correct run must reach on the sample are in
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books |
 | What it does with your data | Reads. Prepares drafts for a person. Never posts, closes or moves money and has no write step |
-| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: not on the checked list yet. Live mode on the sample with a model: the run on claude.ai read November in another test space, where no bill of that month had a service period and no regular supplier was missing a bill. So cutoff and deferral from a service period, and the question about a regular supplier with no bill, have not been run live with a model. The skill's text about splitting a prepaid bill over its months and about links was corrected on 8 December 2026 and has not been run since. Orla's own assistant inside the product: in its one run, on 27 November 2026, the answer stopped before it gave the figures, and it has not been run again since the prompt was changed. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
-| Last checked | 7 December 2026 |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (file); Claude Opus 5.5 on claude.ai (live, test space) |
+| Not checked on | Gemini and other models: not on the checked list yet. ChatGPT on live books: the run in ChatGPT was on the files. Live mode on the sample with a model: the run on claude.ai read November in another test space, where no bill of that month had a service period and no regular supplier was missing a bill. So cutoff and deferral from a service period, and the question about a regular supplier with no bill, have not been run live with a model. The skill's text about splitting a prepaid bill over its months and about links was corrected on 8 December 2026 and has not been run since. Orla's own assistant inside the product: in its one run, on 27 November 2026, the answer stopped before it gave the figures, and it has not been run again since the prompt was changed. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

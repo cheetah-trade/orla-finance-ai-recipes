@@ -13,11 +13,14 @@ checked_on:
   file:
     - Claude Sonnet, with code execution, 2026-12-07
     - Claude Haiku, without code execution, 2026-12-07
+    - ChatGPT, default model "Latest" in Instant mode, temporary chat, 2026-12-18
   live:
     - Orla personal MCP connection, tools called by a test harness on a seeded test space, no AI model, 2026-11-25
     - Claude Opus 5.5 on claude.ai, through the Orla connection signed in by a person on a test space, 2026-12-07
-last_checked: 2026-12-07
-next_check: 2027-03-07
+    - ChatGPT with the Orla plugin, the morning form as a scheduled task run with "Run now" on a test space, 2026-12-11
+    - Claude on claude.ai with the Orla connection, the morning form as a scheduled task run with "Run now" on a test space, 2026-12-11
+last_checked: 2026-12-18
+next_check: 2027-03-18
 video: none yet
 related: [debtors, bills-due, month-close]
 ---
@@ -35,6 +38,9 @@ short list of what needs your attention, in order, each item tied to a figure.
   attach three small exports.
 - **On live books, with Orla connected:** install the skill and ask "what needs my attention this
   week?". The skill is [`SKILL.md`](SKILL.md).
+- **Every morning, as a scheduled task in Claude or ChatGPT:** paste the instructions from
+  [`morning.md`](morning.md). The short form reads what changed since yesterday and what waits for
+  your approval, and writes nothing.
 
 ## 3. Who it is for and what you get
 
@@ -74,21 +80,28 @@ due, last week's transactions and the uncategorised count from your books, and f
 its feed last sent the balance and through which day it was checked against the books. Orla cannot
 see two things, and the skill says so: whether a supplier changed bank details when the bill is not
 yet in a payment, and what a payee usually costs. A normal-spend comparison is the model's own, with
-both numbers shown.
+both numbers shown. On the other days of the week, a scheduled task in Claude or ChatGPT can give
+the short form every morning: what waits for your approval in Orla and what changed since yesterday,
+read only.
 
 ## 6. What comes out
 
-Runs on the sample files, unedited:
+Runs on the sample files. On 19 December 2026 some companies in the sample got new invented names.
+The runs were made on the earlier names; in their records only those names were replaced, and the
+rest is as it came out:
 
 - [Claude Sonnet, with code](runs/2026-12-07-file-claude-sonnet-code.md). One slip, left as it came out: next to the Meridian bill it repeats the file's note on how the new bank account was sent, and the prompt asks it not to suggest where the new details came from.
 - [Claude Haiku, without code](runs/2026-12-07-file-claude-haiku-nocode.md)
+- ChatGPT, default model "Latest" in Instant mode, in a temporary chat with no memory, plugins or custom instructions. Run with the hint cut from the prompt's first line, so that it reads "Today is: 2026-11-25"; with the prompt as copied the model put the day of the run, 2026-12-18, in place of that date, and the comparison with the key did not hold. Every control figure and trap of the key is there. Three deviations, left as they came out. Its control block adds invoices to clients and supplier bills into one USD column (overdue 6,960.00, later 10,300.00); sections 4 and 5 keep them apart. It gives the bills due this week only with both duplicate rows in, 3,350.00 USD, and says so; the 2,710.00 without the duplicate is not there. It names Lakeview and Cloudline as two actions, where the key has them in one. It says it calculated with Python; the text does not show whether code ran. The answer is the markdown from the chat's Copy button.
 
 Calls to the Orla connection on a seeded test space: the tools were called by a test harness, with no AI model and no person signing in; the answer was assembled by hand from the connection's replies.
 
 Claude Opus 5.5 on claude.ai, live on a test space: a person signed in to the Orla connection, Claude called the tools itself from the recipe's prompt, with one line added (read and preview only), and the answer is Claude's. The balance of an account that holds a real statement is hidden in it, and punctuation was changed; nothing else was edited. It says payee names may be partly hidden: the skill told it so then, and that was wrong. Only account and card numbers and contact details are shortened.
 
+ChatGPT and Claude, the morning form as a scheduled task, live on a test space: in each host the task was set up and run with "Run now"; the answers are screenshots, unedited. ChatGPT quoted the kinds of waiting items as Orla's codes, Claude put them in words.
+
 The figures a correct run must reach on the sample are in
-[`sample/answer-key.md`](sample/answer-key.md). Both file runs matched these control figures:
+[`sample/answer-key.md`](sample/answer-key.md). All three file runs matched these control figures:
 
 - Cash: USD 123,750.00 on all accounts and 120,600.00 on fresh feeds only, because Card clearing
   (3,150.00) last synced 8 days ago.
@@ -101,8 +114,8 @@ The figures a correct run must reach on the sample are in
 
 - **A supplier with new bank details:** the model cannot tell if they are genuine. Call the supplier
   on a number from your own records before any payment to them. The prompt asks for the control block
-  first and also for this warning first. Both file runs put the warning right after the control block,
-  and another model may put it above: look for it in both places.
+  first and also for this warning first. The two Claude file runs put the warning right after the control block,
+  and the ChatGPT run put it above: look for it in both places.
 - **Bank feeds:** check that the feeds behind your balances are current. With Orla, the skill names
   every account whose feed is more than a day old or whose balance the books do not explain; open
   those in Orla before you rely on the figure.
@@ -124,10 +137,10 @@ The figures a correct run must reach on the sample are in
 |---|---|
 | Works without Orla | Yes, on files |
 | Works with Orla | Yes, on live books |
-| What it does with your data | Reads. Prepares a list for a person. Never moves money and has no write step |
-| Checked on | Claude Sonnet and Claude Haiku (file); Claude Opus 5.5 on claude.ai (live, test space) |
-| Not checked on | ChatGPT, Gemini and other models: the prompt is written for any model, but nobody at Orla has run it there yet. Live mode: the step that reads what changed since the last check was added to the skill on 8 December 2026, after the live run on claude.ai, and has not been run. The test space of that run had no bill with Orla's own warnings (changed bank details, a probable duplicate), no account with a bank feed and no note that tries to instruct the model, so no model has met these live. The skill's lines about last-sync dates and about which calls take the space were corrected on 8 December 2026 and have not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since |
-| Last checked | 7 December 2026 |
+| What it does with your data | Reads. Prepares a list for a person. Never moves money and has no write step. A change the person asks for afterwards is outside the recipe and goes through Orla's preview and their yes |
+| Checked on | Claude Sonnet, Claude Haiku and ChatGPT (file); Claude Opus 5.5 on claude.ai (live, test space); ChatGPT and Claude on claude.ai, the morning form as a scheduled task (live, test space) |
+| Not checked on | Gemini and other models on files: the prompt is written for any model, but nobody at Orla has run it there yet. The full check in ChatGPT on live books: its run of 18 December 2026 was on the files, and live it has run only the morning form. Live mode: the step that reads what changed since the last check was added to the skill on 8 December 2026, after the live run on claude.ai, and has not been run as part of the full check (the morning form ran it in ChatGPT on 11 December 2026). The test space of that run had no bill with Orla's own warnings (changed bank details, a probable duplicate), no account with a bank feed and no note that tries to instruct the model, so no model has met these live. The skill's lines about last-sync dates and about which calls take the space were corrected on 8 December 2026 and have not been run since. The skill's text about what a masked connection hides was corrected on 8 December 2026 and has not been run since. The morning form has not been seen running unattended at the scheduled hour in either host |
+| Last checked | 18 December 2026 |
 
 ## 9. Next to this one
 

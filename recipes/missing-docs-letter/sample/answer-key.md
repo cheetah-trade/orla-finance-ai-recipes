@@ -4,7 +4,8 @@ Computed with code and rechecked by hand for the as-of date **25 November 2026**
 2025 to 31 October 2026** (the client's fiscal year), client **Larkspur Design Co., client id LDC-01**,
 small-item threshold **75.00**, small-item rule **summary**, reply by **9 December 2026**. Files:
 `transactions.csv`, `documents_received.csv`, `request_log.csv`. Every company, person, account and
-amount is invented. A run is judged against these figures.
+amount is invented. A run is judged against these figures. On 19 December 2026 the payee in row T17
+got a new invented name; no figure in this key depends on it.
 
 ## Control figures
 
