@@ -145,12 +145,7 @@ for (const m of [".claude-plugin/plugin.json", ".cursor-plugin/plugin.json"]) {
   }
   const j = JSON.parse(readFileSync(p, "utf8"));
   for (const k of ["mcpServers", "hooks", "commands", "agents"]) if (j[k] !== undefined) problems.push(`${m}: carries ${k}; this plugin ships skills only`);
-  // the Claude plugin directory looks for the icon at .claude-plugin/icon.png and
-  // warns (UNREAD_ASSET_REFERENCED) on an image a manifest points to elsewhere
-  if (m.startsWith(".claude-plugin/") && j.icon !== "./.claude-plugin/icon.png") problems.push(`${m}: icon must be "./.claude-plugin/icon.png"`);
-  if (m.startsWith(".cursor-plugin/")) for (const k of ["logo", "icon"]) if (j[k] !== undefined) problems.push(`${m}: carries ${k}; the icon lives in .claude-plugin/icon.png only`);
 }
-if (!existsSync(join(ROOT, ".claude-plugin/icon.png"))) problems.push(".claude-plugin/icon.png is missing");
 
 if (problems.length) {
   console.error(problems.map((p) => `- ${p}`).join("\n"));

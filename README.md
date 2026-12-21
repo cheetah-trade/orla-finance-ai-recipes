@@ -8,6 +8,16 @@ sample file and checked against an answer key counted by hand, and the runs are 
 Made by [Orla](https://orla.finance). The same recipes, with pictures, are at
 [orla.finance/en/recipes](https://orla.finance/en/recipes).
 
+## Ask one of these first
+
+With the plugin [installed](#install-the-recipes-as-skills), attach the file and ask in your own words.
+
+- "Who owes us and who should we remind?" Attach your open invoices.
+- "Which bills should we pay this week, and which can wait?" Attach your open bills and tell Claude your cash balance and the minimum you want to keep.
+- "What is left before we can close the month?" Attach the month's bank transactions, bills and ledger summary.
+
+No export at hand? Each recipe has invented sample files in `recipes/<recipe>/sample/`.
+
 ## Run a recipe on a file, in any model
 
 1. Open the recipe's folder under [`recipes/`](recipes/) and its `prompt.md`.

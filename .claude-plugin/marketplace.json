@@ -11,7 +11,7 @@
     {
       "name": "orla-finance-ai-recipes",
       "source": "./",
-      "description": "Finance recipes as skills: who owes us, bills due, cash forecast, month close, bank requests and more. Each works on a file you attach, in any model, and on live books when the Orla plugin is connected. No skill here moves money."
+      "description": "See who owes you, which bills to pay this week, how long your cash lasts and what is holding up the month close. Attach an export, such as your open invoices, and ask, for example: \"Who owes us and who should we remind?\" Each recipe asks for the files it needs. With Orla connected, the recipes read your live books instead. No skill moves money, and nothing is sent or changed without your yes."
     }
   ]
 }
