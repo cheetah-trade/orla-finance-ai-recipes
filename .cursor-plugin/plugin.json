@@ -1,6 +1,6 @@
 {
   "name": "orla-finance-ai-recipes",
-  "version": "0.4.2",
+  "version": "0.4.3",
   "description": "See who owes you, which bills to pay this week, how long your cash lasts and what is holding up the month close. Attach an export, such as your open invoices, and ask, for example: \"Who owes us and who should we remind?\" Each recipe asks for the files it needs. With Orla connected, the recipes read your live books instead. No skill moves money, and nothing is sent or changed without your yes.",
   "author": {
     "name": "Digital Flow Pte. Ltd."
