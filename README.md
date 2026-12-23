@@ -3,7 +3,8 @@
 Ready prompts and skills for the person who runs a company's finances: who owes us, which bills to
 pay this week, how long the cash lasts, closing the month, answering a bank's questions. Each recipe
 works on a file you export from your own systems, in any AI model. Each one was run on an invented
-sample file and checked against an answer key counted by hand, and the runs are here unedited.
+sample file and checked against an answer key counted by hand. Our Claude runs on the samples are
+here unedited.
 
 Made by [Orla](https://orla.finance). The same recipes, with pictures, are at
 [orla.finance/en/recipes](https://orla.finance/en/recipes).
@@ -57,7 +58,7 @@ moves money.
 Every recipe has `sample/answer-key.md`: the figures a correct run must reach on the sample and the
 traps it must handle (a partial payment, a credit note, two spellings of one client, two
 currencies). Run the recipe on the sample in your model and compare. If your model misses a trap
-there, it will miss it on your data too. `runs/` holds our own runs on the sample, pasted unedited,
+there, it will miss it on your data too. `runs/` holds our Claude runs on the sample, pasted unedited,
 including the ones that got something wrong before we fixed the prompt (`-before-fix`).
 
 Each card's "Labels" block says which models a recipe was checked on, and which it was not.
@@ -121,7 +122,7 @@ Free to use for your own company’s work. Accountants and bookkeepers can also 
 paid work for their clients. Orla gives these two permissions on top of the license, CC BY-NC 4.0,
 which covers everything else.
 
-If you share a recipe itself, changed or not, credit “Orla finance AI recipes”, link to the
+If you share a recipe itself, changed or not, credit “Orla Finance Recipes”, link to the
 repository (https://github.com/cheetah-trade/orla-finance-ai-recipes) and the license
 (https://creativecommons.org/licenses/by-nc/4.0/), and say if you changed it. Selling the recipes or
 building them into a commercial product needs Orla’s permission: support@orla.finance.
