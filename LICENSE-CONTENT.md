@@ -11,7 +11,7 @@ Two licenses cover this repository.
   paid work for their clients. Orla gives these two permissions on top of the license, CC BY-NC 4.0,
   which covers everything else.
 
-  If you share a recipe itself, changed or not, credit “Orla finance AI recipes”, link to the
+  If you share a recipe itself, changed or not, credit “Orla Finance Recipes”, link to the
   repository (https://github.com/cheetah-trade/orla-finance-ai-recipes) and the license
   (https://creativecommons.org/licenses/by-nc/4.0/), and say if you changed it. Selling the recipes
   or building them into a commercial product needs Orla’s permission: support@orla.finance.
